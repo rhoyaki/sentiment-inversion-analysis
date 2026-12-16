@@ -1,6 +1,6 @@
 # Employee Pulse Survey Analyzer — Multimodal Sarcasm & Score-Incongruity Benchmark (v1.3)
 
-[![Read the Paper](https://img.shields.io/badge/Paper-PDF-b31b1b.svg)](docs/survey_sarcasm_paper.pdf)
+[![Read the Paper](https://img.shields.io/badge/Paper-PDF-b31b1b.svg)](docs/Resolving Pragmatic Sentiment Inversion in Employee Voice Surveys.pdf)
 [![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-3776ab.svg)](requirements.txt)
 [![Leakage Tests](https://img.shields.io/badge/Leakage%20Tests-5%2F5%20Passing-2ea44f.svg)](test_benchmark_pipeline.py)
 
