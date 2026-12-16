@@ -1,0 +1,1201 @@
+response_id,split,survey_cycle,department,tenure_band,work_mode,CORE_ENG_1,CORE_ENG_2,CORE_ENG_3,CORE_BAT_1,CORE_BAT_2,CORE_BAT_3,CORE_BAT_4,CORE_RET_1,CORE_RET_2,M1_WLD_1,M1_WLD_2,M1_ROL_1,M1_ROL_2,M1_CON_1,M1_CON_2,M2_TEL_1,M2_TEL_2,M2_DET_1,M2_DET_2,M2_POS_1,M2_AUT_1,M3_FBK_1,M3_FBK_2,M3_FBK_3,M3_GRW_1,M3_GRW_2,M3_GRW_3,M4_PSY_1,M4_PSY_2,M4_PSY_3,M4_INC_1,M4_INC_2,M4_JUS_1,M4_JUS_2,M4_JUS_3
+RESP-0001,train,Annual Benchmark Wave 2027,Product & Engineering,6-24 mo,Hybrid,3,4,3,5,3,5,4,3,4,3,2,4,5,4,5,4,4,2,2,3,4,4,4,5,4,4,4,5,4,4,5,5,4,5,5
+RESP-0002,train,Annual Benchmark Wave 2027,Product & Engineering,2+ yr,Remote,3,3,3,4,3,4,4,3,3,3,4,2,4,2,2,5,5,2,3,4,4,5,4,5,5,5,5,3,4,3,5,5,4,4,5
+RESP-0003,val,Annual Benchmark Wave 2027,Customer Support,6-24 mo,Hybrid,2,3,3,3,3,3,3,2,2,4,3,2,2,6,4,2,1,4,4,4,5,4,5,3,1,1,1,4,4,4,5,5,4,2,4
+RESP-0004,train,Annual Benchmark Wave 2027,Customer Support,<6 mo,On-site,3,2,3,3,4,3,4,3,1,5,5,3,3,5,4,3,3,5,4,3,3,3,3,4,3,3,2,5,3,4,3,4,3,3,3
+RESP-0005,train,Annual Benchmark Wave 2027,Product & Engineering,6-24 mo,Remote,3,2,2,4,3,4,3,3,2,3,2,4,3,4,3,3,4,2,2,2,1,4,5,4,2,4,2,4,4,4,4,4,4,6,4
+RESP-0006,train,Annual Benchmark Wave 2027,Customer Support,<6 mo,Remote,5,4,4,3,3,2,2,4,4,5,5,6,6,3,3,1,2,4,5,4,4,5,5,5,5,5,6,6,5,5,5,5,5,5,4
+RESP-0007,train,Annual Benchmark Wave 2027,Customer Support,<6 mo,Remote,3,2,3,2,2,3,3,4,3,5,5,4,4,4,3,4,4,5,4,4,4,4,5,5,3,1,2,4,5,6,5,6,4,4,5
+RESP-0008,train,Annual Benchmark Wave 2027,Product & Engineering,6-24 mo,Hybrid,5,4,4,2,3,4,3,4,4,1,1,4,4,2,2,5,4,2,3,4,4,5,5,4,5,5,5,6,6,6,5,5,4,4,4
+RESP-0009,val,Annual Benchmark Wave 2027,Product & Engineering,2+ yr,Remote,3,3,4,5,4,4,4,3,3,3,2,4,4,5,6,4,5,1,2,4,5,3,2,2,4,4,5,5,3,4,4,3,5,6,6
+RESP-0010,test,Annual Benchmark Wave 2027,Product & Engineering,2+ yr,Hybrid,4,3,4,1,2,3,2,5,4,6,5,5,6,2,2,3,2,6,5,6,5,5,5,5,6,6,6,5,5,5,4,4,5,5,4
+RESP-0011,train,Annual Benchmark Wave 2027,Product & Engineering,6-24 mo,Hybrid,3,3,4,4,3,4,3,3,3,5,4,4,3,5,5,4,4,3,3,4,4,6,4,4,4,3,3,5,5,4,4,4,4,5,4
+RESP-0012,val,Annual Benchmark Wave 2027,Sales & Marketing,6-24 mo,Remote,2,3,3,5,3,3,3,2,3,3,3,5,4,5,5,4,5,3,3,2,2,5,5,5,5,4,4,3,2,3,3,3,2,1,1
+RESP-0013,train,Annual Benchmark Wave 2027,Product & Engineering,<6 mo,Remote,2,4,3,4,3,4,4,4,3,5,4,4,5,4,4,4,5,2,2,3,3,3,4,3,5,5,4,6,5,6,5,3,4,4,3
+RESP-0014,test,Annual Benchmark Wave 2027,People & Operations,6-24 mo,Hybrid,3,4,3,2,3,2,3,4,4,6,5,2,3,3,3,2,1,4,5,5,5,6,5,5,4,4,4,4,6,5,6,4,4,5,4
+RESP-0015,val,Annual Benchmark Wave 2027,People & Operations,2+ yr,Hybrid,4,4,3,3,4,3,3,4,4,1,2,2,2,3,2,5,6,5,2,5,5,5,5,6,4,3,3,6,5,4,5,3,5,4,5
+RESP-0016,train,Annual Benchmark Wave 2027,Product & Engineering,2+ yr,Hybrid,2,2,3,2,3,3,3,3,3,4,3,3,2,4,4,2,4,2,3,4,4,5,5,4,3,3,3,4,6,4,4,3,5,4,4
+RESP-0017,train,Annual Benchmark Wave 2027,Sales & Marketing,6-24 mo,Remote,4,4,5,3,4,3,3,4,5,4,5,4,5,3,2,5,5,5,4,6,6,4,3,4,5,5,5,4,3,5,5,6,2,3,2
+RESP-0018,val,Annual Benchmark Wave 2027,Sales & Marketing,<6 mo,Hybrid,2,3,3,4,4,3,3,3,4,2,2,3,4,5,4,3,2,3,3,3,4,4,4,4,4,5,4,3,3,4,4,3,2,2,3
+RESP-0019,val,Annual Benchmark Wave 2027,Product & Engineering,<6 mo,Remote,3,5,4,2,3,3,2,4,5,6,6,6,6,3,3,2,2,3,4,5,5,6,4,5,6,6,5,6,6,6,5,5,6,6,5
+RESP-0020,train,Annual Benchmark Wave 2027,Product & Engineering,2+ yr,Hybrid,3,3,3,5,3,3,5,3,2,2,1,4,3,3,4,6,6,2,2,3,3,5,6,5,4,4,4,4,5,5,4,5,3,4,4
+RESP-0021,val,Annual Benchmark Wave 2027,Sales & Marketing,6-24 mo,Remote,3,3,3,3,4,3,3,3,3,2,4,6,4,4,4,3,4,3,3,4,5,4,4,5,5,3,2,4,4,3,4,6,2,3,2
+RESP-0022,train,Annual Benchmark Wave 2027,Customer Support,<6 mo,Remote,3,2,3,3,3,3,4,2,2,5,4,4,3,6,6,5,4,4,3,5,4,5,4,5,2,3,2,3,3,2,5,4,3,3,3
+RESP-0023,test,Annual Benchmark Wave 2027,Sales & Marketing,2+ yr,Hybrid,3,2,2,4,5,4,4,4,4,3,3,4,4,3,4,5,5,2,2,4,4,4,4,3,4,3,4,3,3,2,4,4,2,2,3
+RESP-0024,train,Annual Benchmark Wave 2027,People & Operations,6-24 mo,On-site,4,4,5,2,3,4,3,4,5,4,5,3,4,2,1,3,2,6,6,6,6,6,5,4,6,5,5,6,5,5,6,6,1,2,2
+RESP-0025,train,Annual Benchmark Wave 2027,Customer Support,<6 mo,Remote,3,3,3,3,3,4,4,3,2,4,3,4,4,5,6,4,4,3,3,3,4,6,6,6,2,1,2,4,5,6,5,6,1,1,1
+RESP-0026,train,Annual Benchmark Wave 2027,Product & Engineering,6-24 mo,Remote,3,4,4,5,5,4,4,2,2,1,1,5,5,4,4,5,6,2,1,3,4,4,5,6,4,5,6,3,3,4,5,4,3,3,3
+RESP-0027,val,Annual Benchmark Wave 2027,Product & Engineering,6-24 mo,Remote,3,4,3,4,3,4,4,5,4,3,2,4,3,6,5,5,5,4,3,3,4,6,6,5,4,4,3,5,5,5,6,4,4,4,5
+RESP-0028,train,Annual Benchmark Wave 2027,Customer Support,6-24 mo,Hybrid,3,2,3,3,3,3,4,1,3,3,4,2,2,6,6,5,5,4,4,3,4,5,4,1,1,2,1,3,4,4,6,5,2,3,3
+RESP-0029,val,Annual Benchmark Wave 2027,Customer Support,2+ yr,Hybrid,4,4,4,4,3,4,5,3,1,2,2,2,3,5,6,4,4,3,4,6,6,3,3,4,1,2,2,4,3,4,4,5,2,1,2
+RESP-0030,train,Annual Benchmark Wave 2027,Sales & Marketing,6-24 mo,Hybrid,2,3,3,5,4,5,4,3,3,3,3,5,6,3,4,4,4,3,3,4,4,4,3,4,4,5,6,3,3,3,4,5,2,1,3
+RESP-0031,train,Annual Benchmark Wave 2027,Product & Engineering,<6 mo,Remote,3,4,3,3,2,2,4,4,5,4,3,3,1,5,4,2,3,4,4,5,5,6,6,6,6,6,5,6,5,6,6,5,5,6,4
+RESP-0032,train,Annual Benchmark Wave 2027,Customer Support,<6 mo,Remote,4,3,4,3,4,3,4,3,3,2,1,4,3,4,4,6,5,3,2,3,2,4,5,3,2,2,1,3,4,4,6,5,3,2,3
+RESP-0033,train,Annual Benchmark Wave 2027,Product & Engineering,<6 mo,Remote,4,5,4,1,2,1,1,6,4,5,5,1,1,1,2,2,2,5,5,5,6,5,5,6,5,6,6,6,4,4,6,5,2,3,2
+RESP-0034,val,Annual Benchmark Wave 2027,People & Operations,6-24 mo,Remote,4,4,5,2,3,3,2,4,4,5,3,1,2,2,3,3,4,5,5,6,6,4,4,5,5,5,5,5,6,6,5,6,5,4,5
+RESP-0035,train,Annual Benchmark Wave 2027,People & Operations,6-24 mo,Hybrid,5,5,5,3,3,3,2,6,6,5,5,2,1,5,6,3,3,4,4,5,6,6,5,6,6,5,5,6,5,6,6,5,4,6,5
+RESP-0036,train,Annual Benchmark Wave 2027,Product & Engineering,<6 mo,Hybrid,4,4,4,2,1,2,2,5,6,4,5,2,2,2,2,1,2,5,4,6,6,6,6,6,1,1,1,6,6,6,6,5,4,5,5
+RESP-0037,train,Annual Benchmark Wave 2027,Product & Engineering,6-24 mo,Remote,4,4,4,4,3,4,3,4,4,3,2,3,4,2,3,6,6,3,2,6,5,5,4,5,4,5,4,6,5,5,6,5,4,4,3
+RESP-0038,train,Annual Benchmark Wave 2027,Product & Engineering,2+ yr,Hybrid,3,4,3,3,3,2,2,5,4,5,5,2,3,2,3,1,2,6,6,4,5,6,5,5,2,1,2,6,6,5,5,5,5,6,5
+RESP-0039,train,Annual Benchmark Wave 2027,Sales & Marketing,<6 mo,Remote,3,4,3,4,4,3,5,3,2,3,2,4,4,6,5,5,5,4,3,5,5,5,4,4,3,3,3,6,4,5,4,4,2,1,2
+RESP-0040,train,Annual Benchmark Wave 2027,Product & Engineering,<6 mo,Remote,5,4,5,3,3,3,4,4,5,2,4,2,4,3,3,5,5,3,3,4,5,6,6,5,5,5,5,5,6,5,6,6,5,5,5
+RESP-0041,train,Annual Benchmark Wave 2027,Product & Engineering,<6 mo,Remote,4,5,4,2,2,2,2,5,4,6,5,5,5,1,2,3,4,5,5,5,5,6,5,6,6,6,6,6,6,6,5,6,5,6,6
+RESP-0042,test,Annual Benchmark Wave 2027,Customer Support,6-24 mo,Remote,3,3,4,3,3,3,3,3,2,5,5,4,3,5,3,3,4,3,3,3,3,4,5,4,2,1,2,5,5,5,4,5,2,3,3
+RESP-0043,train,Annual Benchmark Wave 2027,People & Operations,<6 mo,On-site,4,4,5,1,1,2,1,5,4,5,5,2,3,1,1,2,2,5,6,6,6,6,5,4,6,5,5,4,5,5,6,6,2,2,2
+RESP-0044,train,Annual Benchmark Wave 2027,Sales & Marketing,<6 mo,Remote,4,4,4,3,3,4,4,3,4,3,4,4,5,2,2,5,6,4,3,6,4,3,4,4,4,5,4,5,6,5,5,4,5,5,5
+RESP-0045,train,Annual Benchmark Wave 2027,Product & Engineering,2+ yr,Hybrid,4,3,4,4,4,5,4,4,5,4,3,2,2,3,5,4,6,2,2,4,5,6,5,5,4,3,3,6,6,6,6,5,4,5,4
+RESP-0046,val,Annual Benchmark Wave 2027,Product & Engineering,6-24 mo,On-site,4,5,4,3,4,5,4,1,1,1,2,5,5,4,3,5,6,1,2,3,2,3,4,4,6,5,5,5,5,5,4,4,3,3,5
+RESP-0047,train,Annual Benchmark Wave 2027,Product & Engineering,6-24 mo,Remote,4,3,4,2,1,1,1,5,4,4,5,2,2,2,3,3,2,6,5,5,5,5,5,5,2,2,1,6,4,6,6,5,4,4,6
+RESP-0048,val,Annual Benchmark Wave 2027,Product & Engineering,2+ yr,Remote,5,4,4,4,4,4,4,3,3,4,3,2,4,4,6,4,3,2,2,4,3,5,5,5,6,6,6,5,5,5,5,5,4,4,5
+RESP-0049,test,Annual Benchmark Wave 2027,Customer Support,<6 mo,Hybrid,3,4,4,4,4,3,3,3,3,3,3,2,4,3,4,4,3,4,3,4,4,3,2,3,2,3,2,5,5,5,6,5,3,5,2
+RESP-0050,train,Annual Benchmark Wave 2027,Product & Engineering,2+ yr,Hybrid,3,3,3,5,4,5,4,2,2,2,3,4,3,4,3,5,6,4,3,4,4,4,3,3,4,4,4,5,6,6,4,4,3,2,3
+RESP-0051,test,Annual Benchmark Wave 2027,People & Operations,6-24 mo,Remote,5,5,5,1,2,2,3,5,6,4,4,3,3,3,3,3,3,4,4,5,6,5,3,5,5,5,6,5,5,5,5,4,5,5,5
+RESP-0052,train,Annual Benchmark Wave 2027,Product & Engineering,6-24 mo,On-site,4,4,4,3,3,4,4,3,4,3,3,4,4,4,5,3,4,4,2,4,5,5,4,4,6,6,5,5,6,6,4,3,4,5,5
+RESP-0053,train,Annual Benchmark Wave 2027,Legal & Compliance,<6 mo,Hybrid,5,5,4,2,2,1,2,5,5,5,4,6,5,3,1,1,2,5,6,5,5,5,5,4,5,6,5,5,6,4,5,5,6,5,6
+RESP-0054,val,Annual Benchmark Wave 2027,Product & Engineering,<6 mo,Remote,4,4,3,4,4,3,3,3,3,3,4,4,4,5,5,6,5,2,1,5,5,5,4,5,4,3,4,5,5,5,3,3,4,4,4
+RESP-0055,train,Annual Benchmark Wave 2027,Product & Engineering,2+ yr,Hybrid,4,3,4,4,4,4,4,3,3,2,3,1,2,4,2,4,3,2,1,4,4,4,5,5,4,4,6,5,5,4,5,6,4,4,4
+RESP-0056,train,Annual Benchmark Wave 2027,Product & Engineering,2+ yr,Hybrid,3,4,4,3,3,3,3,4,5,3,3,5,5,3,3,4,3,5,4,4,5,5,5,5,5,5,4,5,5,6,2,4,4,4,3
+RESP-0057,train,Annual Benchmark Wave 2027,Customer Support,6-24 mo,Hybrid,3,4,4,4,4,4,3,2,3,1,2,4,4,6,5,4,5,2,3,4,4,5,6,6,1,1,2,4,4,4,5,6,4,3,3
+RESP-0058,val,Annual Benchmark Wave 2027,Product & Engineering,2+ yr,Remote,5,4,3,4,3,3,3,4,3,2,3,4,5,5,5,4,3,4,2,5,5,5,5,5,3,2,2,4,5,5,5,5,4,5,3
+RESP-0059,train,Annual Benchmark Wave 2027,Customer Support,2+ yr,Remote,3,3,3,3,3,3,3,4,4,4,4,4,3,3,3,1,3,5,4,4,5,4,4,4,3,2,2,5,5,5,5,5,5,5,5
+RESP-0060,test,Annual Benchmark Wave 2027,Product & Engineering,2+ yr,Remote,4,4,3,3,3,3,5,3,3,2,2,3,4,4,4,5,5,3,3,3,4,4,3,3,4,5,5,6,6,6,6,5,3,3,2
+RESP-0061,test,Annual Benchmark Wave 2027,Legal & Compliance,2+ yr,Remote,3,4,4,1,1,1,1,6,3,5,5,2,2,2,1,3,1,6,6,6,6,5,6,6,2,2,3,6,5,6,6,5,6,5,5
+RESP-0062,train,Annual Benchmark Wave 2027,Customer Support,6-24 mo,Hybrid,4,4,3,5,5,5,4,2,1,3,3,5,5,4,5,5,4,2,2,5,5,3,4,3,2,3,1,3,4,5,5,4,1,1,1
+RESP-0063,train,Annual Benchmark Wave 2027,Sales & Marketing,<6 mo,Remote,3,2,3,3,4,4,5,1,2,3,3,5,5,5,5,6,6,2,2,3,3,3,3,3,3,2,3,5,4,4,2,3,2,2,1
+RESP-0064,test,Annual Benchmark Wave 2027,Legal & Compliance,<6 mo,Hybrid,3,3,3,3,3,3,2,5,4,5,5,4,4,5,5,4,3,5,4,3,3,5,4,3,3,3,4,5,5,4,4,4,6,6,6
+RESP-0065,test,Annual Benchmark Wave 2027,People & Operations,6-24 mo,Remote,3,4,4,3,4,3,3,3,3,3,3,4,4,5,5,2,5,3,3,6,4,4,4,4,3,2,3,5,4,6,3,3,3,2,4
+RESP-0066,train,Annual Benchmark Wave 2027,Legal & Compliance,6-24 mo,Hybrid,4,3,3,2,2,3,2,5,4,5,4,3,2,3,3,3,3,4,5,5,5,5,5,4,5,3,3,4,4,4,6,5,5,5,3
+RESP-0067,train,Annual Benchmark Wave 2027,Customer Support,2+ yr,Hybrid,3,4,3,3,3,4,3,4,3,3,4,1,2,5,5,3,2,5,4,4,4,4,3,4,4,4,3,3,4,3,5,6,2,3,3
+RESP-0068,val,Annual Benchmark Wave 2027,Product & Engineering,<6 mo,Hybrid,5,5,4,2,2,1,3,5,4,1,2,2,2,3,2,1,3,5,5,5,4,5,5,6,5,5,6,6,6,6,6,5,5,5,5
+RESP-0069,val,Annual Benchmark Wave 2027,Customer Support,<6 mo,Hybrid,4,2,3,3,3,3,4,3,2,3,5,2,4,6,5,2,4,2,4,4,3,4,4,2,1,2,2,3,4,4,6,5,2,3,3
+RESP-0070,train,Annual Benchmark Wave 2027,Customer Support,<6 mo,Remote,4,3,3,2,3,3,3,4,4,4,4,4,2,4,4,4,3,3,3,4,5,2,3,4,2,4,3,6,5,5,4,6,3,4,3
+RESP-0071,val,Annual Benchmark Wave 2027,Sales & Marketing,2+ yr,Remote,4,3,3,4,5,5,4,3,3,1,1,6,6,4,4,5,5,3,3,6,6,3,3,4,3,3,2,3,4,2,4,3,3,3,3
+RESP-0072,train,Annual Benchmark Wave 2027,Customer Support,6-24 mo,Hybrid,3,3,3,3,3,3,3,3,2,5,3,5,4,2,2,3,3,4,4,6,6,3,4,3,2,2,3,4,5,6,5,5,2,3,1
+RESP-0073,train,Annual Benchmark Wave 2027,Product & Engineering,6-24 mo,Remote,5,4,4,5,4,5,4,2,3,2,2,3,2,3,4,5,4,3,2,5,6,5,5,5,5,4,5,6,6,6,4,6,5,6,6
+RESP-0074,train,Annual Benchmark Wave 2027,Product & Engineering,<6 mo,Hybrid,2,3,1,3,4,4,4,1,1,3,2,4,3,3,3,5,6,2,1,2,2,6,4,5,5,6,5,3,4,3,5,5,5,6,5
+RESP-0075,train,Annual Benchmark Wave 2027,Sales & Marketing,<6 mo,Remote,4,4,4,1,2,1,1,4,4,5,5,2,1,6,5,2,1,5,6,5,6,5,4,4,4,5,5,6,5,6,4,5,6,5,5
+RESP-0076,test,Annual Benchmark Wave 2027,Product & Engineering,6-24 mo,Remote,4,4,4,4,4,4,4,2,3,2,1,2,3,4,4,6,6,2,1,5,3,5,4,4,4,4,4,5,6,5,5,4,4,4,3
+RESP-0077,test,Annual Benchmark Wave 2027,Product & Engineering,2+ yr,Remote,4,4,4,2,3,4,2,3,3,3,3,3,3,3,3,4,5,3,2,3,4,4,4,4,4,5,5,5,6,5,4,5,4,3,5
+RESP-0078,train,Annual Benchmark Wave 2027,People & Operations,6-24 mo,Hybrid,4,4,3,2,3,3,3,4,4,4,4,2,2,4,4,3,4,4,2,5,4,3,5,4,4,5,5,6,4,5,3,4,3,3,5
+RESP-0079,train,Annual Benchmark Wave 2027,Legal & Compliance,2+ yr,Hybrid,4,4,4,1,1,2,1,3,5,6,6,2,2,1,1,1,2,5,6,5,5,6,6,6,6,6,6,5,5,6,6,6,1,3,2
+RESP-0080,train,Annual Benchmark Wave 2027,Sales & Marketing,2+ yr,Hybrid,5,5,5,3,3,3,3,5,3,6,5,6,6,3,2,3,4,5,5,6,5,6,6,6,5,4,4,5,5,5,4,6,4,4,6
+RESP-0081,train,Annual Benchmark Wave 2027,Legal & Compliance,6-24 mo,Remote,4,3,3,2,2,2,3,5,5,2,4,1,3,3,3,1,2,4,3,4,5,6,6,5,4,4,5,4,4,4,5,6,5,6,4
+RESP-0082,train,Annual Benchmark Wave 2027,Legal & Compliance,2+ yr,On-site,3,4,3,3,3,2,2,3,4,5,3,5,5,4,3,5,3,3,5,5,5,3,4,2,5,5,4,4,5,5,4,4,4,3,4
+RESP-0083,val,Annual Benchmark Wave 2027,Customer Support,6-24 mo,Hybrid,3,2,3,2,3,3,3,2,4,4,3,4,1,4,3,2,2,5,4,4,5,4,4,5,4,3,4,4,4,3,3,3,3,1,1
+RESP-0084,val,Annual Benchmark Wave 2027,Legal & Compliance,<6 mo,Remote,4,3,4,2,3,2,3,4,4,4,3,3,3,4,5,2,2,3,4,5,4,4,4,5,3,2,3,4,5,3,2,3,4,3,4
+RESP-0085,train,Annual Benchmark Wave 2027,Product & Engineering,2+ yr,On-site,4,3,3,4,4,4,4,3,3,2,2,3,3,5,4,5,5,1,1,4,2,3,4,4,3,4,4,4,4,3,5,4,5,3,4
+RESP-0086,train,Annual Benchmark Wave 2027,Sales & Marketing,2+ yr,Hybrid,3,3,4,3,3,4,3,5,4,4,3,4,4,5,5,4,5,2,3,4,4,3,4,3,5,5,4,3,3,3,2,3,5,4,5
+RESP-0087,train,Annual Benchmark Wave 2027,Product & Engineering,2+ yr,Hybrid,4,5,4,5,5,5,5,1,2,2,1,3,2,5,4,6,6,1,1,6,6,6,6,6,4,3,4,4,4,5,4,5,4,3,4
+RESP-0088,train,Annual Benchmark Wave 2027,Product & Engineering,6-24 mo,Remote,3,3,2,4,4,5,4,2,2,4,3,4,2,4,2,5,6,2,2,4,4,4,3,4,4,4,5,4,4,3,4,4,5,6,5
+RESP-0089,train,Annual Benchmark Wave 2027,Customer Support,<6 mo,Hybrid,5,5,5,1,1,1,2,5,6,5,5,2,3,1,2,2,2,6,6,5,6,5,4,5,5,4,5,5,6,4,6,6,1,2,3
+RESP-0090,train,Annual Benchmark Wave 2027,Legal & Compliance,2+ yr,On-site,4,3,4,3,4,3,3,4,4,4,5,3,3,4,4,3,3,3,4,4,4,4,5,4,4,4,4,5,4,5,5,5,4,5,4
+RESP-0091,train,Annual Benchmark Wave 2027,Customer Support,2+ yr,Hybrid,3,3,3,3,3,3,3,3,4,5,4,3,3,4,4,3,4,3,2,3,4,5,5,4,1,1,1,3,3,2,4,4,2,2,1
+RESP-0092,train,Annual Benchmark Wave 2027,Product & Engineering,6-24 mo,Hybrid,4,4,3,4,4,4,4,2,3,1,2,3,4,4,4,4,5,2,2,5,6,4,5,6,4,4,4,4,4,5,4,4,5,5,6
+RESP-0093,train,Annual Benchmark Wave 2027,Customer Support,<6 mo,Remote,3,4,2,3,3,2,2,1,1,4,4,2,3,4,4,4,4,4,3,5,5,5,5,4,1,1,2,5,5,6,6,5,1,2,1
+RESP-0094,train,Annual Benchmark Wave 2027,Product & Engineering,6-24 mo,Remote,4,3,2,4,5,4,5,2,1,3,3,3,3,5,5,6,6,2,3,4,4,5,4,6,3,4,5,3,2,3,4,5,5,5,3
+RESP-0095,train,Annual Benchmark Wave 2027,Customer Support,6-24 mo,Remote,5,5,5,2,1,2,1,5,4,6,4,2,2,2,2,2,3,6,4,4,5,6,6,6,4,5,5,5,5,5,5,6,1,1,2
+RESP-0096,train,Annual Benchmark Wave 2027,Legal & Compliance,6-24 mo,Hybrid,5,5,4,3,2,2,3,5,5,5,6,2,1,2,2,5,5,5,4,5,4,5,5,6,6,6,5,4,6,6,5,6,5,6,5
+RESP-0097,train,Annual Benchmark Wave 2027,Customer Support,2+ yr,Hybrid,3,3,3,4,4,4,4,2,3,2,1,5,6,5,5,6,5,1,1,5,4,3,3,4,2,2,2,4,4,5,4,4,4,3,2
+RESP-0098,train,Annual Benchmark Wave 2027,People & Operations,2+ yr,Hybrid,4,3,3,5,3,3,4,4,4,2,2,4,5,5,5,4,5,4,3,3,4,6,5,5,4,3,3,6,6,6,5,5,4,5,5
+RESP-0099,val,Annual Benchmark Wave 2027,Product & Engineering,2+ yr,Remote,4,5,4,4,4,3,5,3,2,2,2,4,3,3,3,5,4,1,1,3,4,5,5,6,3,4,4,4,4,4,3,4,4,2,4
+RESP-0100,val,Annual Benchmark Wave 2027,Product & Engineering,<6 mo,Hybrid,4,4,3,3,4,3,3,3,4,3,2,2,2,4,6,4,5,3,3,3,2,3,2,2,3,5,4,6,5,6,5,5,4,4,4
+RESP-0101,train,Annual Benchmark Wave 2027,Customer Support,2+ yr,Hybrid,3,4,2,2,3,3,3,3,3,3,4,5,3,5,5,2,2,4,5,2,3,3,5,4,3,2,3,5,5,4,5,5,2,2,1
+RESP-0102,train,Annual Benchmark Wave 2027,Sales & Marketing,<6 mo,Hybrid,2,3,3,3,3,4,4,3,3,3,3,6,6,4,4,4,4,5,5,5,4,3,4,3,4,4,5,5,4,4,4,5,4,4,4
+RESP-0103,val,Annual Benchmark Wave 2027,Sales & Marketing,<6 mo,Hybrid,4,4,4,3,2,2,3,5,5,2,1,1,1,3,1,2,1,6,5,5,5,6,5,5,3,5,4,4,4,6,5,4,5,5,5
+RESP-0104,train,Annual Benchmark Wave 2027,Legal & Compliance,6-24 mo,Hybrid,5,4,3,3,2,3,3,4,4,4,3,3,4,5,4,3,2,4,5,6,5,5,5,5,4,3,4,4,5,4,5,6,5,4,5
+RESP-0105,train,Annual Benchmark Wave 2027,Sales & Marketing,2+ yr,Hybrid,2,3,3,3,3,3,3,4,3,3,4,3,3,5,4,3,3,5,5,3,5,3,4,5,3,3,3,5,5,5,5,4,3,3,3
+RESP-0106,test,Annual Benchmark Wave 2027,Customer Support,2+ yr,Remote,3,3,2,3,3,4,4,2,2,3,4,3,4,6,6,3,4,3,2,2,2,5,5,5,1,1,1,2,2,3,6,4,1,1,3
+RESP-0107,train,Annual Benchmark Wave 2027,Sales & Marketing,2+ yr,Hybrid,3,4,3,3,2,2,3,3,3,5,4,5,2,4,3,2,1,5,6,5,5,4,4,3,4,5,4,4,5,5,5,4,3,5,4
+RESP-0108,test,Annual Benchmark Wave 2027,Product & Engineering,2+ yr,Remote,4,4,5,4,5,4,4,3,4,3,3,3,4,3,4,5,4,2,3,5,6,6,5,4,4,5,5,3,1,2,4,3,1,2,3
+RESP-0109,train,Annual Benchmark Wave 2027,Product & Engineering,2+ yr,Remote,2,2,2,3,4,3,4,3,3,2,2,3,3,4,4,6,5,1,1,4,4,5,5,4,3,4,4,2,3,3,5,5,1,3,2
+RESP-0110,test,Annual Benchmark Wave 2027,Customer Support,<6 mo,Remote,3,3,2,4,3,4,4,2,3,2,2,5,4,4,5,6,6,2,2,2,2,5,4,3,3,2,1,4,4,4,5,6,3,1,2
+RESP-0111,test,Annual Benchmark Wave 2027,Sales & Marketing,<6 mo,Remote,4,4,4,5,3,4,5,2,3,3,3,5,5,5,5,4,5,1,2,3,5,3,4,4,4,4,4,3,3,3,3,4,3,3,3
+RESP-0112,train,Annual Benchmark Wave 2027,Product & Engineering,6-24 mo,Hybrid,4,5,3,4,4,4,3,2,2,3,2,4,3,3,5,4,5,3,2,5,6,4,3,4,5,4,6,4,5,4,6,5,3,5,4
+RESP-0113,train,Annual Benchmark Wave 2027,Customer Support,6-24 mo,Remote,3,4,4,3,2,2,3,2,2,4,4,3,1,4,5,3,4,3,4,6,5,4,5,4,2,2,2,4,3,5,4,4,2,2,2
+RESP-0114,val,Annual Benchmark Wave 2027,Product & Engineering,2+ yr,Hybrid,5,5,5,3,3,2,2,4,4,6,5,6,6,3,1,3,2,4,4,6,6,5,5,5,6,4,5,6,6,6,4,4,6,5,6
+RESP-0115,val,Annual Benchmark Wave 2027,Product & Engineering,6-24 mo,Hybrid,3,3,3,3,4,4,4,2,2,3,2,4,5,1,3,4,5,2,2,2,3,3,3,4,4,3,3,6,4,6,5,5,4,5,3
+RESP-0116,train,Annual Benchmark Wave 2027,Product & Engineering,<6 mo,Remote,4,4,4,2,4,3,3,4,5,3,1,3,3,4,5,5,4,4,3,4,4,6,6,6,4,5,6,6,6,6,5,5,4,3,3
+RESP-0117,train,Annual Benchmark Wave 2027,Customer Support,2+ yr,Remote,2,2,2,3,3,3,4,1,2,4,4,2,4,5,4,3,3,4,5,5,3,4,4,4,1,1,3,4,5,5,4,3,2,3,3
+RESP-0118,train,Annual Benchmark Wave 2027,People & Operations,6-24 mo,Hybrid,4,4,4,1,2,2,3,5,5,6,6,3,2,2,5,3,3,5,4,5,5,4,4,5,5,5,5,6,5,6,6,5,6,6,5
+RESP-0119,train,Annual Benchmark Wave 2027,Customer Support,2+ yr,Hybrid,2,1,2,3,3,2,3,2,3,4,4,4,3,4,5,3,4,4,4,2,1,3,3,4,2,1,1,5,4,3,4,4,1,1,2
+RESP-0120,test,Annual Benchmark Wave 2027,Customer Support,6-24 mo,Remote,3,3,2,5,4,5,4,2,1,3,3,6,5,6,5,5,4,4,2,2,1,4,4,4,1,2,3,4,3,4,4,5,2,1,2
+RESP-0121,train,Annual Benchmark Wave 2027,Customer Support,<6 mo,Remote,3,3,2,4,4,5,4,2,2,3,4,3,4,5,4,4,4,4,4,3,3,3,2,2,2,1,2,4,3,6,5,4,3,3,3
+RESP-0122,train,Annual Benchmark Wave 2027,Sales & Marketing,6-24 mo,Remote,3,2,2,4,4,4,3,3,3,4,3,4,6,5,5,5,5,3,3,4,4,4,4,4,4,3,4,4,4,4,2,3,2,3,3
+RESP-0123,train,Annual Benchmark Wave 2027,Product & Engineering,6-24 mo,Hybrid,5,5,5,3,3,2,2,6,5,5,4,3,2,6,5,1,1,4,4,6,5,5,6,5,5,5,5,6,6,6,5,5,5,4,5
+RESP-0124,train,Annual Benchmark Wave 2027,People & Operations,6-24 mo,Hybrid,4,4,5,2,2,2,1,5,5,4,6,2,2,2,2,2,3,4,3,4,4,6,6,6,4,3,4,5,5,6,3,4,4,4,5
+RESP-0125,val,Annual Benchmark Wave 2027,Customer Support,6-24 mo,On-site,4,3,4,2,4,2,3,3,4,6,6,2,3,3,2,2,2,5,5,5,4,4,6,4,5,4,6,6,5,5,6,6,2,2,1
+RESP-0126,train,Annual Benchmark Wave 2027,Product & Engineering,2+ yr,Remote,5,4,4,4,5,4,4,3,3,2,2,5,6,5,4,6,5,3,2,4,5,3,4,5,4,4,4,5,4,5,4,5,4,5,5
+RESP-0127,test,Annual Benchmark Wave 2027,People & Operations,2+ yr,Hybrid,5,5,5,1,2,2,2,6,6,6,5,4,5,2,2,1,1,5,4,6,5,6,6,6,6,6,6,5,5,4,5,5,6,5,6
+RESP-0128,train,Annual Benchmark Wave 2027,People & Operations,<6 mo,On-site,4,4,5,3,3,3,2,6,4,6,5,2,2,3,1,6,5,4,4,6,6,5,5,6,6,5,5,6,6,6,6,5,5,6,6
+RESP-0129,train,Annual Benchmark Wave 2027,Product & Engineering,2+ yr,Remote,4,4,3,4,4,4,4,1,2,3,3,5,4,4,4,4,6,2,2,3,3,4,5,4,5,5,3,3,3,3,4,5,3,2,2
+RESP-0130,train,Annual Benchmark Wave 2027,Sales & Marketing,6-24 mo,Hybrid,1,3,2,5,4,5,5,3,4,1,1,5,4,3,4,4,6,2,2,3,3,6,6,5,1,2,2,3,4,4,4,4,1,1,1
+RESP-0131,val,Annual Benchmark Wave 2027,Sales & Marketing,<6 mo,Remote,3,3,3,3,3,3,4,3,1,2,3,5,4,5,6,6,4,3,3,2,3,6,5,6,2,2,3,5,3,5,3,2,1,3,1
+RESP-0132,test,Annual Benchmark Wave 2027,Product & Engineering,6-24 mo,Remote,3,3,3,4,5,4,4,1,2,2,1,3,3,5,4,5,5,1,1,5,5,6,6,6,3,2,4,4,5,5,5,5,3,4,4
+RESP-0133,train,Annual Benchmark Wave 2027,Customer Support,6-24 mo,Hybrid,5,4,4,2,3,2,2,5,6,4,5,3,3,2,2,2,2,6,3,6,6,4,5,6,6,6,6,4,6,6,6,4,1,2,3
+RESP-0134,train,Annual Benchmark Wave 2027,Customer Support,<6 mo,On-site,4,3,4,1,2,2,2,6,6,4,4,5,6,2,3,1,1,5,5,6,6,5,5,5,4,5,5,5,5,5,5,5,5,5,5
+RESP-0135,test,Annual Benchmark Wave 2027,Customer Support,<6 mo,Remote,3,3,3,3,3,3,3,3,2,4,3,4,4,5,6,2,2,3,3,4,4,5,6,5,1,2,2,5,3,4,6,5,1,2,2
+RESP-0136,train,Annual Benchmark Wave 2027,Sales & Marketing,<6 mo,Hybrid,4,3,4,4,4,4,4,4,5,3,5,6,5,2,3,5,5,4,3,5,4,5,6,6,2,2,3,4,4,5,6,4,3,3,3
+RESP-0137,train,Annual Benchmark Wave 2027,Product & Engineering,2+ yr,Hybrid,4,4,4,4,5,5,5,2,3,2,3,3,3,3,3,6,5,1,1,3,3,5,6,5,5,4,4,4,5,6,4,4,3,2,3
+RESP-0138,val,Annual Benchmark Wave 2027,Product & Engineering,2+ yr,Hybrid,4,3,4,3,2,3,3,3,4,1,1,3,3,5,5,4,5,3,2,4,3,6,5,5,5,5,5,5,5,5,6,6,5,5,5
+RESP-0139,train,Annual Benchmark Wave 2027,Product & Engineering,2+ yr,Remote,4,4,4,3,3,4,3,2,3,4,2,4,4,4,4,5,6,2,2,4,3,4,3,4,5,4,4,6,6,5,5,5,4,2,4
+RESP-0140,train,Annual Benchmark Wave 2027,Sales & Marketing,6-24 mo,Hybrid,2,4,2,3,3,4,4,4,3,2,2,3,4,6,5,4,5,3,3,5,3,6,6,5,3,5,5,4,3,4,4,3,3,3,3
+RESP-0141,train,Annual Benchmark Wave 2027,Customer Support,6-24 mo,Hybrid,2,3,3,5,3,3,5,3,2,2,2,3,3,5,6,6,5,3,3,3,4,3,4,3,2,2,4,6,5,5,4,6,2,2,3
+RESP-0142,val,Annual Benchmark Wave 2027,Customer Support,2+ yr,Hybrid,3,3,3,1,2,2,1,4,2,5,5,2,3,5,5,3,3,5,3,4,3,4,4,4,4,2,3,4,4,5,4,4,3,2,2
+RESP-0143,test,Annual Benchmark Wave 2027,Product & Engineering,2+ yr,Remote,4,4,3,5,5,4,5,2,2,3,2,5,5,4,5,5,6,1,1,3,4,4,3,5,4,5,5,6,6,4,4,5,6,6,5
+RESP-0144,train,Annual Benchmark Wave 2027,Product & Engineering,2+ yr,Remote,3,4,3,4,5,5,5,3,2,2,2,4,3,3,3,6,6,1,1,6,6,5,3,4,4,5,3,5,5,6,4,4,5,5,4
+RESP-0145,train,Annual Benchmark Wave 2027,Sales & Marketing,<6 mo,On-site,3,3,4,3,3,3,4,4,4,5,5,4,4,5,4,4,4,3,2,5,5,5,5,5,4,5,5,2,3,3,4,3,3,3,4
+RESP-0146,train,Annual Benchmark Wave 2027,Product & Engineering,2+ yr,Remote,4,5,4,4,5,4,5,3,3,1,1,3,5,5,6,5,5,1,3,5,5,6,5,6,5,5,4,5,5,5,5,5,4,4,4
+RESP-0147,train,Annual Benchmark Wave 2027,Customer Support,6-24 mo,On-site,4,3,4,2,2,1,4,4,3,5,5,4,4,3,2,4,3,5,4,5,5,4,3,4,3,4,3,4,4,4,5,6,4,5,4
+RESP-0148,train,Annual Benchmark Wave 2027,People & Operations,2+ yr,On-site,4,3,4,3,3,2,3,5,4,5,5,3,3,3,2,3,4,5,4,5,4,6,5,5,3,3,2,4,4,5,5,4,4,4,3
+RESP-0149,train,Annual Benchmark Wave 2027,Legal & Compliance,<6 mo,Remote,3,3,4,4,3,3,3,2,3,3,4,3,3,4,4,4,3,4,4,5,5,4,4,4,3,3,3,3,4,3,3,5,6,6,5
+RESP-0150,train,Annual Benchmark Wave 2027,Customer Support,6-24 mo,Remote,3,3,3,5,4,3,3,2,2,5,4,4,4,5,5,6,6,3,3,3,3,4,5,6,2,3,2,4,4,4,5,5,4,4,4
+RESP-0151,train,Annual Benchmark Wave 2027,Product & Engineering,6-24 mo,Remote,4,4,4,4,4,3,4,3,4,4,5,2,2,3,2,4,5,4,3,4,5,6,6,5,4,6,5,5,6,6,4,5,6,5,5
+RESP-0152,test,Annual Benchmark Wave 2027,Product & Engineering,6-24 mo,Remote,3,4,3,3,4,4,4,2,3,2,2,4,3,4,3,5,5,4,4,4,5,4,4,3,6,5,5,4,5,5,4,4,4,5,5
+RESP-0153,train,Annual Benchmark Wave 2027,Legal & Compliance,2+ yr,Hybrid,4,4,4,4,3,2,3,5,5,4,3,3,3,3,3,1,1,5,5,4,4,5,4,5,4,3,4,6,5,4,6,6,4,5,3
+RESP-0154,test,Annual Benchmark Wave 2027,Sales & Marketing,2+ yr,Remote,4,4,4,4,3,4,4,4,3,3,3,6,6,6,4,6,5,4,4,4,3,4,4,5,4,4,3,4,5,4,5,5,3,4,3
+RESP-0155,train,Annual Benchmark Wave 2027,Product & Engineering,6-24 mo,Hybrid,3,4,3,4,5,4,4,2,2,2,2,4,3,4,4,4,4,2,2,4,5,5,5,6,6,5,6,5,6,5,5,4,5,6,4
+RESP-0156,train,Annual Benchmark Wave 2027,Customer Support,<6 mo,Remote,5,3,4,4,3,3,4,3,2,2,3,5,4,4,5,6,6,3,2,6,6,3,4,4,2,1,1,3,4,5,6,5,2,2,3
+RESP-0157,test,Annual Benchmark Wave 2027,People & Operations,6-24 mo,On-site,4,5,4,2,2,2,2,6,6,1,1,1,2,3,1,1,3,6,6,5,6,5,5,5,5,6,5,6,5,5,6,6,5,6,4
+RESP-0158,train,Annual Benchmark Wave 2027,Product & Engineering,2+ yr,Remote,4,4,4,3,4,4,3,3,3,3,3,3,5,3,3,6,4,1,2,5,5,4,4,5,4,5,4,5,5,5,5,5,5,4,4
+RESP-0159,train,Annual Benchmark Wave 2027,Sales & Marketing,<6 mo,Hybrid,3,2,2,4,4,4,5,4,3,3,3,5,5,5,6,5,3,3,2,3,3,3,3,4,2,4,3,3,4,5,2,3,3,4,3
+RESP-0160,train,Annual Benchmark Wave 2027,Product & Engineering,<6 mo,Remote,3,3,2,3,4,5,4,2,2,1,1,4,4,5,5,5,6,2,3,4,3,4,4,5,3,4,3,4,4,4,3,4,3,3,4
+RESP-0161,train,Annual Benchmark Wave 2027,Sales & Marketing,2+ yr,Hybrid,5,4,5,2,3,2,4,3,5,5,5,3,2,3,3,6,6,5,4,5,5,5,5,6,5,5,6,6,6,4,4,6,5,4,4
+RESP-0162,test,Annual Benchmark Wave 2027,Legal & Compliance,2+ yr,Remote,3,3,3,3,2,3,2,3,3,4,4,3,2,3,3,5,5,5,4,6,6,5,4,6,4,4,4,5,4,5,4,3,3,4,4
+RESP-0163,train,Annual Benchmark Wave 2027,People & Operations,2+ yr,Remote,5,4,4,3,3,3,2,5,4,6,5,1,2,3,2,2,3,4,4,5,4,4,5,5,4,5,5,4,5,4,3,4,5,5,5
+RESP-0164,train,Annual Benchmark Wave 2027,Legal & Compliance,6-24 mo,Hybrid,4,4,4,2,3,2,3,5,4,4,5,2,4,4,2,3,2,4,4,4,5,5,5,5,4,4,5,4,5,4,5,5,4,4,4
+RESP-0165,val,Annual Benchmark Wave 2027,Product & Engineering,6-24 mo,Hybrid,4,4,4,4,5,5,5,3,3,2,2,4,5,4,3,6,5,1,1,6,6,5,5,5,4,4,4,6,5,6,6,5,5,5,4
+RESP-0166,train,Annual Benchmark Wave 2027,Customer Support,<6 mo,Remote,3,3,3,3,4,4,3,2,2,2,3,3,3,6,6,5,5,2,2,5,3,3,3,3,2,1,2,5,5,5,5,5,3,2,2
+RESP-0167,val,Annual Benchmark Wave 2027,People & Operations,2+ yr,Remote,4,3,3,2,2,2,2,3,4,6,5,4,2,3,4,4,3,5,3,5,6,2,3,3,3,4,3,4,4,4,6,5,6,5,6
+RESP-0168,val,Annual Benchmark Wave 2027,Sales & Marketing,6-24 mo,Hybrid,3,4,4,4,4,4,3,2,2,2,1,4,3,6,6,5,4,3,3,6,6,4,3,3,2,2,1,3,2,2,6,4,4,2,2
+RESP-0169,test,Annual Benchmark Wave 2027,People & Operations,6-24 mo,Hybrid,2,2,3,2,4,3,3,3,3,2,3,3,1,4,3,3,3,5,5,3,4,4,4,3,3,3,5,5,4,4,5,5,4,4,3
+RESP-0170,train,Annual Benchmark Wave 2027,Customer Support,<6 mo,Hybrid,4,4,2,2,3,2,2,5,3,5,5,2,3,4,3,5,3,6,4,3,4,5,5,5,2,2,3,5,5,5,6,6,3,3,3
+RESP-0171,test,Annual Benchmark Wave 2027,Product & Engineering,<6 mo,Remote,3,4,4,5,5,5,5,2,2,2,3,3,3,5,4,5,5,2,3,5,5,3,4,5,5,4,6,5,4,4,6,5,4,4,3
+RESP-0172,train,Annual Benchmark Wave 2027,Sales & Marketing,6-24 mo,Hybrid,3,4,3,1,1,1,2,4,6,5,5,2,2,3,2,2,2,6,5,6,5,4,6,5,2,2,1,5,5,6,6,5,6,5,5
+RESP-0173,test,Annual Benchmark Wave 2027,Product & Engineering,<6 mo,Hybrid,4,3,4,4,4,5,3,2,4,2,4,4,4,5,4,4,6,2,4,3,3,4,4,4,5,5,5,4,5,3,4,4,2,3,2
+RESP-0174,train,Annual Benchmark Wave 2027,Product & Engineering,2+ yr,Hybrid,5,5,5,5,5,4,4,4,5,4,4,3,2,4,4,4,5,3,3,5,6,6,6,6,6,6,6,6,5,6,6,5,5,6,6
+RESP-0175,val,Annual Benchmark Wave 2027,Customer Support,6-24 mo,Remote,3,2,3,3,2,3,3,3,2,4,4,2,2,4,5,2,3,3,3,5,5,5,4,4,1,2,1,4,4,5,6,6,4,3,4
+RESP-0176,train,Annual Benchmark Wave 2027,People & Operations,6-24 mo,Hybrid,2,3,4,2,2,2,2,2,3,5,5,4,3,5,4,1,1,6,4,4,5,4,5,4,2,3,2,3,4,2,5,6,5,4,4
+RESP-0177,train,Annual Benchmark Wave 2027,Sales & Marketing,6-24 mo,Remote,2,2,2,4,4,3,4,3,2,2,3,4,4,6,6,5,5,3,2,5,2,6,4,5,4,3,3,5,4,4,3,3,2,2,2
+RESP-0178,train,Annual Benchmark Wave 2027,Product & Engineering,6-24 mo,Remote,4,4,3,2,4,3,3,3,3,2,3,2,3,3,5,3,4,4,4,5,5,3,3,3,5,6,5,5,6,6,5,5,4,3,3
+RESP-0179,train,Annual Benchmark Wave 2027,Legal & Compliance,6-24 mo,Hybrid,4,4,4,2,2,2,2,4,3,5,5,3,2,2,3,2,1,5,6,4,4,5,5,5,1,1,1,6,4,5,4,5,5,5,6
+RESP-0180,train,Annual Benchmark Wave 2027,Customer Support,<6 mo,Hybrid,2,3,2,3,2,3,3,1,1,4,6,3,4,5,5,3,4,4,4,3,4,1,2,2,2,2,2,3,5,4,4,4,2,3,2
+RESP-0181,test,Annual Benchmark Wave 2027,People & Operations,6-24 mo,On-site,4,4,4,2,2,1,3,6,6,5,3,5,3,3,3,2,2,6,6,3,4,6,5,6,4,4,5,5,4,5,5,4,4,5,5
+RESP-0182,val,Annual Benchmark Wave 2027,People & Operations,<6 mo,Hybrid,4,3,4,3,3,3,4,4,6,4,4,3,4,4,5,4,3,3,5,6,6,4,4,6,4,4,4,4,5,5,4,5,3,2,2
+RESP-0183,train,Annual Benchmark Wave 2027,Customer Support,<6 mo,Remote,3,3,3,4,4,4,4,3,3,3,1,4,4,6,6,6,6,2,3,2,2,4,3,3,3,3,2,4,5,5,3,3,4,2,2
+RESP-0184,val,Annual Benchmark Wave 2027,Product & Engineering,6-24 mo,Remote,5,4,5,3,3,4,4,3,2,2,1,5,4,4,3,5,5,3,3,3,5,5,5,5,5,4,3,5,5,5,4,5,3,4,4
+RESP-0185,train,Annual Benchmark Wave 2027,Customer Support,2+ yr,Hybrid,4,5,4,2,3,3,2,4,5,5,6,2,2,6,5,1,1,5,5,5,4,6,6,5,5,4,5,6,6,6,6,6,4,4,5
+RESP-0186,train,Annual Benchmark Wave 2027,Product & Engineering,6-24 mo,Hybrid,3,3,3,4,3,3,3,4,3,3,3,3,2,3,3,5,5,3,3,4,4,3,3,2,3,3,4,5,5,4,4,5,5,5,5
+RESP-0187,train,Annual Benchmark Wave 2027,Product & Engineering,<6 mo,Hybrid,5,5,5,3,4,4,3,3,3,3,3,4,4,3,4,5,6,2,2,3,2,6,4,5,3,3,4,4,4,5,2,3,4,2,3
+RESP-0188,train,Annual Benchmark Wave 2027,Customer Support,6-24 mo,Hybrid,4,3,4,3,3,3,4,4,5,3,3,4,1,4,4,4,4,4,4,4,3,4,4,4,4,4,4,4,4,4,5,6,1,2,1
+RESP-0189,train,Annual Benchmark Wave 2027,Product & Engineering,<6 mo,Remote,4,4,4,2,1,2,2,4,5,4,4,3,2,2,2,2,1,5,5,4,5,4,5,5,1,2,1,4,6,6,4,5,6,5,5
+RESP-0190,val,Annual Benchmark Wave 2027,Sales & Marketing,<6 mo,Hybrid,4,4,4,3,4,4,2,3,3,3,3,2,3,4,4,5,5,4,4,5,5,4,4,5,4,4,3,2,4,3,5,5,3,2,2
+RESP-0191,train,Annual Benchmark Wave 2027,People & Operations,2+ yr,On-site,3,3,3,4,3,3,3,4,4,4,3,2,4,3,5,4,3,5,5,4,5,5,6,5,2,2,3,4,6,5,4,6,4,5,4
+RESP-0192,train,Annual Benchmark Wave 2027,Product & Engineering,2+ yr,Remote,5,4,5,4,4,5,5,3,3,2,2,3,2,5,4,4,5,2,1,4,4,5,6,6,6,5,5,5,6,4,5,4,5,6,6
+RESP-0193,train,Annual Benchmark Wave 2027,Sales & Marketing,<6 mo,Remote,3,4,3,4,5,4,4,3,3,4,4,4,5,4,4,5,5,4,3,4,5,6,5,4,5,4,3,5,5,4,4,4,3,4,3
+RESP-0194,train,Annual Benchmark Wave 2027,Customer Support,2+ yr,Remote,3,3,3,3,2,3,3,5,4,4,4,4,4,4,5,2,3,4,3,4,6,5,6,5,3,3,3,5,6,5,5,6,4,4,6
+RESP-0195,test,Annual Benchmark Wave 2027,Sales & Marketing,6-24 mo,Remote,5,3,4,4,3,5,3,3,4,2,2,6,6,5,4,3,5,3,3,4,4,5,6,5,5,4,5,3,4,3,4,4,2,1,1
+RESP-0196,train,Annual Benchmark Wave 2027,People & Operations,<6 mo,Hybrid,4,4,5,2,2,2,2,4,4,5,3,3,4,5,5,3,4,4,4,4,4,4,4,5,3,4,3,5,4,4,4,3,2,3,4
+RESP-0197,train,Annual Benchmark Wave 2027,Customer Support,2+ yr,Remote,2,4,3,5,4,4,4,1,2,2,2,3,3,6,6,5,5,1,1,3,4,3,4,3,1,2,1,3,3,4,5,5,3,2,2
+RESP-0198,val,Annual Benchmark Wave 2027,Product & Engineering,6-24 mo,Remote,4,5,5,3,2,3,2,4,3,6,4,6,5,1,2,3,1,5,4,4,5,6,6,6,6,5,5,6,5,5,5,5,6,5,5
+RESP-0199,train,Annual Benchmark Wave 2027,Sales & Marketing,6-24 mo,Remote,4,4,4,4,3,3,4,3,4,4,4,5,5,3,3,5,4,3,3,4,3,5,4,4,2,3,2,4,3,3,4,5,2,3,2
+RESP-0200,train,Annual Benchmark Wave 2027,Legal & Compliance,2+ yr,Remote,3,3,2,4,5,4,5,2,3,1,2,5,5,5,4,5,5,5,5,6,5,4,3,4,4,2,3,3,3,3,5,6,2,2,1
+RESP-0201,val,Annual Benchmark Wave 2027,Sales & Marketing,6-24 mo,On-site,2,3,1,4,4,4,5,1,1,3,1,4,4,5,5,5,4,3,3,4,5,2,3,4,3,3,2,6,6,5,4,3,1,1,1
+RESP-0202,train,Annual Benchmark Wave 2027,People & Operations,2+ yr,On-site,5,4,5,2,4,2,3,4,4,5,6,5,5,3,2,1,2,5,5,5,5,5,5,4,5,6,6,5,6,5,4,6,6,5,5
+RESP-0203,train,Annual Benchmark Wave 2027,Sales & Marketing,<6 mo,Hybrid,4,4,3,2,3,1,2,5,4,5,6,3,2,3,4,2,2,4,3,5,5,5,5,4,5,5,5,5,5,4,5,5,2,3,1
+RESP-0204,train,Annual Benchmark Wave 2027,People & Operations,2+ yr,Hybrid,3,4,3,3,3,2,3,4,3,3,3,3,3,4,3,4,2,5,6,6,6,4,4,4,4,3,4,6,4,6,3,3,3,4,4
+RESP-0205,test,Annual Benchmark Wave 2027,Customer Support,<6 mo,Remote,2,3,3,3,3,4,4,3,2,2,2,5,4,6,6,5,5,4,3,3,4,6,5,6,2,2,3,5,4,4,4,4,3,4,4
+RESP-0206,train,Annual Benchmark Wave 2027,Product & Engineering,6-24 mo,Remote,3,4,3,4,3,4,3,2,3,4,3,4,4,3,3,4,4,3,2,2,3,4,5,5,3,4,5,4,5,6,4,4,2,4,5
+RESP-0207,train,Annual Benchmark Wave 2027,Product & Engineering,2+ yr,Remote,4,4,4,5,3,4,4,3,4,4,4,4,4,5,2,5,5,2,3,3,3,3,4,3,6,6,6,6,5,6,5,6,4,3,5
+RESP-0208,test,Annual Benchmark Wave 2027,Customer Support,6-24 mo,Remote,3,3,3,5,4,4,4,3,4,1,1,4,3,5,6,6,6,2,2,3,4,5,5,4,2,3,3,4,4,6,5,5,4,3,3
+RESP-0209,train,Annual Benchmark Wave 2027,People & Operations,2+ yr,Hybrid,3,2,4,2,2,2,3,3,4,5,5,2,4,3,3,1,4,4,4,4,4,5,3,5,5,3,3,3,3,5,5,4,4,3,3
+RESP-0210,train,Annual Benchmark Wave 2027,Legal & Compliance,6-24 mo,On-site,5,4,5,3,2,2,2,5,6,4,5,5,5,2,1,3,2,5,5,6,5,6,5,6,4,6,4,6,6,5,6,5,5,5,5
+RESP-0211,train,Annual Benchmark Wave 2027,Sales & Marketing,6-24 mo,Hybrid,3,4,4,3,3,2,3,4,3,2,3,5,5,4,4,4,5,3,4,2,2,3,3,4,5,5,4,3,3,3,4,4,3,4,3
+RESP-0212,train,Annual Benchmark Wave 2027,Customer Support,2+ yr,Hybrid,4,4,4,2,2,2,1,3,3,5,6,3,2,1,2,2,2,5,6,4,5,5,5,6,1,1,3,5,6,5,6,5,6,5,5
+RESP-0213,train,Annual Benchmark Wave 2027,Product & Engineering,6-24 mo,Hybrid,5,4,5,4,4,5,4,3,2,2,2,3,3,6,4,3,4,3,3,4,4,4,4,3,3,3,3,6,6,6,5,6,3,5,5
+RESP-0214,train,Annual Benchmark Wave 2027,Sales & Marketing,6-24 mo,Hybrid,3,3,4,4,5,5,4,3,3,3,4,3,5,5,5,4,5,4,2,3,4,3,3,3,4,5,4,2,4,3,2,2,3,2,3
+RESP-0215,train,Annual Benchmark Wave 2027,Product & Engineering,6-24 mo,Remote,5,4,4,4,3,4,4,2,3,2,4,3,3,3,4,6,6,3,3,4,3,5,4,4,4,6,5,6,5,5,5,5,4,4,4
+RESP-0216,val,Annual Benchmark Wave 2027,Customer Support,2+ yr,Hybrid,4,3,3,3,3,3,3,4,3,6,6,2,3,4,5,3,2,4,4,3,3,4,3,4,4,4,3,6,5,5,6,5,3,4,3
+RESP-0217,train,Annual Benchmark Wave 2027,Product & Engineering,6-24 mo,Remote,4,4,4,3,3,4,3,4,3,2,2,5,6,5,4,5,4,3,3,5,4,5,5,6,4,4,4,6,5,5,6,5,3,3,4
+RESP-0218,test,Annual Benchmark Wave 2027,People & Operations,6-24 mo,Hybrid,5,5,4,3,2,3,3,6,6,4,4,3,3,5,4,3,3,4,4,5,4,5,5,5,6,6,6,3,5,5,4,4,5,4,4
+RESP-0219,train,Annual Benchmark Wave 2027,Product & Engineering,6-24 mo,Hybrid,3,2,2,5,5,4,3,3,2,2,2,4,4,4,2,4,5,2,1,5,4,4,3,4,3,3,4,2,1,3,4,4,4,5,4
+RESP-0220,train,Annual Benchmark Wave 2027,Customer Support,2+ yr,Remote,3,3,3,5,4,4,4,3,2,3,2,5,5,5,6,6,6,3,3,5,6,3,2,3,2,2,3,4,4,4,5,4,3,1,2
+RESP-0221,test,Annual Benchmark Wave 2027,Legal & Compliance,6-24 mo,On-site,2,3,2,3,1,2,3,5,4,3,5,3,3,2,4,3,3,3,2,3,3,3,3,3,5,5,5,4,4,4,5,3,2,2,2
+RESP-0222,val,Annual Benchmark Wave 2027,Sales & Marketing,<6 mo,Hybrid,3,4,3,3,4,4,4,2,3,4,4,6,5,5,5,4,5,2,2,4,4,4,3,4,6,5,6,4,4,3,4,5,3,5,3
+RESP-0223,train,Annual Benchmark Wave 2027,Customer Support,<6 mo,On-site,3,3,3,3,3,2,2,3,3,4,3,2,3,4,4,3,3,4,3,5,5,3,3,3,1,1,3,5,4,4,4,5,2,3,2
+RESP-0224,test,Annual Benchmark Wave 2027,Customer Support,<6 mo,Remote,4,4,3,3,2,2,2,5,3,5,5,2,4,4,2,1,2,6,5,3,6,5,3,5,3,3,2,4,4,4,6,4,4,4,4
+RESP-0225,train,Annual Benchmark Wave 2027,Product & Engineering,2+ yr,Hybrid,3,3,3,5,4,4,4,2,3,3,3,4,4,3,3,6,6,2,3,3,4,4,3,3,2,4,4,6,6,6,4,3,4,3,3
+RESP-0226,train,Annual Benchmark Wave 2027,Legal & Compliance,6-24 mo,Remote,5,4,4,3,3,3,3,4,4,4,5,4,4,5,5,3,3,3,3,4,5,4,5,4,2,3,3,6,6,5,3,4,5,5,4
+RESP-0227,val,Annual Benchmark Wave 2027,Legal & Compliance,2+ yr,Remote,4,4,3,3,3,4,3,3,3,1,3,5,6,4,4,3,3,3,3,3,5,4,5,5,3,3,5,5,4,4,6,5,5,3,4
+RESP-0228,train,Annual Benchmark Wave 2027,Sales & Marketing,2+ yr,Hybrid,3,3,3,5,4,5,4,4,4,1,2,6,6,4,5,5,6,3,3,2,3,5,6,6,4,3,3,4,4,4,2,2,4,4,4
+RESP-0229,train,Annual Benchmark Wave 2027,Sales & Marketing,2+ yr,Remote,4,2,2,4,5,4,4,3,4,2,2,4,4,5,4,3,3,2,2,5,5,3,3,3,5,4,4,5,4,4,5,4,3,2,2
+RESP-0230,test,Annual Benchmark Wave 2027,People & Operations,2+ yr,Remote,3,2,3,4,3,4,5,2,3,2,2,4,4,5,4,5,5,3,3,5,6,4,4,4,3,3,4,3,4,4,5,6,5,6,6
+RESP-0231,train,Annual Benchmark Wave 2027,Product & Engineering,2+ yr,Hybrid,4,4,5,1,2,2,2,4,3,4,5,3,2,1,2,2,2,6,5,5,4,5,5,5,6,6,5,6,6,6,6,5,3,2,3
+RESP-0232,val,Annual Benchmark Wave 2027,Product & Engineering,6-24 mo,Hybrid,4,4,4,4,4,3,4,3,3,2,2,4,4,4,5,4,5,2,2,4,3,5,5,6,3,3,4,6,5,5,4,3,4,4,4
+RESP-0233,test,Annual Benchmark Wave 2027,People & Operations,6-24 mo,Hybrid,5,4,4,3,2,3,2,6,6,5,4,5,6,1,1,1,1,5,6,5,5,5,6,6,5,5,6,6,6,6,5,5,6,6,5
+RESP-0234,train,Annual Benchmark Wave 2027,Sales & Marketing,2+ yr,Hybrid,4,5,5,3,2,3,3,4,4,4,4,4,3,4,3,5,5,3,4,5,5,3,3,4,5,5,4,3,3,3,5,4,2,2,3
+RESP-0235,train,Annual Benchmark Wave 2027,Product & Engineering,2+ yr,Remote,4,3,3,4,3,4,4,4,3,1,1,2,4,3,4,3,5,3,2,4,4,4,4,4,3,5,4,5,5,5,5,4,3,4,3
+RESP-0236,train,Annual Benchmark Wave 2027,Sales & Marketing,6-24 mo,Remote,3,3,2,2,4,3,3,3,3,5,4,5,5,6,5,3,4,2,2,4,5,3,4,3,3,4,3,3,3,3,3,4,2,3,2
+RESP-0237,train,Annual Benchmark Wave 2027,Product & Engineering,<6 mo,Hybrid,4,4,4,5,4,5,3,2,2,2,1,4,3,4,4,5,4,2,2,6,6,5,5,3,4,5,4,4,4,5,5,3,2,4,3
+RESP-0238,train,Annual Benchmark Wave 2027,Product & Engineering,6-24 mo,Remote,5,5,5,2,3,3,3,3,4,2,3,3,3,4,4,4,5,2,1,4,3,5,5,5,6,5,5,4,4,5,6,4,4,4,4
+RESP-0239,train,Annual Benchmark Wave 2027,Customer Support,6-24 mo,Remote,3,3,3,4,4,3,4,3,3,2,1,5,4,5,5,5,6,3,3,3,3,5,5,4,3,3,2,4,4,3,6,5,1,2,2
+RESP-0240,val,Annual Benchmark Wave 2027,Product & Engineering,2+ yr,Remote,4,5,5,2,2,2,2,6,6,5,4,2,4,2,2,3,2,5,5,4,4,5,5,6,6,5,3,5,6,6,5,6,1,1,2
+RESP-0241,train,Annual Benchmark Wave 2027,People & Operations,6-24 mo,Hybrid,3,3,2,4,4,3,4,5,4,1,1,4,2,5,4,5,5,4,5,4,4,6,6,6,5,3,3,3,3,3,5,5,4,3,4
+RESP-0242,train,Annual Benchmark Wave 2027,Customer Support,6-24 mo,Remote,2,3,3,2,2,3,2,2,2,5,5,5,4,5,5,1,3,2,3,4,3,3,4,4,3,3,3,6,4,6,5,6,4,4,4
+RESP-0243,train,Annual Benchmark Wave 2027,Product & Engineering,6-24 mo,Hybrid,5,3,3,4,4,4,4,3,2,1,1,5,4,2,2,5,5,2,1,2,2,3,4,4,4,4,4,6,6,5,4,3,4,4,4
+RESP-0244,val,Annual Benchmark Wave 2027,Product & Engineering,6-24 mo,Remote,4,5,5,2,2,2,1,4,5,1,1,2,1,1,2,3,3,5,4,5,6,5,5,4,6,6,5,6,6,5,5,5,5,6,6
+RESP-0245,train,Annual Benchmark Wave 2027,Product & Engineering,6-24 mo,Hybrid,4,4,3,2,2,3,2,4,5,5,6,3,3,3,2,6,5,4,4,5,5,5,5,5,4,5,4,6,4,5,5,6,6,5,6
+RESP-0246,val,Annual Benchmark Wave 2027,Customer Support,<6 mo,Hybrid,3,4,4,2,2,3,2,4,4,4,4,2,2,4,4,2,3,5,5,4,5,6,5,5,3,2,1,6,5,5,4,5,3,2,3
+RESP-0247,train,Annual Benchmark Wave 2027,Customer Support,6-24 mo,Remote,4,3,4,2,1,3,3,6,6,4,5,6,5,2,1,3,2,3,5,3,4,6,5,6,5,5,6,5,6,6,5,6,4,4,4
+RESP-0248,val,Annual Benchmark Wave 2027,Product & Engineering,6-24 mo,Remote,3,3,3,4,4,4,4,2,3,1,1,3,4,5,3,6,6,2,1,4,3,3,5,4,3,4,3,5,4,5,6,6,4,4,4
+RESP-0249,train,Annual Benchmark Wave 2027,People & Operations,<6 mo,Remote,4,4,4,3,4,2,3,4,3,2,2,3,3,4,2,5,4,4,4,4,5,3,4,4,5,3,5,5,5,5,4,4,3,4,3
+RESP-0250,train,Annual Benchmark Wave 2027,Product & Engineering,6-24 mo,Remote,3,4,3,4,4,3,2,3,4,5,5,3,3,4,4,5,3,4,5,4,5,5,3,5,3,3,3,6,6,6,5,5,2,2,3
+RESP-0251,train,Annual Benchmark Wave 2027,People & Operations,6-24 mo,Hybrid,4,4,5,3,2,2,2,4,4,6,6,1,3,2,1,4,5,4,3,6,6,6,5,4,5,4,4,4,5,4,6,5,4,5,4
+RESP-0252,test,Annual Benchmark Wave 2027,Customer Support,<6 mo,Remote,3,4,4,2,4,3,3,3,4,3,4,2,3,5,5,5,4,4,3,3,3,6,6,5,3,2,2,6,5,4,5,5,4,3,3
+RESP-0253,train,Annual Benchmark Wave 2027,Product & Engineering,2+ yr,Remote,4,3,4,5,5,4,3,4,4,4,4,4,3,3,4,4,6,2,3,4,4,4,3,4,4,5,4,4,3,4,4,6,4,3,4
+RESP-0254,train,Annual Benchmark Wave 2027,Product & Engineering,6-24 mo,Hybrid,4,4,3,3,3,3,3,3,4,3,3,3,5,5,3,5,6,2,3,3,5,4,6,5,5,4,5,6,4,4,5,5,3,4,3
+RESP-0255,val,Annual Benchmark Wave 2027,Customer Support,2+ yr,Remote,5,5,5,2,2,3,3,5,4,2,3,2,1,2,1,2,2,6,5,4,5,5,5,6,5,5,5,5,5,5,5,5,5,5,5
+RESP-0256,test,Annual Benchmark Wave 2027,Customer Support,6-24 mo,Remote,2,3,2,3,3,3,3,3,3,4,3,3,4,6,5,3,3,5,4,5,6,3,3,4,2,1,3,4,3,4,4,6,3,4,4
+RESP-0257,train,Annual Benchmark Wave 2027,Customer Support,2+ yr,Remote,4,4,4,3,3,2,3,3,4,5,5,3,3,6,5,4,3,5,3,4,5,5,6,6,3,3,3,5,4,4,5,6,4,4,4
+RESP-0258,train,Annual Benchmark Wave 2027,Sales & Marketing,<6 mo,Hybrid,3,2,3,4,4,4,4,1,3,3,3,5,5,5,5,5,5,3,4,4,3,4,3,3,3,2,2,5,3,4,2,2,3,3,5
+RESP-0259,train,Annual Benchmark Wave 2027,Legal & Compliance,<6 mo,Hybrid,3,3,3,3,4,4,4,3,3,2,1,5,5,3,3,6,6,3,3,4,4,5,6,4,3,3,2,4,5,3,4,4,4,5,3
+RESP-0260,train,Annual Benchmark Wave 2027,Sales & Marketing,6-24 mo,Hybrid,4,4,4,3,3,3,3,4,4,6,5,1,3,2,3,5,5,5,5,5,6,5,5,5,6,5,6,5,5,4,5,3,6,5,6
+RESP-0261,test,Annual Benchmark Wave 2027,Product & Engineering,2+ yr,On-site,2,2,3,4,4,5,4,1,2,2,3,5,5,4,5,5,6,1,1,3,2,2,2,3,5,6,5,4,6,5,4,4,5,5,5
+RESP-0262,test,Annual Benchmark Wave 2027,Product & Engineering,2+ yr,On-site,2,2,4,4,4,4,4,2,2,2,1,4,3,4,2,5,4,3,3,3,3,3,3,3,5,4,4,4,3,4,4,4,2,4,5
+RESP-0263,train,Annual Benchmark Wave 2027,People & Operations,6-24 mo,Remote,4,4,3,3,2,2,4,4,3,5,3,3,4,4,5,5,5,4,3,2,3,4,5,5,3,5,4,4,3,5,3,5,4,5,3
+RESP-0264,train,Annual Benchmark Wave 2027,People & Operations,2+ yr,Hybrid,5,4,4,3,2,2,1,3,5,6,6,2,2,2,3,1,2,6,5,4,5,5,6,6,6,6,6,5,4,5,6,5,2,1,2
+RESP-0265,train,Annual Benchmark Wave 2027,Customer Support,6-24 mo,Remote,2,3,2,4,4,4,4,3,3,3,3,2,3,5,5,5,6,4,1,5,4,6,6,4,3,3,2,4,6,4,5,5,3,3,3
+RESP-0266,train,Annual Benchmark Wave 2027,Customer Support,6-24 mo,Hybrid,2,2,3,3,4,3,2,4,3,4,5,4,4,4,5,3,4,5,5,2,2,5,5,6,3,3,4,3,2,3,5,6,3,3,3
+RESP-0267,test,Annual Benchmark Wave 2027,Customer Support,<6 mo,Hybrid,4,3,3,3,4,2,3,3,4,4,4,5,4,4,3,3,2,4,4,4,3,6,4,5,3,3,2,5,5,6,5,5,2,2,2
+RESP-0268,train,Annual Benchmark Wave 2027,Legal & Compliance,2+ yr,On-site,4,4,4,3,3,3,3,4,4,5,5,3,3,4,5,3,3,3,3,5,4,4,5,3,5,6,4,5,5,5,6,5,6,6,6
+RESP-0269,train,Annual Benchmark Wave 2027,Sales & Marketing,2+ yr,Hybrid,2,2,3,5,4,3,4,4,3,2,2,5,5,5,5,5,5,1,1,3,3,5,5,6,4,4,4,2,4,2,4,4,3,3,3
+RESP-0270,train,Annual Benchmark Wave 2027,Product & Engineering,2+ yr,On-site,3,4,4,5,3,4,4,2,3,2,1,3,3,5,5,5,5,2,2,3,3,3,3,3,3,4,3,6,5,6,5,5,3,4,4
+RESP-0271,train,Annual Benchmark Wave 2027,Customer Support,2+ yr,Remote,3,3,4,4,3,4,3,3,3,5,4,3,4,6,6,1,2,4,4,3,4,4,5,5,4,3,3,3,3,4,4,4,2,2,2
+RESP-0272,val,Annual Benchmark Wave 2027,Sales & Marketing,<6 mo,Remote,3,3,3,3,3,2,3,5,4,2,2,4,4,6,5,5,6,2,3,4,4,6,4,5,3,4,4,4,3,4,3,4,3,4,3
+RESP-0273,train,Annual Benchmark Wave 2027,Customer Support,6-24 mo,Remote,4,4,4,1,2,1,1,4,4,6,6,2,2,2,1,3,2,6,5,5,5,5,4,5,5,5,5,5,6,5,5,5,2,2,2
+RESP-0274,test,Annual Benchmark Wave 2027,Customer Support,6-24 mo,Hybrid,4,4,2,3,3,4,1,3,2,3,5,2,1,4,6,3,5,5,4,5,4,4,3,3,2,2,1,6,6,5,3,4,3,3,3
+RESP-0275,val,Annual Benchmark Wave 2027,Customer Support,<6 mo,Remote,3,4,3,3,2,3,3,4,2,4,5,4,4,3,5,4,3,4,4,4,3,3,4,3,3,2,3,5,4,4,6,6,3,2,3
+RESP-0276,train,Annual Benchmark Wave 2027,Sales & Marketing,<6 mo,Remote,4,5,5,4,4,4,3,2,2,1,2,5,4,5,4,4,4,4,3,2,4,4,4,4,5,4,4,4,3,4,6,6,3,3,2
+RESP-0277,train,Annual Benchmark Wave 2027,Legal & Compliance,2+ yr,Hybrid,4,3,3,2,3,3,2,4,5,4,3,3,3,3,3,3,3,3,3,4,4,5,6,5,3,3,4,5,5,3,3,4,4,5,5
+RESP-0278,train,Annual Benchmark Wave 2027,People & Operations,6-24 mo,Remote,4,4,3,2,3,2,3,4,6,5,4,4,4,3,3,3,2,6,4,6,6,4,4,5,6,5,4,5,4,4,5,6,4,4,5
+RESP-0279,val,Annual Benchmark Wave 2027,Product & Engineering,<6 mo,Hybrid,2,3,4,3,2,3,3,4,3,4,3,5,3,4,4,5,5,3,4,3,2,4,5,4,5,6,5,6,5,6,5,5,4,4,3
+RESP-0280,test,Annual Benchmark Wave 2027,Legal & Compliance,6-24 mo,Remote,3,2,4,3,2,2,3,4,4,2,4,4,5,4,5,4,4,3,5,3,4,4,3,4,3,4,4,4,5,4,4,3,4,4,3
+RESP-0281,test,Annual Benchmark Wave 2027,Customer Support,6-24 mo,Remote,3,3,3,2,2,2,1,4,3,5,6,3,2,3,1,2,1,4,5,5,5,5,4,5,1,1,2,6,4,5,4,4,6,6,5
+RESP-0282,test,Annual Benchmark Wave 2027,People & Operations,6-24 mo,Hybrid,4,4,4,4,4,2,4,4,3,4,6,4,4,4,4,4,3,5,4,3,4,4,4,3,3,5,4,5,5,6,5,5,3,5,4
+RESP-0283,val,Annual Benchmark Wave 2027,Product & Engineering,2+ yr,Remote,4,3,4,4,5,4,4,3,3,2,2,3,3,5,4,4,3,3,3,3,4,5,5,5,5,5,4,5,6,6,5,5,3,4,3
+RESP-0284,train,Annual Benchmark Wave 2027,Customer Support,6-24 mo,Hybrid,4,4,5,2,3,3,3,6,6,6,5,5,5,1,2,2,2,6,5,6,5,5,5,6,6,5,5,6,4,5,5,6,6,6,5
+RESP-0285,train,Annual Benchmark Wave 2027,Customer Support,<6 mo,On-site,5,4,4,2,1,2,3,5,5,4,5,2,2,6,6,1,2,5,6,4,5,6,5,4,5,6,4,6,5,5,5,6,5,5,5
+RESP-0286,train,Annual Benchmark Wave 2027,Sales & Marketing,6-24 mo,On-site,3,3,4,3,3,4,3,2,2,3,3,6,6,4,5,5,4,3,3,4,4,4,3,3,6,5,4,5,5,5,3,4,3,2,2
+RESP-0287,val,Annual Benchmark Wave 2027,Sales & Marketing,<6 mo,Hybrid,5,5,4,2,1,2,2,4,4,5,4,2,1,1,2,4,2,5,5,5,6,5,4,5,5,6,6,5,5,5,6,6,2,2,3
+RESP-0288,test,Annual Benchmark Wave 2027,Product & Engineering,<6 mo,Remote,3,4,4,4,4,4,4,3,3,2,2,3,2,4,6,6,4,3,4,3,4,4,6,5,4,5,6,4,4,5,4,6,3,3,3
+RESP-0289,val,Annual Benchmark Wave 2027,Sales & Marketing,<6 mo,Hybrid,4,4,5,3,4,3,3,4,5,2,2,1,2,2,3,2,2,6,5,6,5,5,6,5,4,4,4,4,5,6,4,4,5,6,5
+RESP-0290,val,Annual Benchmark Wave 2027,Product & Engineering,<6 mo,Remote,4,4,4,5,4,4,3,2,2,3,2,4,3,4,5,6,6,1,1,4,4,6,5,6,4,4,5,4,4,4,5,5,4,5,5
+RESP-0291,test,Annual Benchmark Wave 2027,Sales & Marketing,2+ yr,Hybrid,4,3,4,4,4,4,3,5,4,3,2,2,1,4,3,3,3,3,2,2,5,4,1,3,4,3,5,3,3,4,4,3,4,4,5
+RESP-0292,train,Annual Benchmark Wave 2027,People & Operations,<6 mo,Remote,3,3,3,2,2,2,1,4,6,5,6,1,2,2,2,3,1,5,5,4,5,6,6,6,1,1,3,5,6,5,4,5,6,4,5
+RESP-0293,train,Annual Benchmark Wave 2027,Product & Engineering,2+ yr,Remote,3,3,3,3,4,4,4,3,2,3,1,3,3,4,4,5,6,2,2,3,2,5,4,4,4,4,4,4,3,3,4,4,4,5,4
+RESP-0294,train,Annual Benchmark Wave 2027,Sales & Marketing,2+ yr,On-site,4,4,3,3,3,3,2,4,5,5,6,5,5,4,3,3,2,4,6,6,4,5,5,6,6,5,5,4,4,6,5,5,5,5,5
+RESP-0295,train,Annual Benchmark Wave 2027,Product & Engineering,6-24 mo,Remote,4,3,3,5,4,4,4,3,4,2,1,2,2,4,5,6,6,1,2,4,5,3,3,4,5,4,6,5,5,6,4,4,4,3,3
+RESP-0296,train,Annual Benchmark Wave 2027,Sales & Marketing,6-24 mo,Hybrid,4,3,3,3,2,3,3,3,4,4,4,4,4,4,3,4,3,4,4,5,4,4,5,4,2,1,2,5,5,6,5,5,3,4,3
+RESP-0297,val,Annual Benchmark Wave 2027,People & Operations,6-24 mo,On-site,4,4,4,1,1,2,1,5,4,5,5,2,2,3,2,2,2,6,5,5,6,5,6,4,5,5,5,5,6,5,3,5,1,2,1
+RESP-0298,train,Annual Benchmark Wave 2027,Customer Support,<6 mo,Remote,3,3,4,3,3,4,4,2,3,2,1,4,4,6,6,3,4,3,4,4,3,3,3,3,3,3,4,2,2,2,4,4,2,2,2
+RESP-0299,train,Annual Benchmark Wave 2027,People & Operations,2+ yr,Hybrid,4,5,4,2,2,2,2,4,4,5,5,4,3,3,3,3,3,3,5,4,5,3,3,4,3,5,5,5,4,5,4,3,4,3,4
+RESP-0300,val,Annual Benchmark Wave 2027,Product & Engineering,2+ yr,Hybrid,2,3,3,4,3,3,3,3,3,2,2,3,4,4,4,5,5,3,3,2,3,4,4,4,3,3,3,3,4,3,4,4,2,4,3
+RESP-0301,train,Annual Benchmark Wave 2027,Customer Support,6-24 mo,Hybrid,3,4,4,3,3,3,2,2,2,2,4,3,2,4,4,2,1,3,4,4,4,5,5,5,1,1,3,3,5,5,5,6,3,2,3
+RESP-0302,val,Annual Benchmark Wave 2027,Customer Support,2+ yr,Hybrid,4,3,5,3,2,3,3,2,1,4,4,2,2,6,5,4,4,4,4,5,6,5,5,5,4,3,2,4,6,5,6,6,1,2,1
+RESP-0303,val,Annual Benchmark Wave 2027,Product & Engineering,6-24 mo,Remote,5,5,5,1,2,1,1,6,6,6,5,2,3,1,2,2,1,5,5,5,5,5,6,5,6,6,6,6,6,6,6,5,1,2,2
+RESP-0304,train,Annual Benchmark Wave 2027,Product & Engineering,2+ yr,Remote,5,4,4,4,4,3,4,4,3,4,4,3,4,3,2,5,4,2,3,4,4,4,3,3,5,5,6,5,5,5,6,6,4,5,5
+RESP-0305,test,Annual Benchmark Wave 2027,Product & Engineering,2+ yr,Remote,4,2,3,4,3,2,4,4,4,3,3,2,2,5,4,4,5,3,3,4,5,5,6,4,4,5,4,4,3,4,4,3,5,4,5
+RESP-0306,train,Annual Benchmark Wave 2027,Customer Support,<6 mo,Hybrid,2,2,3,5,3,4,4,1,2,2,3,3,4,3,2,4,3,3,2,4,4,3,2,5,2,2,1,4,5,4,2,4,2,2,3
+RESP-0307,train,Annual Benchmark Wave 2027,People & Operations,6-24 mo,Hybrid,5,5,4,2,2,3,2,6,5,6,5,2,3,6,6,2,2,5,5,5,6,5,6,6,6,5,6,6,6,5,6,6,5,5,4
+RESP-0308,train,Annual Benchmark Wave 2027,Sales & Marketing,<6 mo,Hybrid,3,3,3,3,3,4,4,4,4,1,1,5,4,4,5,6,5,3,3,3,4,5,5,5,4,5,5,2,2,3,6,6,3,2,3
+RESP-0309,val,Annual Benchmark Wave 2027,Product & Engineering,6-24 mo,On-site,4,5,3,4,4,4,4,2,2,1,1,3,3,5,5,5,5,2,1,4,4,3,4,3,4,3,4,4,5,5,4,3,2,3,3
+RESP-0310,train,Annual Benchmark Wave 2027,Sales & Marketing,6-24 mo,On-site,3,4,3,5,4,3,4,3,2,2,2,4,4,5,6,3,3,3,4,4,4,3,4,3,4,4,4,4,4,5,3,4,2,3,2
+RESP-0311,train,Annual Benchmark Wave 2027,Customer Support,2+ yr,Hybrid,2,2,3,2,1,2,2,4,3,5,3,1,2,2,2,3,4,5,4,2,2,5,3,6,2,2,3,4,4,3,4,3,3,3,4
+RESP-0312,test,Annual Benchmark Wave 2027,Sales & Marketing,<6 mo,Hybrid,3,3,3,4,2,4,4,3,3,4,3,2,4,5,5,5,5,3,3,4,3,2,3,3,3,3,3,5,4,5,2,2,1,1,1
+RESP-0313,train,Annual Benchmark Wave 2027,People & Operations,6-24 mo,Hybrid,4,3,4,4,3,3,3,3,5,3,3,3,3,3,2,5,6,4,3,6,6,5,5,5,4,3,4,6,6,6,4,5,5,5,4
+RESP-0314,test,Annual Benchmark Wave 2027,Product & Engineering,6-24 mo,Hybrid,2,3,3,4,4,4,4,2,3,3,2,6,5,4,3,4,6,1,2,4,4,4,4,5,3,2,4,4,4,5,5,4,4,4,5
+RESP-0315,val,Annual Benchmark Wave 2027,People & Operations,6-24 mo,Hybrid,5,3,5,3,2,2,2,5,4,4,4,4,3,5,4,4,3,3,3,4,6,4,5,5,3,3,2,5,4,4,6,5,6,6,6
+RESP-0316,train,Annual Benchmark Wave 2027,People & Operations,2+ yr,On-site,4,5,4,2,2,1,1,5,5,3,4,2,2,5,4,2,3,6,5,5,6,6,6,6,4,5,5,5,6,6,5,5,4,5,5
+RESP-0317,test,Annual Benchmark Wave 2027,Sales & Marketing,<6 mo,Remote,4,4,4,4,5,3,4,2,4,4,3,3,4,5,6,2,2,2,2,3,3,6,5,5,4,3,4,4,4,4,4,5,2,1,3
+RESP-0318,test,Annual Benchmark Wave 2027,Sales & Marketing,6-24 mo,Remote,3,5,4,3,4,3,4,4,3,2,3,4,4,3,3,5,5,2,3,4,3,4,4,4,4,5,5,1,3,3,4,4,3,4,3
+RESP-0319,test,Annual Benchmark Wave 2027,Customer Support,2+ yr,Hybrid,3,4,3,3,3,3,3,4,3,5,4,4,5,2,1,4,4,4,5,4,4,5,4,4,2,2,2,4,4,4,6,5,3,2,5
+RESP-0320,train,Annual Benchmark Wave 2027,Product & Engineering,2+ yr,Remote,5,4,4,3,2,2,1,4,4,6,4,2,2,2,3,5,5,4,4,5,4,5,5,4,4,4,5,5,4,6,6,5,5,5,5
+RESP-0321,test,Annual Benchmark Wave 2027,Sales & Marketing,6-24 mo,Hybrid,3,3,2,4,3,4,3,3,4,3,3,4,2,5,4,3,5,2,1,5,5,4,4,3,3,3,4,5,4,4,4,4,3,3,3
+RESP-0322,val,Annual Benchmark Wave 2027,Customer Support,<6 mo,Hybrid,3,3,4,3,2,2,2,2,4,4,3,3,2,5,5,4,2,2,4,3,4,2,1,2,1,1,2,4,4,5,3,3,2,3,4
+RESP-0323,val,Annual Benchmark Wave 2027,Legal & Compliance,6-24 mo,On-site,4,4,3,2,2,3,3,5,5,5,5,4,4,3,5,1,1,4,3,6,5,6,4,5,5,6,4,5,4,4,4,4,3,4,5
+RESP-0324,val,Annual Benchmark Wave 2027,Product & Engineering,<6 mo,Remote,2,4,3,5,5,4,4,3,2,1,1,4,5,4,4,6,6,3,4,3,4,4,5,4,4,5,4,5,5,5,4,6,4,3,5
+RESP-0325,train,Annual Benchmark Wave 2027,Product & Engineering,<6 mo,Remote,4,3,4,4,4,5,4,3,3,3,5,2,3,3,3,4,4,2,1,4,4,5,5,5,4,4,5,5,5,4,5,4,3,4,5
+RESP-0326,test,Annual Benchmark Wave 2027,Product & Engineering,6-24 mo,Remote,5,4,5,3,2,3,3,5,5,5,3,6,6,2,2,3,1,6,5,5,6,6,6,6,5,6,6,6,5,6,6,6,4,4,6
+RESP-0327,test,Annual Benchmark Wave 2027,People & Operations,6-24 mo,On-site,3,4,4,3,2,1,2,5,5,4,3,2,2,5,4,4,5,5,5,5,5,6,6,6,4,5,4,6,6,6,5,4,5,4,6
+RESP-0328,train,Annual Benchmark Wave 2027,Legal & Compliance,2+ yr,On-site,4,4,3,2,2,1,2,3,3,3,3,2,5,5,3,1,3,3,5,5,4,4,3,4,3,2,4,4,4,5,5,4,5,4,4
+RESP-0329,val,Annual Benchmark Wave 2027,People & Operations,2+ yr,Hybrid,4,3,3,4,4,3,5,2,4,1,2,5,5,3,3,5,5,4,5,4,3,4,4,4,3,3,3,6,5,5,5,5,6,5,5
+RESP-0330,train,Annual Benchmark Wave 2027,Customer Support,6-24 mo,Remote,4,3,4,4,2,4,3,2,2,4,3,4,2,6,4,4,5,5,2,3,3,5,4,5,2,1,1,6,6,6,4,3,2,3,1
+RESP-0331,train,Annual Benchmark Wave 2027,Customer Support,6-24 mo,Remote,4,4,4,2,2,1,2,5,5,4,4,3,3,1,1,2,1,6,6,5,4,5,5,5,4,4,5,6,4,5,4,5,1,2,1
+RESP-0332,test,Annual Benchmark Wave 2027,Product & Engineering,6-24 mo,Remote,3,4,4,3,3,4,4,4,3,2,2,5,5,5,5,5,4,2,2,3,2,5,4,3,4,4,4,4,4,5,4,5,4,4,4
+RESP-0333,train,Annual Benchmark Wave 2027,Product & Engineering,6-24 mo,Remote,4,4,3,4,4,5,4,3,2,2,1,4,3,5,4,5,5,2,2,5,6,5,5,4,4,4,4,6,6,5,5,5,3,5,3
+RESP-0334,train,Annual Benchmark Wave 2027,Customer Support,2+ yr,Remote,3,3,2,5,5,5,5,3,3,1,1,5,5,5,6,5,4,2,2,6,5,4,2,3,1,2,2,4,4,3,4,3,1,1,2
+RESP-0335,val,Annual Benchmark Wave 2027,Sales & Marketing,2+ yr,Remote,3,3,2,4,4,4,4,2,1,2,2,6,5,5,4,5,6,4,2,2,3,1,1,3,3,2,4,2,3,2,4,3,2,1,3
+RESP-0336,train,Annual Benchmark Wave 2027,Sales & Marketing,6-24 mo,Remote,4,4,4,2,3,3,3,3,2,3,4,5,5,5,5,5,5,3,3,5,4,4,4,3,3,4,4,3,4,4,3,3,3,2,3
+RESP-0337,train,Annual Benchmark Wave 2027,People & Operations,6-24 mo,Hybrid,4,4,4,4,4,5,5,3,3,2,2,3,3,3,3,6,6,3,2,3,4,3,5,4,4,4,5,5,4,5,2,4,4,3,3
+RESP-0338,test,Annual Benchmark Wave 2027,Product & Engineering,6-24 mo,Remote,4,3,4,3,2,2,2,4,4,5,5,2,2,3,1,2,2,4,5,5,5,5,6,6,2,2,2,6,5,5,4,6,5,5,6
+RESP-0339,test,Annual Benchmark Wave 2027,Product & Engineering,6-24 mo,Remote,4,4,3,4,5,5,4,3,2,2,3,5,3,3,5,4,5,2,2,3,3,6,4,5,4,3,3,5,5,4,6,5,3,3,3
+RESP-0340,train,Annual Benchmark Wave 2027,Product & Engineering,6-24 mo,Remote,1,2,1,4,4,4,4,3,2,2,1,3,3,3,4,5,4,2,2,3,1,2,4,4,4,4,4,2,2,3,4,2,4,4,5
+RESP-0341,test,Annual Benchmark Wave 2027,Customer Support,<6 mo,Hybrid,5,4,4,3,2,2,3,4,4,4,5,5,4,2,4,2,3,4,4,5,5,6,5,5,4,4,3,5,4,4,5,4,5,5,5
+RESP-0342,val,Annual Benchmark Wave 2027,People & Operations,2+ yr,Hybrid,5,4,4,3,2,2,3,4,5,5,5,3,4,3,2,3,3,5,6,5,5,6,6,6,4,3,4,5,5,5,4,5,4,4,3
+RESP-0343,train,Annual Benchmark Wave 2027,Customer Support,<6 mo,Remote,4,4,4,2,3,2,3,3,3,4,4,3,3,5,5,4,4,5,6,4,5,4,5,6,3,2,2,5,3,5,5,5,2,3,2
+RESP-0344,train,Annual Benchmark Wave 2027,Customer Support,6-24 mo,Hybrid,4,4,4,1,2,3,2,3,2,5,5,3,2,6,6,3,4,3,3,4,4,5,5,5,4,2,4,4,6,6,6,6,3,4,4
+RESP-0345,train,Annual Benchmark Wave 2027,Sales & Marketing,2+ yr,Remote,3,3,3,4,3,3,3,4,3,4,4,6,6,4,4,4,4,4,4,5,4,3,4,5,3,2,3,5,5,4,4,4,3,5,4
+RESP-0346,train,Annual Benchmark Wave 2027,People & Operations,2+ yr,Hybrid,3,4,4,3,4,4,3,5,5,1,1,3,3,6,5,6,6,3,3,5,4,5,4,4,3,4,5,5,5,4,5,6,4,5,4
+RESP-0347,test,Annual Benchmark Wave 2027,Product & Engineering,2+ yr,Remote,4,4,5,3,4,3,3,2,1,4,4,3,2,3,2,5,5,2,1,4,3,6,5,5,6,5,4,5,4,5,4,4,3,5,4
+RESP-0348,test,Annual Benchmark Wave 2027,Sales & Marketing,6-24 mo,Hybrid,4,3,3,4,4,4,4,3,3,2,2,4,4,5,5,4,4,4,3,5,5,4,5,4,4,4,3,4,4,4,6,4,4,4,4
+RESP-0349,val,Annual Benchmark Wave 2027,Customer Support,<6 mo,Remote,3,3,3,4,2,3,3,2,2,4,4,4,4,4,5,4,3,4,3,1,3,4,3,4,3,3,4,3,4,4,3,4,2,2,2
+RESP-0350,test,Annual Benchmark Wave 2027,Customer Support,2+ yr,Remote,2,2,2,4,4,5,3,3,3,2,2,3,4,6,6,4,5,3,3,4,4,3,3,2,3,3,3,5,4,4,6,5,2,3,2
+RESP-0351,test,Annual Benchmark Wave 2027,Customer Support,6-24 mo,Hybrid,5,4,4,2,2,3,3,4,4,3,3,2,2,5,4,2,2,5,5,4,6,5,5,5,1,2,3,4,4,4,5,6,5,4,5
+RESP-0352,train,Annual Benchmark Wave 2027,Customer Support,6-24 mo,Hybrid,3,4,3,3,4,4,3,3,4,1,2,4,4,6,4,4,4,3,4,4,6,5,6,6,2,1,3,4,4,4,6,6,2,3,2
+RESP-0353,train,Annual Benchmark Wave 2027,Sales & Marketing,6-24 mo,Remote,3,4,3,2,3,2,3,4,5,4,5,1,2,1,1,1,2,5,5,6,6,4,4,5,5,5,4,6,5,6,5,5,1,1,2
+RESP-0354,train,Annual Benchmark Wave 2027,Product & Engineering,<6 mo,Remote,3,5,5,1,1,2,2,6,5,6,3,2,2,3,3,3,1,5,5,4,4,6,6,5,1,2,1,5,6,6,5,5,5,4,5
+RESP-0355,train,Annual Benchmark Wave 2027,Product & Engineering,2+ yr,Hybrid,3,5,4,3,2,2,3,3,4,3,3,1,1,2,4,3,3,4,6,4,4,5,5,6,4,4,4,6,6,6,6,6,3,5,5
+RESP-0356,train,Annual Benchmark Wave 2027,Customer Support,<6 mo,On-site,3,4,4,3,3,3,3,6,5,4,5,3,3,5,6,2,2,4,5,4,4,5,6,6,4,5,6,5,5,5,4,6,5,5,6
+RESP-0357,val,Annual Benchmark Wave 2027,Customer Support,<6 mo,Hybrid,4,3,4,3,2,2,1,5,3,6,6,3,3,4,5,3,2,5,5,6,4,4,3,4,3,3,5,5,5,6,5,6,4,5,4
+RESP-0358,train,Annual Benchmark Wave 2027,Sales & Marketing,6-24 mo,On-site,2,4,3,4,3,4,3,1,2,1,1,4,5,5,4,5,4,1,2,3,2,3,4,3,5,4,3,2,3,3,5,4,2,2,3
+RESP-0359,val,Annual Benchmark Wave 2027,Customer Support,6-24 mo,Remote,4,5,4,2,3,2,2,3,4,5,4,2,2,1,1,3,3,4,5,6,6,5,5,5,4,4,5,4,6,5,6,6,2,1,2
+RESP-0360,train,Annual Benchmark Wave 2027,Customer Support,<6 mo,Remote,1,1,2,4,4,3,4,2,1,2,2,3,3,4,4,4,3,3,3,2,2,2,4,1,2,2,2,3,4,3,4,4,3,2,2
+RESP-0361,train,Annual Benchmark Wave 2027,Product & Engineering,6-24 mo,Hybrid,4,4,4,4,4,5,4,2,2,1,2,5,5,4,5,5,5,2,1,4,5,3,4,4,4,4,4,2,3,4,6,6,5,4,4
+RESP-0362,test,Annual Benchmark Wave 2027,Product & Engineering,2+ yr,Hybrid,3,4,5,3,3,3,2,2,3,2,2,2,3,3,3,3,2,4,4,5,4,4,4,5,6,6,5,6,6,6,6,6,5,5,5
+RESP-0363,val,Annual Benchmark Wave 2027,Legal & Compliance,2+ yr,Hybrid,4,4,4,4,4,4,3,4,4,2,1,3,3,6,5,4,6,3,3,4,4,6,5,5,4,5,5,3,3,2,5,3,4,3,3
+RESP-0364,test,Annual Benchmark Wave 2027,People & Operations,6-24 mo,Remote,5,5,5,2,3,2,3,4,4,6,5,6,5,2,1,2,3,6,6,5,6,6,6,6,6,5,5,5,6,6,5,4,6,6,6
+RESP-0365,train,Annual Benchmark Wave 2027,Product & Engineering,<6 mo,Hybrid,3,3,3,4,4,4,4,2,3,1,2,3,2,3,4,6,6,1,1,5,5,6,5,5,5,4,4,4,5,4,6,5,2,4,3
+RESP-0366,train,Annual Benchmark Wave 2027,People & Operations,<6 mo,Remote,4,3,4,3,2,2,3,4,4,4,5,3,3,3,3,3,3,6,4,5,5,4,5,3,4,5,5,6,6,6,5,5,2,3,3
+RESP-0367,train,Annual Benchmark Wave 2027,Product & Engineering,<6 mo,Remote,4,4,4,2,3,2,2,6,6,5,5,2,1,3,3,2,3,6,6,5,4,5,4,6,6,6,6,5,5,5,4,4,2,1,1
+RESP-0368,train,Annual Benchmark Wave 2027,Product & Engineering,6-24 mo,Hybrid,3,3,3,4,3,4,5,3,2,2,2,4,4,4,3,5,4,3,4,3,4,4,4,5,3,2,3,5,4,5,4,5,4,4,4
+RESP-0369,train,Annual Benchmark Wave 2027,Legal & Compliance,2+ yr,Hybrid,4,3,4,3,3,2,3,5,4,6,6,3,2,2,1,5,6,5,6,5,5,5,6,5,6,5,5,6,6,6,6,6,5,6,5
+RESP-0370,test,Annual Benchmark Wave 2027,Product & Engineering,<6 mo,On-site,4,5,4,2,3,3,2,5,4,6,5,2,2,2,2,2,1,5,5,5,6,6,5,6,1,3,2,6,6,5,6,5,5,5,6
+RESP-0371,train,Annual Benchmark Wave 2027,Product & Engineering,6-24 mo,Hybrid,3,3,3,2,3,2,2,5,4,5,6,2,2,3,3,2,2,4,4,3,5,6,6,5,2,1,1,4,6,5,5,6,5,4,6
+RESP-0372,train,Annual Benchmark Wave 2027,People & Operations,2+ yr,Hybrid,4,4,4,3,3,2,2,5,4,2,3,2,4,4,3,2,2,5,4,6,4,5,5,6,5,4,4,6,5,6,4,4,4,4,4
+RESP-0373,test,Annual Benchmark Wave 2027,Sales & Marketing,6-24 mo,Remote,2,2,2,4,4,4,3,2,2,5,5,5,5,5,6,3,5,2,3,2,4,3,3,4,3,4,4,4,4,4,4,3,3,3,3
+RESP-0374,train,Annual Benchmark Wave 2027,Product & Engineering,6-24 mo,Remote,2,3,2,5,5,4,5,2,3,2,2,5,5,4,5,5,6,2,2,2,2,3,3,2,4,2,2,5,6,4,5,3,4,4,5
+RESP-0375,val,Annual Benchmark Wave 2027,Product & Engineering,6-24 mo,Remote,4,4,4,3,3,2,2,5,5,4,4,5,5,1,1,4,3,5,6,6,5,4,6,4,5,4,4,6,4,5,6,5,4,5,5
+RESP-0376,train,Annual Benchmark Wave 2027,Product & Engineering,2+ yr,Hybrid,4,4,4,4,3,3,5,2,3,3,3,4,3,5,4,5,4,2,3,4,6,4,5,5,4,5,4,5,6,6,4,4,5,5,6
+RESP-0377,test,Annual Benchmark Wave 2027,People & Operations,6-24 mo,On-site,4,3,3,3,2,3,2,4,4,4,3,2,2,2,3,3,4,5,5,4,5,4,4,4,3,3,3,5,5,6,4,4,5,4,5
+RESP-0378,train,Annual Benchmark Wave 2027,Customer Support,2+ yr,Hybrid,2,4,3,3,3,3,2,3,3,3,3,4,4,5,4,4,3,3,2,3,2,5,5,4,2,1,2,4,5,5,6,5,1,3,4
+RESP-0379,train,Annual Benchmark Wave 2027,Product & Engineering,<6 mo,Remote,4,4,4,2,3,3,3,3,4,2,3,5,3,4,4,5,5,2,3,3,3,3,4,3,5,4,4,5,6,6,4,5,3,3,4
+RESP-0380,train,Annual Benchmark Wave 2027,Sales & Marketing,6-24 mo,Hybrid,2,3,3,4,4,5,4,4,4,1,1,3,4,3,4,3,4,3,4,4,4,5,6,5,3,4,3,1,2,2,3,4,4,5,4
+RESP-0381,val,Annual Benchmark Wave 2027,Product & Engineering,2+ yr,Hybrid,5,4,4,1,2,2,2,4,5,2,1,2,1,3,3,2,2,5,5,5,6,6,6,6,5,5,5,5,5,6,5,5,4,6,4
+RESP-0382,train,Annual Benchmark Wave 2027,Sales & Marketing,6-24 mo,On-site,3,4,4,2,2,2,3,5,4,3,4,4,3,3,4,4,3,4,5,5,3,5,4,4,4,2,3,3,3,3,4,4,5,4,4
+RESP-0383,val,Annual Benchmark Wave 2027,Legal & Compliance,6-24 mo,Hybrid,2,3,4,4,3,3,3,3,4,5,5,3,3,2,4,3,3,4,4,3,4,3,5,3,3,4,3,5,3,4,3,3,3,4,4
+RESP-0384,train,Annual Benchmark Wave 2027,Product & Engineering,6-24 mo,Remote,5,5,4,3,4,4,4,2,3,3,3,5,4,2,2,6,6,3,4,5,6,5,6,5,5,5,6,5,6,5,5,5,6,4,5
+RESP-0385,test,Annual Benchmark Wave 2027,Customer Support,<6 mo,Remote,4,5,5,2,2,2,2,5,5,4,5,6,6,2,3,2,3,5,5,4,5,5,5,6,5,4,5,4,5,5,5,5,5,5,5
+RESP-0386,train,Annual Benchmark Wave 2027,Product & Engineering,6-24 mo,On-site,4,3,4,4,4,4,4,2,4,1,2,5,4,4,3,5,4,3,4,3,3,4,5,4,5,3,5,5,6,5,4,4,3,4,2
+RESP-0387,val,Annual Benchmark Wave 2027,Product & Engineering,2+ yr,Hybrid,4,4,4,3,3,3,3,6,5,5,4,5,6,1,1,2,3,5,5,4,5,6,5,6,6,6,6,6,6,6,4,5,4,5,5
+RESP-0388,val,Annual Benchmark Wave 2027,Sales & Marketing,6-24 mo,Hybrid,4,4,4,2,3,3,3,5,4,5,4,2,2,3,2,3,2,6,6,6,5,4,4,4,6,5,5,5,4,5,6,6,1,1,1
+RESP-0389,train,Annual Benchmark Wave 2027,People & Operations,6-24 mo,Hybrid,3,4,4,2,4,3,3,5,5,2,2,2,3,2,2,5,5,2,2,4,5,4,4,4,4,4,4,3,4,4,4,5,5,6,6
+RESP-0390,train,Annual Benchmark Wave 2027,Legal & Compliance,<6 mo,Hybrid,5,5,4,1,2,1,2,3,5,5,5,2,1,2,1,1,3,4,5,5,4,5,6,6,2,1,1,5,6,4,6,6,4,5,5
+RESP-0391,train,Annual Benchmark Wave 2027,Legal & Compliance,2+ yr,Remote,3,4,4,4,4,4,5,4,2,2,2,5,4,5,5,4,4,3,3,3,3,4,4,5,2,2,3,5,5,4,5,4,4,5,6
+RESP-0392,train,Annual Benchmark Wave 2027,Customer Support,<6 mo,On-site,3,3,3,3,2,2,2,3,3,5,4,2,3,4,4,2,3,3,3,5,3,4,4,4,1,2,3,5,6,4,5,6,4,3,3
+RESP-0393,train,Annual Benchmark Wave 2027,People & Operations,2+ yr,Hybrid,3,2,2,4,3,4,3,3,3,2,1,5,3,4,5,5,5,4,4,5,6,2,3,4,2,4,3,1,3,4,3,5,4,4,3
+RESP-0394,train,Annual Benchmark Wave 2027,Product & Engineering,<6 mo,Hybrid,3,3,3,3,4,3,4,2,2,3,3,4,3,3,4,5,6,2,1,4,5,4,4,5,3,4,5,5,5,5,4,3,4,4,4
+RESP-0395,train,Annual Benchmark Wave 2027,Product & Engineering,<6 mo,Hybrid,4,4,4,4,3,4,4,1,3,4,4,5,6,4,5,5,4,1,2,5,5,4,5,5,3,5,4,6,5,4,6,6,5,4,6
+RESP-0396,test,Annual Benchmark Wave 2027,Legal & Compliance,6-24 mo,Remote,4,4,4,1,2,2,1,4,4,5,5,2,1,3,2,3,3,4,4,5,5,6,5,5,2,2,2,6,6,6,5,6,6,5,6
+RESP-0397,val,Annual Benchmark Wave 2027,Sales & Marketing,6-24 mo,On-site,3,3,4,2,2,3,2,4,5,5,6,6,6,2,1,2,2,5,6,4,5,6,5,5,5,6,4,5,4,5,4,5,4,5,5
+RESP-0398,train,Annual Benchmark Wave 2027,Product & Engineering,6-24 mo,Hybrid,4,5,4,3,4,4,3,3,3,4,2,2,4,3,2,4,4,3,2,4,5,5,5,4,5,5,4,4,5,5,5,6,5,4,5
+RESP-0399,train,Annual Benchmark Wave 2027,Customer Support,<6 mo,Hybrid,3,3,3,4,3,4,3,2,2,4,4,3,2,5,6,3,2,4,4,2,1,4,5,5,2,1,3,4,4,3,5,5,3,2,3
+RESP-0400,train,Annual Benchmark Wave 2027,Product & Engineering,2+ yr,Remote,3,4,5,4,4,4,4,2,3,1,2,4,4,6,6,5,4,4,3,4,4,6,5,5,5,4,4,4,5,4,4,3,2,2,3
+RESP-0401,val,Annual Benchmark Wave 2027,Sales & Marketing,<6 mo,On-site,4,5,4,1,2,2,2,4,4,5,4,1,1,3,2,2,3,5,5,6,5,5,6,5,4,5,5,4,6,5,5,5,3,2,2
+RESP-0402,train,Annual Benchmark Wave 2027,Sales & Marketing,6-24 mo,Remote,5,2,4,5,5,5,4,3,5,3,1,4,4,6,5,6,6,3,2,3,3,4,5,5,4,5,4,3,3,3,4,5,2,3,2
+RESP-0403,test,Annual Benchmark Wave 2027,Legal & Compliance,<6 mo,Remote,3,3,3,2,3,2,1,3,3,6,4,1,3,3,3,2,2,3,2,3,4,3,4,3,4,5,4,6,5,5,4,4,3,3,4
+RESP-0404,train,Annual Benchmark Wave 2027,Product & Engineering,6-24 mo,Remote,3,3,3,4,3,4,3,4,3,3,2,2,3,3,3,3,5,3,3,4,4,5,5,5,5,4,5,6,5,4,5,5,5,4,3
+RESP-0405,train,Annual Benchmark Wave 2027,Customer Support,<6 mo,Remote,3,3,2,4,3,4,4,2,2,3,3,4,4,5,4,5,4,4,3,3,4,3,3,4,3,3,2,5,4,4,6,6,3,2,3
+RESP-0406,val,Annual Benchmark Wave 2027,Customer Support,6-24 mo,Remote,4,2,4,3,3,4,3,3,4,3,5,3,4,3,3,4,3,5,5,3,3,4,4,5,3,3,3,5,4,4,4,4,4,4,3
+RESP-0407,val,Annual Benchmark Wave 2027,Product & Engineering,2+ yr,Remote,4,4,4,4,3,3,4,4,3,3,3,4,3,3,4,4,5,5,4,4,4,4,5,4,6,5,5,3,5,4,5,6,4,5,5
+RESP-0408,train,Annual Benchmark Wave 2027,Product & Engineering,6-24 mo,Remote,4,3,3,5,4,5,5,3,2,3,3,5,5,4,6,6,5,2,2,5,5,4,4,4,4,3,4,3,5,5,5,5,3,3,4
+RESP-0409,train,Annual Benchmark Wave 2027,Legal & Compliance,6-24 mo,On-site,3,3,3,3,3,3,3,4,5,5,6,1,1,3,3,6,6,2,3,5,5,4,5,4,5,5,6,6,5,4,5,5,6,5,4
+RESP-0410,test,Annual Benchmark Wave 2027,Product & Engineering,<6 mo,Remote,5,5,4,2,2,2,2,4,4,5,4,6,5,4,2,3,2,6,5,5,4,6,5,6,6,5,4,5,6,6,5,4,5,5,4
+RESP-0411,train,Annual Benchmark Wave 2027,People & Operations,2+ yr,On-site,5,3,4,3,4,3,3,3,3,3,4,2,2,5,4,4,4,4,3,6,5,5,6,6,4,5,3,6,6,5,5,3,6,4,5
+RESP-0412,val,Annual Benchmark Wave 2027,Product & Engineering,<6 mo,Remote,5,5,4,1,1,2,2,5,5,5,4,2,2,2,2,3,3,4,4,4,5,6,5,5,4,4,5,5,6,6,6,5,3,3,1
+RESP-0413,val,Annual Benchmark Wave 2027,Customer Support,<6 mo,Hybrid,2,3,3,3,3,3,2,1,2,4,3,3,5,5,6,3,4,4,4,3,3,4,5,5,1,1,1,3,4,4,6,6,3,3,3
+RESP-0414,train,Annual Benchmark Wave 2027,Customer Support,<6 mo,Hybrid,4,4,4,2,2,1,2,3,2,3,4,3,4,6,5,2,3,4,4,4,3,5,5,3,2,2,3,5,6,5,5,5,3,2,3
+RESP-0415,train,Annual Benchmark Wave 2027,People & Operations,6-24 mo,Hybrid,4,3,4,2,3,2,2,3,4,5,4,3,3,2,1,3,2,5,5,4,5,6,5,6,3,2,3,5,6,6,6,5,5,6,5
+RESP-0416,test,Annual Benchmark Wave 2027,Customer Support,6-24 mo,On-site,4,4,5,3,3,3,3,4,3,4,3,4,3,5,5,4,2,4,4,5,4,4,3,4,1,1,1,5,5,6,4,5,3,3,2
+RESP-0417,val,Annual Benchmark Wave 2027,Customer Support,2+ yr,On-site,2,3,2,3,3,3,5,2,2,2,3,4,4,5,4,4,4,5,4,4,3,5,5,5,3,3,3,4,5,5,3,4,4,3,2
+RESP-0418,train,Annual Benchmark Wave 2027,Product & Engineering,6-24 mo,Hybrid,3,4,2,4,4,3,4,2,3,3,2,3,4,3,3,6,4,2,3,4,6,4,5,5,4,4,4,6,5,5,6,4,4,4,4
+RESP-0419,train,Annual Benchmark Wave 2027,Sales & Marketing,6-24 mo,Hybrid,4,3,4,5,4,4,4,2,2,3,2,5,6,4,3,5,6,3,3,5,5,3,3,2,4,3,2,4,2,3,3,4,5,3,4
+RESP-0420,train,Annual Benchmark Wave 2027,Sales & Marketing,2+ yr,Hybrid,4,4,4,3,3,3,3,4,3,4,4,5,6,5,4,6,6,3,3,4,5,3,6,4,3,3,4,4,4,5,6,5,3,3,5
+RESP-0421,train,Annual Benchmark Wave 2027,People & Operations,2+ yr,Remote,3,4,5,5,4,4,4,4,4,2,2,3,2,1,1,6,5,4,3,4,4,4,5,6,3,5,5,5,6,6,4,4,4,4,4
+RESP-0422,train,Annual Benchmark Wave 2027,Sales & Marketing,6-24 mo,Hybrid,4,4,4,4,4,3,3,4,4,5,5,4,4,4,5,4,4,4,3,4,5,6,5,5,4,5,4,4,4,4,6,3,5,4,5
+RESP-0423,train,Annual Benchmark Wave 2027,People & Operations,6-24 mo,Remote,3,4,4,3,3,3,3,4,3,2,4,2,3,5,3,2,3,3,2,5,6,5,4,4,4,4,4,6,6,5,6,5,6,6,5
+RESP-0424,train,Annual Benchmark Wave 2027,Customer Support,<6 mo,Remote,3,3,3,3,4,4,3,2,2,3,1,3,4,4,4,5,4,4,3,2,1,6,6,5,1,2,1,5,5,3,4,3,3,3,3
+RESP-0425,train,Annual Benchmark Wave 2027,Sales & Marketing,<6 mo,Hybrid,3,4,3,5,5,4,5,3,3,1,3,5,4,5,4,6,6,3,3,6,5,5,5,5,4,5,5,5,5,4,5,5,5,5,4
+RESP-0426,train,Annual Benchmark Wave 2027,Product & Engineering,6-24 mo,Hybrid,2,3,2,4,4,4,4,3,3,2,2,4,3,4,3,5,4,4,2,4,4,5,3,3,5,4,3,4,4,5,4,4,4,4,5
+RESP-0427,val,Annual Benchmark Wave 2027,Sales & Marketing,<6 mo,Remote,4,4,3,4,4,4,4,2,4,4,2,6,6,4,4,6,4,3,2,6,4,3,3,4,3,4,3,3,4,3,4,5,3,3,2
+RESP-0428,val,Annual Benchmark Wave 2027,Customer Support,6-24 mo,Hybrid,3,3,3,4,3,2,3,2,4,3,3,2,2,5,6,3,2,4,4,3,3,3,5,3,4,4,4,3,4,4,5,5,2,4,3
+RESP-0429,test,Annual Benchmark Wave 2027,Legal & Compliance,6-24 mo,Hybrid,3,4,4,3,2,2,3,4,4,4,4,4,3,5,4,3,3,3,4,3,3,5,3,4,3,3,3,5,4,6,5,4,4,3,4
+RESP-0430,train,Annual Benchmark Wave 2027,Sales & Marketing,2+ yr,Remote,4,4,4,4,5,4,4,2,2,3,3,6,4,4,6,4,5,4,3,3,2,4,3,4,5,6,5,4,4,4,2,4,3,3,3
+RESP-0431,val,Annual Benchmark Wave 2027,Product & Engineering,<6 mo,Remote,4,3,3,4,4,5,4,3,2,2,1,3,3,4,4,6,5,1,1,5,5,4,4,5,2,2,3,5,5,4,3,3,4,4,4
+RESP-0432,train,Annual Benchmark Wave 2027,People & Operations,6-24 mo,On-site,2,3,2,5,3,4,4,3,4,2,2,4,3,4,3,4,4,2,3,4,4,4,5,4,1,2,1,4,5,4,6,5,4,5,4
+RESP-0433,test,Annual Benchmark Wave 2027,Product & Engineering,6-24 mo,Hybrid,3,4,4,2,3,2,3,2,3,3,3,3,3,3,3,5,5,2,3,4,4,4,4,4,6,4,4,6,5,5,4,5,3,3,3
+RESP-0434,val,Annual Benchmark Wave 2027,Product & Engineering,6-24 mo,On-site,4,3,3,5,4,4,4,2,1,1,2,5,6,6,6,6,5,2,2,4,4,6,5,6,5,5,4,2,2,2,5,5,3,4,4
+RESP-0435,train,Annual Benchmark Wave 2027,Sales & Marketing,6-24 mo,Hybrid,4,4,5,2,2,3,2,5,4,6,5,5,4,4,3,4,4,3,3,5,4,5,6,5,5,4,4,4,3,4,5,6,5,4,5
+RESP-0436,test,Annual Benchmark Wave 2027,Product & Engineering,6-24 mo,On-site,4,2,2,3,3,3,4,4,4,3,4,3,3,4,3,5,4,3,1,2,1,5,5,5,4,4,5,4,4,6,4,5,4,5,5
+RESP-0437,val,Annual Benchmark Wave 2027,Customer Support,<6 mo,Remote,2,3,2,3,3,2,3,2,2,4,3,4,4,4,4,4,3,3,3,4,2,4,3,3,1,1,1,2,4,3,4,5,4,3,4
+RESP-0438,train,Annual Benchmark Wave 2027,Product & Engineering,<6 mo,Remote,4,4,3,4,4,4,4,3,3,3,3,5,5,4,5,6,5,2,3,3,3,5,5,5,4,3,4,6,5,5,5,4,4,4,4
+RESP-0439,test,Annual Benchmark Wave 2027,Product & Engineering,2+ yr,Remote,3,3,3,4,4,4,4,4,3,2,1,4,5,4,4,5,5,1,2,4,3,5,6,6,3,3,3,5,6,4,5,5,3,5,4
+RESP-0440,train,Annual Benchmark Wave 2027,Sales & Marketing,2+ yr,Hybrid,3,4,3,3,4,3,3,2,3,4,3,4,4,5,5,4,3,4,5,3,4,3,2,3,5,6,5,5,4,3,5,5,1,1,2
+RESP-0441,test,Annual Benchmark Wave 2027,Sales & Marketing,6-24 mo,Remote,3,4,4,2,4,3,2,4,6,6,5,3,3,3,2,2,3,5,5,5,6,5,5,5,2,2,2,5,6,5,4,4,5,6,5
+RESP-0442,val,Annual Benchmark Wave 2027,Product & Engineering,<6 mo,Remote,3,2,3,3,3,4,4,4,4,3,3,5,6,5,5,6,5,3,3,5,5,4,5,4,4,5,5,3,5,5,5,4,4,4,5
+RESP-0443,train,Annual Benchmark Wave 2027,Sales & Marketing,2+ yr,Hybrid,4,4,5,1,1,2,2,4,4,5,6,3,2,2,2,2,2,5,5,6,5,5,5,6,5,6,5,5,6,6,5,6,2,1,1
+RESP-0444,train,Annual Benchmark Wave 2027,Legal & Compliance,6-24 mo,On-site,5,4,4,1,2,2,2,5,6,5,6,1,1,2,2,6,6,5,4,5,5,4,5,5,5,6,5,5,6,6,5,5,4,5,5
+RESP-0445,test,Annual Benchmark Wave 2027,Customer Support,2+ yr,Remote,3,3,2,4,4,3,4,1,1,3,3,4,4,6,5,4,5,2,3,3,3,5,3,4,1,2,2,3,3,3,4,3,2,1,1
+RESP-0446,train,Annual Benchmark Wave 2027,Product & Engineering,6-24 mo,Hybrid,2,3,3,2,4,4,4,3,4,2,2,4,4,4,4,6,4,4,4,4,3,4,3,4,3,5,3,6,5,6,5,6,4,5,4
+RESP-0447,train,Annual Benchmark Wave 2027,Product & Engineering,6-24 mo,Remote,5,5,4,2,3,3,3,3,4,5,5,5,6,2,2,3,2,6,5,5,6,5,4,4,4,5,4,5,6,5,5,5,6,5,5
+RESP-0448,train,Annual Benchmark Wave 2027,Sales & Marketing,2+ yr,Hybrid,4,2,4,3,4,4,3,3,3,3,3,3,3,4,5,4,4,3,3,3,3,4,4,3,5,4,4,3,3,3,5,5,2,3,4
+RESP-0449,test,Annual Benchmark Wave 2027,People & Operations,2+ yr,Hybrid,4,3,4,4,4,3,3,5,4,4,3,3,4,3,5,4,4,4,3,4,5,5,5,5,4,4,5,4,5,6,4,4,4,4,4
+RESP-0450,train,Annual Benchmark Wave 2027,Product & Engineering,6-24 mo,Remote,3,4,3,3,4,4,4,3,4,2,3,4,4,3,2,6,4,3,3,3,3,5,4,3,3,3,4,5,4,5,5,6,5,5,6
+RESP-0451,train,Annual Benchmark Wave 2027,People & Operations,<6 mo,On-site,5,4,4,3,4,4,4,6,5,1,1,4,3,4,3,6,6,2,2,6,6,5,6,6,5,4,4,4,5,4,4,5,3,4,4
+RESP-0452,train,Annual Benchmark Wave 2027,Product & Engineering,6-24 mo,Hybrid,3,3,3,5,4,4,5,1,2,1,1,3,4,3,3,5,5,2,1,5,4,4,3,2,3,4,5,5,5,4,5,6,3,5,5
+RESP-0453,train,Annual Benchmark Wave 2027,People & Operations,6-24 mo,Hybrid,5,5,5,3,3,2,2,5,5,4,5,3,3,5,5,3,3,5,6,5,4,5,6,6,6,6,5,6,6,5,5,5,5,5,6
+RESP-0454,test,Annual Benchmark Wave 2027,Sales & Marketing,<6 mo,On-site,4,3,2,3,2,2,4,2,3,4,4,4,5,5,3,4,5,4,3,4,3,4,4,4,3,4,5,4,5,5,4,3,3,3,5
+RESP-0455,train,Annual Benchmark Wave 2027,Product & Engineering,6-24 mo,Remote,3,3,3,3,4,4,5,2,2,2,1,3,3,5,6,5,6,2,1,4,4,4,4,4,4,4,4,5,5,6,4,4,4,5,4
+RESP-0456,train,Annual Benchmark Wave 2027,Product & Engineering,2+ yr,Remote,3,2,4,4,4,4,4,2,1,3,1,3,4,6,5,5,6,1,2,2,3,4,4,4,5,4,4,4,6,5,5,5,2,3,1
+RESP-0457,train,Annual Benchmark Wave 2027,Sales & Marketing,2+ yr,Hybrid,3,3,3,3,3,3,4,2,2,4,4,5,3,6,6,3,4,4,3,4,3,5,3,4,3,2,3,3,2,3,4,4,2,3,1
+RESP-0458,train,Annual Benchmark Wave 2027,Legal & Compliance,2+ yr,Hybrid,3,2,4,5,5,5,4,4,4,2,1,5,5,5,5,5,5,1,1,4,3,4,4,2,4,4,3,5,5,6,2,2,5,4,3
+RESP-0459,train,Annual Benchmark Wave 2027,Customer Support,6-24 mo,Remote,3,2,2,5,4,4,5,3,3,1,2,5,6,5,5,6,4,4,2,4,4,3,3,4,3,2,2,4,3,3,5,5,2,3,2
+RESP-0460,train,Annual Benchmark Wave 2027,Product & Engineering,2+ yr,Hybrid,4,5,4,3,3,4,3,3,3,3,3,3,4,5,4,4,3,2,2,3,2,3,3,4,5,5,5,5,5,5,4,4,5,5,4
+RESP-0461,test,Annual Benchmark Wave 2027,Legal & Compliance,2+ yr,Hybrid,3,4,4,3,3,2,3,5,5,5,4,3,2,3,4,2,2,4,3,6,5,6,6,5,4,3,2,5,6,6,5,5,3,5,4
+RESP-0462,test,Annual Benchmark Wave 2027,Product & Engineering,<6 mo,Hybrid,4,3,3,3,4,4,4,3,3,2,1,3,3,4,4,4,3,3,4,2,3,4,4,4,3,4,4,6,6,5,4,5,4,5,4
+RESP-0463,train,Annual Benchmark Wave 2027,Sales & Marketing,<6 mo,Hybrid,3,3,4,4,3,3,4,3,4,4,3,5,4,5,5,5,5,3,3,6,6,5,5,3,4,4,4,4,3,3,5,5,4,4,3
+RESP-0464,train,Annual Benchmark Wave 2027,Customer Support,<6 mo,Remote,4,5,4,3,2,3,3,5,5,5,4,3,2,4,5,1,2,6,4,4,5,6,5,5,5,6,5,6,5,5,6,4,4,5,6
+RESP-0465,train,Annual Benchmark Wave 2027,People & Operations,6-24 mo,Hybrid,4,4,5,2,3,2,1,5,6,3,5,2,2,3,3,3,2,5,6,5,5,6,5,5,5,6,5,4,4,3,6,5,6,5,6
+RESP-0466,train,Annual Benchmark Wave 2027,Sales & Marketing,2+ yr,Hybrid,4,4,5,4,3,3,5,5,5,4,6,3,2,3,3,6,6,4,4,4,5,6,6,6,6,5,5,6,5,6,5,5,5,5,5
+RESP-0467,train,Annual Benchmark Wave 2027,Customer Support,<6 mo,Hybrid,3,4,3,4,5,4,4,2,4,4,2,4,4,6,5,6,6,2,2,2,2,5,5,6,2,2,2,2,3,2,4,6,4,3,3
+RESP-0468,train,Annual Benchmark Wave 2027,Product & Engineering,2+ yr,Hybrid,4,4,3,3,3,3,4,4,2,2,1,2,2,3,3,4,4,1,1,4,5,5,6,5,5,5,6,4,5,5,5,5,5,4,4
+RESP-0469,test,Annual Benchmark Wave 2027,Customer Support,6-24 mo,Hybrid,3,3,4,4,4,4,4,3,2,2,1,4,4,4,4,6,4,4,3,5,5,4,4,4,3,3,3,4,4,4,4,5,2,2,2
+RESP-0470,train,Annual Benchmark Wave 2027,Product & Engineering,6-24 mo,Hybrid,5,3,4,3,3,3,3,3,4,4,4,3,4,3,3,5,4,3,3,5,5,6,6,6,4,5,4,5,5,6,6,5,5,4,4
+RESP-0471,train,Annual Benchmark Wave 2027,Customer Support,6-24 mo,Hybrid,3,4,4,3,3,3,3,4,5,6,3,2,1,3,2,6,6,4,4,4,4,5,6,4,5,6,4,5,5,4,6,6,4,5,4
+RESP-0472,val,Annual Benchmark Wave 2027,Customer Support,2+ yr,Remote,3,3,2,2,3,3,2,3,3,3,4,4,3,4,3,2,3,5,3,3,3,4,5,3,3,3,3,4,3,4,4,3,3,1,3
+RESP-0473,val,Annual Benchmark Wave 2027,Product & Engineering,2+ yr,Remote,5,4,4,1,2,1,1,3,4,5,5,6,5,3,2,1,2,4,4,4,5,5,6,4,5,5,6,5,5,6,6,5,4,5,5
+RESP-0474,train,Annual Benchmark Wave 2027,Customer Support,6-24 mo,Hybrid,3,4,4,1,2,2,1,4,3,6,5,5,3,6,5,3,4,4,5,3,3,4,4,5,3,3,3,4,5,4,6,6,2,3,3
+RESP-0475,test,Annual Benchmark Wave 2027,Product & Engineering,<6 mo,Remote,3,4,4,4,4,3,4,4,3,2,3,5,5,4,4,5,5,3,3,3,4,4,5,4,4,3,4,4,5,3,4,3,4,4,5
+RESP-0476,val,Annual Benchmark Wave 2027,Product & Engineering,2+ yr,Remote,3,3,3,5,4,5,4,3,3,2,3,2,4,2,4,6,6,2,2,3,4,5,6,6,3,4,3,5,4,5,4,5,3,3,2
+RESP-0477,train,Annual Benchmark Wave 2027,Sales & Marketing,6-24 mo,Remote,2,2,2,4,4,4,4,3,3,3,2,4,5,4,6,6,6,3,3,2,2,5,4,5,3,2,4,4,4,3,2,2,1,2,2
+RESP-0478,train,Annual Benchmark Wave 2027,Customer Support,2+ yr,Remote,2,3,2,3,2,3,2,5,3,4,4,3,3,6,5,4,4,5,4,3,3,3,3,3,2,2,2,3,4,3,6,5,2,3,2
+RESP-0479,train,Annual Benchmark Wave 2027,Customer Support,6-24 mo,Remote,4,4,3,3,3,4,4,3,3,3,4,5,4,5,6,2,2,4,4,5,5,4,5,4,3,3,2,4,3,3,3,4,3,2,3
+RESP-0480,train,Annual Benchmark Wave 2027,Product & Engineering,6-24 mo,Remote,4,3,3,4,4,4,5,3,3,3,2,5,4,3,3,6,6,1,1,5,4,5,5,4,5,3,4,5,6,5,4,5,4,4,5
+RESP-0481,val,Annual Benchmark Wave 2027,Customer Support,2+ yr,Remote,4,3,5,3,2,3,2,3,3,4,4,2,4,4,5,1,1,5,4,6,5,5,4,4,3,2,1,5,6,3,6,5,5,5,6
+RESP-0482,train,Annual Benchmark Wave 2027,Sales & Marketing,6-24 mo,Hybrid,3,3,4,5,3,4,4,4,4,2,2,4,6,4,2,5,4,2,1,2,3,6,5,6,5,5,6,5,6,4,4,5,3,1,2
+RESP-0483,train,Annual Benchmark Wave 2027,Sales & Marketing,<6 mo,Remote,3,4,4,3,4,4,3,3,4,4,3,4,5,3,3,2,3,4,3,6,6,5,3,5,5,5,5,2,4,3,4,3,3,2,3
+RESP-0484,train,Annual Benchmark Wave 2027,Customer Support,6-24 mo,Hybrid,3,4,3,4,3,4,4,3,2,2,2,5,5,6,4,5,4,5,5,3,2,4,4,4,2,2,1,5,5,6,5,5,2,2,2
+RESP-0485,train,Annual Benchmark Wave 2027,Product & Engineering,6-24 mo,Hybrid,4,4,4,3,1,2,1,4,5,6,5,2,3,3,2,3,2,5,4,6,6,6,5,6,5,5,5,5,6,6,6,5,2,1,1
+RESP-0486,test,Annual Benchmark Wave 2027,Sales & Marketing,6-24 mo,On-site,3,3,4,3,3,2,4,5,4,5,4,4,6,4,5,5,5,2,1,4,6,5,6,5,5,4,5,5,3,3,3,3,4,3,3
+RESP-0487,train,Annual Benchmark Wave 2027,Customer Support,6-24 mo,Remote,3,3,3,2,3,2,3,2,4,6,6,3,1,2,3,2,2,4,6,4,4,6,4,4,1,1,1,5,6,4,6,6,5,5,5
+RESP-0488,train,Annual Benchmark Wave 2027,Customer Support,<6 mo,Remote,3,4,3,1,2,2,3,3,3,5,4,2,2,2,1,2,2,5,4,5,6,5,6,6,2,1,1,4,6,5,6,6,5,4,5
+RESP-0489,train,Annual Benchmark Wave 2027,Sales & Marketing,6-24 mo,Hybrid,2,3,3,3,3,3,4,4,4,3,2,4,3,4,4,2,2,2,3,4,3,4,5,2,4,3,4,2,2,2,3,6,2,3,3
+RESP-0490,train,Annual Benchmark Wave 2027,Customer Support,<6 mo,Remote,3,4,3,4,3,4,3,3,3,2,3,3,4,4,5,6,6,4,3,3,3,5,4,5,2,1,2,4,4,4,6,5,2,2,3
+RESP-0491,val,Annual Benchmark Wave 2027,Customer Support,6-24 mo,Hybrid,4,4,4,3,2,3,3,6,5,2,2,2,3,2,2,2,2,4,5,4,4,5,6,6,6,6,5,6,5,5,6,6,6,5,5
+RESP-0492,val,Annual Benchmark Wave 2027,Sales & Marketing,6-24 mo,Hybrid,3,4,2,3,3,2,3,5,5,1,2,2,4,3,3,2,1,4,4,6,5,4,5,4,4,5,5,5,5,5,4,4,5,5,4
+RESP-0493,test,Annual Benchmark Wave 2027,Product & Engineering,2+ yr,Remote,4,5,4,4,4,3,4,2,3,3,2,3,2,3,4,5,6,1,2,3,4,5,5,6,5,6,4,3,4,3,4,4,4,4,4
+RESP-0494,train,Annual Benchmark Wave 2027,Customer Support,2+ yr,Remote,3,3,3,3,4,3,4,3,1,2,3,4,5,4,4,4,6,4,4,5,3,5,3,4,2,2,2,5,4,4,4,4,1,2,1
+RESP-0495,val,Annual Benchmark Wave 2027,Customer Support,6-24 mo,Hybrid,3,4,4,5,5,5,4,4,1,1,2,4,4,4,6,5,5,4,4,4,4,4,5,4,3,3,3,6,6,5,5,5,2,3,3
+RESP-0496,train,Annual Benchmark Wave 2027,Product & Engineering,2+ yr,Hybrid,4,4,5,3,3,3,3,3,3,3,3,4,3,2,3,4,4,2,1,3,6,4,5,3,4,5,4,5,5,4,4,4,4,4,3
+RESP-0497,train,Annual Benchmark Wave 2027,Customer Support,6-24 mo,Remote,4,3,3,1,2,1,1,2,3,4,5,4,3,4,5,2,1,5,5,3,3,4,3,3,3,2,3,4,4,4,6,6,2,2,3
+RESP-0498,train,Annual Benchmark Wave 2027,People & Operations,2+ yr,Hybrid,3,3,3,3,2,2,3,5,6,6,5,3,1,2,1,3,4,3,5,6,6,5,5,5,2,1,1,6,5,5,4,5,5,5,5
+RESP-0499,train,Annual Benchmark Wave 2027,Customer Support,6-24 mo,Hybrid,3,3,2,4,4,3,2,3,1,3,4,3,3,4,5,4,3,4,3,3,2,5,4,5,3,3,3,5,5,6,4,4,4,3,3
+RESP-0500,test,Annual Benchmark Wave 2027,Customer Support,6-24 mo,Hybrid,4,3,3,3,3,3,2,2,3,4,2,1,3,5,4,2,3,3,3,4,3,3,4,3,2,2,2,4,3,4,4,5,3,2,2
+RESP-0501,val,Annual Benchmark Wave 2027,Sales & Marketing,<6 mo,Hybrid,4,4,4,3,3,2,3,3,3,5,5,5,5,5,5,4,5,3,2,5,5,5,4,6,5,5,5,5,5,5,4,4,1,3,2
+RESP-0502,train,Annual Benchmark Wave 2027,Sales & Marketing,6-24 mo,On-site,2,3,3,3,4,4,3,2,2,2,3,4,5,3,4,4,5,3,3,3,3,3,3,3,4,5,3,1,3,2,4,4,1,1,1
+RESP-0503,val,Annual Benchmark Wave 2027,Sales & Marketing,2+ yr,Hybrid,3,4,3,2,1,2,2,4,3,4,5,6,5,1,1,2,2,5,5,5,3,5,5,6,6,5,4,4,4,4,5,5,4,6,5
+RESP-0504,train,Annual Benchmark Wave 2027,Customer Support,6-24 mo,On-site,3,3,4,3,3,2,2,3,3,4,5,4,4,4,6,3,4,4,4,4,5,3,4,4,1,1,1,5,5,3,5,6,1,1,3
+RESP-0505,test,Annual Benchmark Wave 2027,Customer Support,<6 mo,Hybrid,2,2,2,3,3,3,3,2,2,2,3,4,3,4,5,5,5,2,4,3,3,4,4,4,1,1,2,3,4,4,5,4,3,2,3
+RESP-0506,val,Annual Benchmark Wave 2027,Customer Support,<6 mo,Hybrid,3,3,2,2,3,2,3,3,3,2,2,3,3,5,4,4,3,4,4,4,3,3,4,4,3,4,4,5,4,5,4,5,3,3,3
+RESP-0507,train,Annual Benchmark Wave 2027,Customer Support,<6 mo,Remote,4,4,4,2,3,3,3,4,2,5,5,2,1,4,4,2,3,4,5,5,5,5,5,5,4,3,3,5,6,6,4,5,5,5,5
+RESP-0508,train,Annual Benchmark Wave 2027,Customer Support,6-24 mo,Remote,3,4,3,4,3,4,3,2,2,1,1,5,5,6,6,5,6,3,3,4,4,4,5,3,2,1,2,6,6,6,4,4,2,2,2
+RESP-0509,train,Annual Benchmark Wave 2027,Sales & Marketing,2+ yr,On-site,3,3,4,4,4,3,3,1,2,4,3,6,5,4,3,4,5,5,4,5,5,3,4,4,4,2,3,4,5,5,4,4,3,3,4
+RESP-0510,train,Annual Benchmark Wave 2027,Product & Engineering,6-24 mo,Remote,3,5,4,4,4,4,4,2,3,1,1,4,2,5,5,5,6,1,3,5,6,3,4,4,4,3,4,6,6,6,5,4,5,4,4
+RESP-0511,train,Annual Benchmark Wave 2027,Product & Engineering,6-24 mo,Remote,5,3,4,3,4,3,3,3,2,3,2,2,3,3,2,4,4,2,2,5,6,4,3,4,5,5,5,6,3,4,6,5,5,5,6
+RESP-0512,train,Annual Benchmark Wave 2027,Customer Support,<6 mo,Remote,3,3,2,3,3,2,3,3,5,5,4,4,4,4,4,2,4,3,4,5,5,3,3,3,2,2,2,3,5,4,6,5,4,4,4
+RESP-0513,test,Annual Benchmark Wave 2027,Product & Engineering,6-24 mo,Hybrid,4,3,3,4,3,3,4,3,2,2,1,4,4,3,2,5,5,3,3,5,5,4,5,5,4,4,4,4,4,5,5,6,6,6,6
+RESP-0514,val,Annual Benchmark Wave 2027,Customer Support,<6 mo,Hybrid,3,3,1,3,2,3,3,3,3,4,5,3,2,5,6,3,4,4,5,4,4,5,5,6,2,2,1,4,4,3,5,6,4,4,3
+RESP-0515,train,Annual Benchmark Wave 2027,Product & Engineering,2+ yr,Remote,3,2,3,4,3,2,3,3,1,3,2,3,2,4,4,6,6,2,1,5,4,4,4,3,5,5,5,3,4,4,4,4,5,5,5
+RESP-0516,train,Annual Benchmark Wave 2027,Sales & Marketing,6-24 mo,Hybrid,4,4,4,4,4,5,4,3,3,1,1,4,4,4,4,5,6,2,3,5,5,4,4,4,5,4,4,4,5,4,5,4,3,3,4
+RESP-0517,test,Annual Benchmark Wave 2027,Product & Engineering,2+ yr,Hybrid,3,3,4,5,4,4,4,3,4,4,4,2,1,4,3,3,4,1,2,3,3,3,4,4,5,4,4,4,4,3,4,4,4,3,4
+RESP-0518,test,Annual Benchmark Wave 2027,Legal & Compliance,2+ yr,Hybrid,5,4,5,2,2,3,3,4,5,4,4,4,5,2,3,2,2,5,6,6,5,4,6,6,4,4,4,6,6,6,4,5,4,5,6
+RESP-0519,train,Annual Benchmark Wave 2027,People & Operations,2+ yr,On-site,4,5,3,2,2,3,2,4,5,4,3,4,3,3,3,3,4,3,4,6,5,5,4,4,2,4,2,5,5,5,5,6,4,4,4
+RESP-0520,train,Annual Benchmark Wave 2027,Customer Support,6-24 mo,Hybrid,3,3,3,2,3,2,2,1,2,4,5,3,5,4,4,3,4,5,4,3,3,5,5,5,2,3,1,6,4,4,6,5,3,3,5
+RESP-0521,test,Annual Benchmark Wave 2027,People & Operations,2+ yr,Remote,4,3,4,2,3,3,2,4,4,5,4,1,2,4,4,2,5,3,4,6,5,6,5,5,5,5,5,3,5,5,6,6,5,4,5
+RESP-0522,train,Annual Benchmark Wave 2027,Product & Engineering,6-24 mo,Remote,4,4,4,4,5,3,5,1,2,2,2,4,4,4,5,6,5,2,1,6,5,5,5,6,1,2,3,6,5,5,4,4,4,4,3
+RESP-0523,train,Annual Benchmark Wave 2027,People & Operations,<6 mo,Hybrid,4,4,4,2,2,3,2,4,4,3,4,4,3,3,4,4,5,4,4,4,4,5,5,5,3,4,3,5,4,5,6,4,4,5,4
+RESP-0524,val,Annual Benchmark Wave 2027,Sales & Marketing,<6 mo,Remote,5,5,4,3,3,3,3,3,4,6,5,4,6,4,4,3,5,4,3,5,5,5,5,4,4,4,4,4,4,4,5,5,1,2,2
+RESP-0525,val,Annual Benchmark Wave 2027,People & Operations,6-24 mo,On-site,5,4,5,1,2,2,2,3,4,6,6,3,4,4,3,3,3,5,5,6,6,5,5,6,6,4,5,6,4,5,6,6,3,4,4
+RESP-0526,train,Annual Benchmark Wave 2027,Customer Support,6-24 mo,Hybrid,3,4,3,3,3,2,3,5,5,5,5,2,1,6,5,2,3,4,4,6,3,5,5,5,5,4,6,5,4,4,5,5,5,5,6
+RESP-0527,train,Annual Benchmark Wave 2027,Sales & Marketing,6-24 mo,Remote,3,3,3,3,3,5,4,4,3,4,3,5,4,5,5,3,4,3,3,3,3,5,4,4,4,4,5,4,3,5,2,2,1,1,1
+RESP-0528,test,Annual Benchmark Wave 2027,Product & Engineering,2+ yr,Remote,4,3,4,5,3,5,3,2,2,4,3,3,3,4,4,4,5,3,4,4,4,5,3,3,4,4,3,3,5,5,5,6,6,6,4
+RESP-0529,train,Annual Benchmark Wave 2027,People & Operations,2+ yr,Hybrid,2,3,4,3,4,4,4,3,5,2,2,3,3,4,5,6,6,4,5,4,5,5,5,5,2,2,3,3,5,4,5,5,3,4,4
+RESP-0530,train,Annual Benchmark Wave 2027,Product & Engineering,<6 mo,Remote,4,5,3,4,3,3,4,4,3,3,3,3,4,5,5,5,5,3,3,4,4,4,3,3,6,6,5,5,6,6,6,5,4,4,4
+RESP-0531,val,Annual Benchmark Wave 2027,Customer Support,6-24 mo,On-site,2,2,2,3,3,3,2,2,2,4,3,4,4,3,4,1,2,5,6,3,3,3,4,5,1,2,1,4,3,4,4,4,1,1,2
+RESP-0532,val,Annual Benchmark Wave 2027,Customer Support,6-24 mo,Hybrid,3,2,2,3,3,4,3,3,2,2,3,3,3,6,6,3,3,4,4,4,5,4,3,4,2,1,1,5,4,4,4,5,4,3,3
+RESP-0533,test,Annual Benchmark Wave 2027,Customer Support,6-24 mo,Hybrid,2,2,3,4,4,4,4,2,2,1,2,2,2,6,6,5,4,3,2,5,5,4,5,3,1,1,1,2,5,5,6,5,2,1,2
+RESP-0534,test,Annual Benchmark Wave 2027,People & Operations,2+ yr,Hybrid,4,4,3,3,2,2,2,4,5,3,3,4,5,3,2,2,3,5,5,3,3,5,4,4,6,6,4,3,5,4,6,6,3,1,2
+RESP-0535,test,Annual Benchmark Wave 2027,Legal & Compliance,6-24 mo,Remote,4,3,4,3,3,3,3,4,3,4,3,4,4,4,4,3,4,3,4,4,4,4,5,4,2,2,3,3,4,4,5,4,4,4,5
+RESP-0536,test,Annual Benchmark Wave 2027,Product & Engineering,2+ yr,Hybrid,5,5,5,2,1,2,2,6,6,6,5,6,5,2,2,2,3,5,5,5,5,5,5,5,6,5,4,6,6,6,5,5,6,5,4
+RESP-0537,val,Annual Benchmark Wave 2027,Customer Support,<6 mo,Hybrid,4,4,3,4,4,4,3,2,2,4,6,4,4,4,4,3,5,4,5,4,4,4,5,5,2,1,1,3,5,4,6,5,2,4,4
+RESP-0538,train,Annual Benchmark Wave 2027,Customer Support,2+ yr,Hybrid,2,3,3,4,4,4,4,3,2,2,1,4,4,5,6,5,5,2,2,4,4,5,5,4,2,2,2,5,3,4,5,4,2,2,2
+RESP-0539,train,Annual Benchmark Wave 2027,Sales & Marketing,6-24 mo,Hybrid,4,5,4,2,2,1,3,4,4,5,6,3,2,2,2,2,1,5,5,6,5,5,4,5,6,5,6,6,6,5,5,5,2,3,2
+RESP-0540,test,Annual Benchmark Wave 2027,Legal & Compliance,6-24 mo,Hybrid,4,3,4,3,2,3,4,5,4,5,4,4,5,2,3,4,4,4,3,5,4,4,3,3,4,4,3,5,4,5,2,3,5,3,6
+RESP-0541,train,Annual Benchmark Wave 2027,Product & Engineering,6-24 mo,Remote,4,5,5,1,1,3,2,4,4,4,6,2,3,2,3,3,3,5,5,6,5,6,5,6,5,6,5,6,6,5,5,5,1,2,2
+RESP-0542,val,Annual Benchmark Wave 2027,Product & Engineering,6-24 mo,Remote,4,5,4,2,2,2,2,4,4,5,4,5,5,2,2,2,1,6,6,4,4,6,6,4,6,6,5,6,6,6,5,6,6,6,6
+RESP-0543,test,Annual Benchmark Wave 2027,Product & Engineering,6-24 mo,Remote,3,3,3,5,4,5,4,2,2,3,2,4,3,4,4,6,5,1,1,3,3,4,4,2,3,4,3,5,4,5,4,5,4,2,4
+RESP-0544,train,Annual Benchmark Wave 2027,Sales & Marketing,<6 mo,Hybrid,2,2,2,5,3,5,5,2,3,4,4,5,5,3,4,5,5,3,3,3,2,4,4,4,3,3,4,3,4,4,6,5,4,3,3
+RESP-0545,val,Annual Benchmark Wave 2027,Sales & Marketing,2+ yr,Remote,4,4,3,4,4,3,4,2,2,3,3,5,5,4,4,4,4,3,4,3,4,5,3,5,5,5,4,4,4,4,2,4,2,3,3
+RESP-0546,test,Annual Benchmark Wave 2027,Sales & Marketing,6-24 mo,On-site,3,3,3,3,3,4,3,3,4,4,3,4,3,5,5,5,6,3,2,5,3,4,4,4,4,4,4,2,2,5,4,4,3,1,1
+RESP-0547,train,Annual Benchmark Wave 2027,Product & Engineering,<6 mo,Remote,4,3,3,2,4,4,4,4,3,3,3,3,5,4,3,4,3,3,2,5,5,6,6,6,4,4,4,6,6,5,5,6,5,5,5
+RESP-0548,test,Annual Benchmark Wave 2027,Sales & Marketing,6-24 mo,Hybrid,4,4,3,2,2,2,3,4,4,5,5,5,4,2,3,2,3,6,6,4,5,6,5,5,5,5,5,5,6,5,4,6,6,4,5
+RESP-0549,val,Annual Benchmark Wave 2027,Product & Engineering,<6 mo,Hybrid,4,4,4,4,5,3,4,3,4,3,2,3,3,4,3,5,6,3,3,3,2,5,5,4,5,5,5,5,4,6,4,4,2,4,4
+RESP-0550,train,Annual Benchmark Wave 2027,Product & Engineering,6-24 mo,Remote,3,4,3,3,4,4,3,3,3,3,3,4,4,4,4,4,5,3,3,5,5,4,3,3,4,5,4,6,6,5,3,5,4,4,4
+RESP-0551,train,Annual Benchmark Wave 2027,Sales & Marketing,2+ yr,Remote,3,3,3,4,4,4,5,2,2,2,3,5,5,4,4,5,6,3,2,6,5,3,3,4,3,4,4,4,3,3,3,4,1,3,2
+RESP-0552,test,Annual Benchmark Wave 2027,Customer Support,6-24 mo,Hybrid,2,2,3,2,2,3,2,3,3,5,4,4,4,4,5,4,3,3,3,2,2,4,5,3,3,3,2,3,4,4,6,6,1,3,3
+RESP-0553,test,Annual Benchmark Wave 2027,People & Operations,2+ yr,Hybrid,4,3,4,4,3,5,4,4,3,1,1,3,3,5,5,4,3,3,2,4,4,4,4,4,4,3,2,4,5,4,6,5,3,3,2
+RESP-0554,test,Annual Benchmark Wave 2027,Product & Engineering,6-24 mo,Remote,3,3,3,5,4,4,4,3,2,2,3,3,4,4,3,5,5,2,1,2,2,5,5,6,4,5,4,5,5,5,4,5,2,4,3
+RESP-0555,train,Annual Benchmark Wave 2027,Product & Engineering,<6 mo,On-site,4,5,4,3,3,3,2,4,5,4,5,2,2,6,5,2,3,5,3,6,5,6,6,5,6,6,6,4,5,5,5,6,5,6,6
+RESP-0556,test,Annual Benchmark Wave 2027,Sales & Marketing,6-24 mo,Remote,5,5,4,4,3,3,3,5,4,4,3,5,5,5,4,4,4,4,3,4,4,5,5,4,3,4,4,5,4,4,6,5,4,5,3
+RESP-0557,train,Annual Benchmark Wave 2027,Product & Engineering,<6 mo,Remote,3,3,4,4,3,4,4,3,3,1,1,4,4,2,4,5,6,3,2,4,3,3,2,4,4,4,4,5,5,6,5,5,2,3,2
+RESP-0558,train,Annual Benchmark Wave 2027,Sales & Marketing,<6 mo,Remote,3,3,4,4,4,4,4,3,3,2,1,4,5,5,5,5,6,2,2,4,3,4,4,3,2,3,3,5,4,5,5,4,1,1,1
+RESP-0559,train,Annual Benchmark Wave 2027,Customer Support,6-24 mo,Remote,5,5,4,2,3,4,2,5,5,5,4,2,2,1,1,5,5,4,4,5,5,6,5,6,6,5,5,6,4,5,6,6,5,5,5
+RESP-0560,train,Annual Benchmark Wave 2027,Customer Support,<6 mo,Hybrid,4,3,1,5,4,4,5,2,2,1,2,5,5,6,6,6,5,4,3,3,3,4,4,4,1,1,1,6,6,4,5,4,1,2,1
+RESP-0561,train,Annual Benchmark Wave 2027,Customer Support,<6 mo,Hybrid,4,4,3,1,2,1,1,5,5,4,5,2,1,6,6,4,2,4,6,5,5,5,5,5,5,5,6,5,4,5,6,5,4,6,5
+RESP-0562,val,Annual Benchmark Wave 2027,Sales & Marketing,2+ yr,On-site,3,3,3,4,4,4,4,2,2,2,3,5,4,5,4,4,4,2,1,2,2,5,3,3,4,3,3,3,4,4,4,4,2,3,1
+RESP-0563,train,Annual Benchmark Wave 2027,Customer Support,6-24 mo,Remote,3,3,3,3,3,3,3,3,3,4,3,2,4,5,5,4,4,4,2,3,3,4,4,4,1,1,1,5,5,5,4,4,3,3,3
+RESP-0564,train,Annual Benchmark Wave 2027,Sales & Marketing,6-24 mo,Hybrid,2,2,3,3,4,3,3,2,2,3,1,5,4,4,4,5,3,4,2,4,3,3,3,3,3,2,3,5,4,4,4,4,3,3,3
+RESP-0565,train,Annual Benchmark Wave 2027,People & Operations,6-24 mo,Remote,5,5,5,2,2,3,1,6,6,5,6,2,1,2,2,6,6,5,4,5,4,4,6,6,6,5,5,6,6,5,6,5,6,6,6
+RESP-0566,val,Annual Benchmark Wave 2027,Sales & Marketing,2+ yr,Remote,4,3,3,4,3,3,4,3,2,3,4,4,5,5,3,5,3,5,4,5,5,3,3,3,4,6,5,5,4,4,4,4,3,4,3
+RESP-0567,train,Annual Benchmark Wave 2027,Sales & Marketing,6-24 mo,On-site,4,3,3,4,4,5,5,3,4,2,2,6,6,6,6,4,5,2,2,3,2,4,6,4,5,4,4,5,4,3,2,3,3,2,2
+RESP-0568,test,Annual Benchmark Wave 2027,Legal & Compliance,6-24 mo,Hybrid,3,2,2,3,5,4,4,3,2,2,3,5,5,6,5,5,5,3,3,6,6,4,4,4,2,1,2,3,4,3,2,3,4,4,3
+RESP-0569,train,Annual Benchmark Wave 2027,Customer Support,<6 mo,Hybrid,3,3,2,3,3,3,4,3,3,4,4,4,4,6,5,3,4,2,2,5,3,4,6,5,2,1,1,4,3,3,3,3,3,3,3
+RESP-0570,test,Annual Benchmark Wave 2027,Customer Support,<6 mo,Hybrid,4,4,5,4,4,4,4,2,1,2,2,3,4,6,4,5,5,4,3,3,4,5,5,4,2,4,4,6,5,5,5,4,1,3,3
+RESP-0571,train,Annual Benchmark Wave 2027,Product & Engineering,<6 mo,On-site,3,4,4,4,4,4,3,3,2,1,1,3,3,4,3,5,6,2,3,3,4,5,3,3,3,3,4,3,4,4,3,5,3,4,4
+RESP-0572,train,Annual Benchmark Wave 2027,Product & Engineering,6-24 mo,Remote,4,4,3,3,3,3,2,4,4,4,4,4,3,4,3,5,5,3,3,5,5,4,5,3,3,3,3,5,5,3,6,6,4,4,4
+RESP-0573,test,Annual Benchmark Wave 2027,Customer Support,6-24 mo,Remote,4,3,3,4,5,5,4,2,3,4,1,5,5,4,5,6,5,3,3,3,3,4,5,4,1,1,1,5,5,6,5,4,3,3,3
+RESP-0574,val,Annual Benchmark Wave 2027,Sales & Marketing,<6 mo,Hybrid,2,4,3,4,3,3,4,5,4,2,3,5,4,4,4,4,4,5,4,4,4,6,6,6,5,4,3,2,3,2,4,4,4,3,3
+RESP-0575,train,Annual Benchmark Wave 2027,Sales & Marketing,<6 mo,Hybrid,2,2,2,4,4,4,3,4,4,4,4,5,4,4,5,5,4,4,3,3,4,3,3,3,3,3,3,4,4,4,5,4,3,4,3
+RESP-0576,val,Annual Benchmark Wave 2027,Sales & Marketing,<6 mo,Hybrid,3,4,4,4,3,4,4,3,3,3,3,3,4,5,4,5,5,4,3,4,5,4,5,5,5,5,5,3,4,3,4,5,3,3,1
+RESP-0577,train,Annual Benchmark Wave 2027,Customer Support,2+ yr,On-site,4,4,4,5,3,4,5,3,3,2,2,4,4,6,6,4,5,5,5,4,4,5,5,5,3,2,3,5,5,4,5,5,4,3,5
+RESP-0578,train,Annual Benchmark Wave 2027,Sales & Marketing,6-24 mo,Hybrid,3,4,4,4,3,4,3,2,4,3,4,6,5,3,4,5,4,3,3,3,3,4,4,4,4,4,3,2,3,4,5,4,2,3,2
+RESP-0579,train,Annual Benchmark Wave 2027,People & Operations,6-24 mo,On-site,4,4,4,2,2,2,2,5,4,5,5,5,6,2,2,2,2,5,5,5,6,4,4,5,6,6,5,5,5,5,5,5,5,5,6
+RESP-0580,train,Annual Benchmark Wave 2027,Sales & Marketing,6-24 mo,Remote,3,4,4,2,1,1,2,4,5,3,4,6,5,1,1,3,2,5,6,5,5,4,4,6,5,5,5,4,4,5,5,5,5,5,5
+RESP-0581,train,Annual Benchmark Wave 2027,Sales & Marketing,<6 mo,Hybrid,4,4,3,3,4,3,4,2,3,3,3,4,5,5,5,5,4,4,3,3,5,4,5,3,4,3,4,3,3,2,3,2,3,1,3
+RESP-0582,test,Annual Benchmark Wave 2027,People & Operations,<6 mo,Hybrid,3,3,3,4,2,3,2,4,4,4,3,4,5,4,3,3,4,6,5,4,3,3,4,4,3,3,4,4,4,5,6,5,4,3,3
+RESP-0583,val,Annual Benchmark Wave 2027,Customer Support,<6 mo,Hybrid,4,4,4,2,2,2,3,4,4,5,5,1,2,5,4,3,3,5,5,5,5,6,4,5,3,3,4,4,5,5,6,5,2,4,5
+RESP-0584,train,Annual Benchmark Wave 2027,Customer Support,6-24 mo,Hybrid,3,3,3,4,3,3,3,2,2,4,5,4,5,6,6,2,2,5,4,3,4,6,4,5,2,1,2,4,5,6,5,5,3,1,1
+RESP-0585,test,Annual Benchmark Wave 2027,Sales & Marketing,2+ yr,On-site,3,4,3,4,3,3,3,3,3,2,2,3,5,4,3,3,4,2,2,3,4,4,4,3,3,3,3,3,4,4,2,2,3,1,1
+RESP-0586,train,Annual Benchmark Wave 2027,Customer Support,<6 mo,Remote,4,3,4,3,3,3,4,2,3,2,2,2,2,5,4,4,5,5,4,5,4,4,5,5,1,2,1,5,5,5,5,4,4,3,3
+RESP-0587,train,Annual Benchmark Wave 2027,Customer Support,6-24 mo,Hybrid,5,5,5,4,2,3,1,6,6,5,4,5,5,2,1,1,2,4,5,5,4,5,5,6,6,5,6,5,6,6,6,6,6,5,5
+RESP-0588,train,Annual Benchmark Wave 2027,Product & Engineering,6-24 mo,Remote,4,3,3,2,2,2,3,5,4,5,5,1,1,6,6,2,2,5,4,5,5,5,4,5,5,5,4,6,6,5,6,5,5,6,6
+RESP-0589,val,Annual Benchmark Wave 2027,Sales & Marketing,6-24 mo,Hybrid,3,3,3,4,5,4,4,2,2,2,1,6,5,6,6,4,5,2,2,3,3,5,3,4,4,3,3,4,3,3,4,5,3,4,3
+RESP-0590,train,Annual Benchmark Wave 2027,Sales & Marketing,6-24 mo,Remote,3,4,3,4,3,4,3,2,4,3,3,4,4,5,4,2,3,3,3,2,2,5,6,5,4,5,4,3,3,4,2,3,4,4,5
+RESP-0591,train,Annual Benchmark Wave 2027,Product & Engineering,<6 mo,Hybrid,4,4,4,3,3,3,3,3,3,3,3,2,3,4,4,4,5,4,2,4,3,6,6,5,4,4,5,4,4,6,6,6,2,3,2
+RESP-0592,test,Annual Benchmark Wave 2027,Product & Engineering,<6 mo,Remote,4,3,3,1,1,1,2,5,5,3,5,2,2,2,2,2,2,5,4,5,5,4,4,4,2,1,1,4,5,5,4,5,5,5,5
+RESP-0593,val,Annual Benchmark Wave 2027,Sales & Marketing,2+ yr,Hybrid,3,3,3,3,4,3,3,2,2,3,3,6,5,5,3,5,6,3,2,5,4,4,4,4,3,3,2,2,2,3,4,4,2,1,1
+RESP-0594,val,Annual Benchmark Wave 2027,Product & Engineering,6-24 mo,Remote,4,5,4,2,2,2,3,3,3,3,5,2,2,3,3,4,4,2,2,3,4,4,5,5,5,5,5,5,6,4,5,6,5,5,5
+RESP-0595,test,Annual Benchmark Wave 2027,Product & Engineering,6-24 mo,Hybrid,4,3,4,1,1,2,1,5,6,6,5,2,4,1,2,1,1,5,6,6,5,5,6,6,2,2,2,5,5,5,6,5,5,5,5
+RESP-0596,train,Annual Benchmark Wave 2027,Sales & Marketing,6-24 mo,Remote,4,2,3,4,4,4,4,3,3,2,2,5,5,3,3,5,5,3,3,5,4,3,4,4,3,2,2,3,4,5,6,5,2,3,1
+RESP-0597,train,Annual Benchmark Wave 2027,Customer Support,2+ yr,Remote,5,4,4,2,3,4,3,2,3,3,4,4,3,2,4,2,2,4,5,4,5,6,5,5,2,2,1,5,5,4,4,5,2,3,1
+RESP-0598,train,Annual Benchmark Wave 2027,Product & Engineering,<6 mo,Remote,3,4,4,4,4,5,4,3,2,2,3,3,3,4,4,5,4,4,3,3,3,4,4,4,4,5,4,5,5,5,4,5,4,3,4
+RESP-0599,test,Annual Benchmark Wave 2027,People & Operations,<6 mo,Remote,4,5,4,2,3,3,2,5,4,6,5,1,1,4,4,3,2,3,4,5,5,6,5,6,3,3,4,4,6,4,4,5,5,5,6
+RESP-0600,train,Annual Benchmark Wave 2027,Product & Engineering,2+ yr,Remote,3,3,3,4,5,3,4,2,3,2,2,5,5,5,5,5,4,1,1,4,4,4,5,4,3,3,4,3,4,3,5,6,4,5,4
+RESP-0601,train,Annual Benchmark Wave 2027,Product & Engineering,6-24 mo,Remote,4,4,4,3,3,3,4,2,5,4,5,3,2,4,4,4,4,2,3,4,4,3,3,4,3,3,2,4,5,3,6,6,5,4,4
+RESP-0602,train,Annual Benchmark Wave 2027,People & Operations,6-24 mo,Hybrid,2,3,4,4,3,3,3,4,4,3,2,5,4,5,4,3,4,3,3,6,4,2,4,4,3,3,3,4,3,4,3,4,4,4,4
+RESP-0603,val,Annual Benchmark Wave 2027,Legal & Compliance,6-24 mo,Hybrid,5,3,4,4,3,2,4,5,3,4,3,3,3,4,5,5,5,3,1,1,3,4,5,5,3,4,5,4,6,5,4,4,6,5,5
+RESP-0604,train,Annual Benchmark Wave 2027,Product & Engineering,2+ yr,Remote,4,3,3,4,4,4,4,3,3,1,3,4,4,5,3,2,1,3,3,3,2,4,4,5,5,6,5,6,6,4,6,6,4,4,5
+RESP-0605,train,Annual Benchmark Wave 2027,Product & Engineering,<6 mo,Remote,4,5,4,3,3,4,4,4,3,2,2,5,5,4,4,3,3,2,5,4,4,5,6,5,4,5,6,5,4,4,5,5,4,4,4
+RESP-0606,val,Annual Benchmark Wave 2027,Product & Engineering,2+ yr,Remote,3,3,3,4,4,4,3,3,3,2,3,4,4,4,4,4,5,2,2,3,3,4,3,4,6,4,4,4,4,4,2,3,5,5,5
+RESP-0607,train,Annual Benchmark Wave 2027,Product & Engineering,6-24 mo,Remote,4,4,3,3,2,3,3,5,4,2,3,4,3,1,3,5,5,3,3,5,6,6,6,6,3,4,4,4,4,5,5,4,5,6,4
+RESP-0608,test,Annual Benchmark Wave 2027,Customer Support,2+ yr,Remote,3,2,3,4,4,5,5,2,1,3,2,3,3,6,6,4,5,4,4,3,4,3,3,4,2,2,2,4,4,3,4,6,2,2,1
+RESP-0609,train,Annual Benchmark Wave 2027,Sales & Marketing,<6 mo,Hybrid,4,3,4,4,3,3,3,2,4,2,2,4,4,4,4,4,3,2,3,5,3,5,3,4,3,3,3,4,5,5,2,3,2,1,2
+RESP-0610,train,Annual Benchmark Wave 2027,Product & Engineering,6-24 mo,Hybrid,5,4,4,3,4,3,4,3,3,3,2,3,5,4,5,5,6,2,2,6,6,5,5,5,5,4,4,3,5,4,5,5,4,5,4
+RESP-0611,train,Annual Benchmark Wave 2027,Product & Engineering,2+ yr,Remote,4,5,4,4,4,4,4,3,3,1,2,3,4,4,4,5,6,1,2,5,4,4,4,4,3,3,4,5,3,5,5,4,1,2,3
+RESP-0612,test,Annual Benchmark Wave 2027,Sales & Marketing,6-24 mo,Hybrid,4,5,5,2,3,2,1,5,5,6,5,6,6,3,3,2,2,6,5,5,5,5,5,5,6,5,6,6,4,4,5,6,5,5,5
+RESP-0613,train,Annual Benchmark Wave 2027,Product & Engineering,6-24 mo,Remote,4,3,3,2,4,3,3,2,3,2,3,2,2,6,4,6,6,3,2,3,4,6,5,6,6,5,3,5,6,5,5,4,4,4,4
+RESP-0614,val,Annual Benchmark Wave 2027,Legal & Compliance,2+ yr,Remote,4,3,4,3,2,2,3,3,2,4,3,1,2,3,3,4,4,3,3,3,4,3,3,3,5,4,4,5,6,6,3,4,4,5,5
+RESP-0615,train,Annual Benchmark Wave 2027,Product & Engineering,2+ yr,On-site,5,5,3,3,4,5,4,3,3,2,2,4,4,3,3,6,6,3,1,3,4,5,5,6,5,3,5,4,6,4,5,4,3,3,3
+RESP-0616,train,Annual Benchmark Wave 2027,Sales & Marketing,2+ yr,Remote,4,4,3,4,4,4,3,3,3,2,2,6,5,5,4,6,4,3,2,3,3,3,4,5,4,3,3,3,4,3,6,5,2,3,3
+RESP-0617,val,Annual Benchmark Wave 2027,Product & Engineering,2+ yr,Remote,4,4,4,4,4,4,5,4,3,3,3,3,3,4,4,6,6,1,1,4,4,4,4,4,4,4,6,6,6,4,4,5,4,1,4
+RESP-0618,test,Annual Benchmark Wave 2027,Customer Support,6-24 mo,Remote,3,4,3,4,5,4,4,1,2,2,2,5,4,6,6,5,5,4,3,2,2,5,5,5,3,3,2,5,6,4,5,4,2,3,2
+RESP-0619,train,Annual Benchmark Wave 2027,Product & Engineering,6-24 mo,Hybrid,4,4,4,3,4,3,3,4,4,5,5,1,2,2,2,5,5,2,3,6,5,4,4,5,5,6,6,6,6,5,5,6,5,6,6
+RESP-0620,train,Annual Benchmark Wave 2027,Legal & Compliance,6-24 mo,Remote,5,5,5,2,2,2,1,5,4,6,6,1,2,6,5,2,3,5,5,6,5,5,5,6,6,5,5,4,5,4,5,5,5,6,4
+RESP-0621,test,Annual Benchmark Wave 2027,Customer Support,<6 mo,Remote,3,4,4,5,5,5,5,2,2,1,1,4,4,6,6,5,5,1,2,6,6,5,4,4,2,1,2,3,4,3,4,4,3,3,2
+RESP-0622,train,Annual Benchmark Wave 2027,Legal & Compliance,6-24 mo,Hybrid,4,4,3,1,2,2,2,4,4,5,6,2,1,2,1,3,2,5,6,5,6,5,5,6,1,1,2,5,5,5,6,6,5,5,5
+RESP-0623,train,Annual Benchmark Wave 2027,Product & Engineering,6-24 mo,Remote,5,4,4,2,3,3,2,4,4,4,5,5,4,3,2,2,3,4,4,4,4,5,5,5,5,5,4,5,5,6,5,4,5,5,6
+RESP-0624,train,Annual Benchmark Wave 2027,Product & Engineering,2+ yr,Remote,4,3,4,4,3,3,4,3,2,4,4,3,4,3,2,4,5,3,4,6,4,6,6,5,4,5,4,5,6,6,5,5,4,4,3
+RESP-0625,train,Annual Benchmark Wave 2027,Product & Engineering,<6 mo,Remote,3,3,3,4,3,4,3,3,3,3,4,3,3,5,5,6,6,2,2,3,2,4,3,3,5,6,6,5,5,5,4,4,2,3,3
+RESP-0626,val,Annual Benchmark Wave 2027,Customer Support,<6 mo,Remote,5,5,5,2,2,2,2,5,6,6,6,6,6,2,1,2,1,6,5,4,5,6,6,4,5,5,5,6,5,6,5,6,4,6,4
+RESP-0627,test,Annual Benchmark Wave 2027,Customer Support,6-24 mo,On-site,3,3,4,3,2,3,2,4,5,5,6,1,2,2,3,2,2,5,4,6,5,5,5,6,2,2,1,4,5,6,5,6,5,5,5
+RESP-0628,train,Annual Benchmark Wave 2027,Product & Engineering,2+ yr,Remote,3,3,3,4,5,5,5,1,3,3,3,4,4,5,5,5,6,3,2,3,3,5,6,5,4,5,5,5,4,5,4,4,4,4,5
+RESP-0629,test,Annual Benchmark Wave 2027,People & Operations,2+ yr,Remote,4,4,4,3,3,2,3,4,4,4,5,6,5,3,2,2,2,5,5,6,4,6,5,6,5,4,5,6,5,4,5,5,5,6,4
+RESP-0630,val,Annual Benchmark Wave 2027,Sales & Marketing,2+ yr,Remote,3,4,3,2,4,3,2,3,3,5,3,5,4,3,3,3,3,3,3,3,5,5,5,4,5,5,5,3,4,5,4,3,4,4,3
+RESP-0631,train,Annual Benchmark Wave 2027,Customer Support,2+ yr,Hybrid,3,4,2,5,5,5,5,3,2,2,2,5,5,5,6,5,5,2,3,4,3,6,4,5,2,2,2,4,3,4,4,4,4,3,3
+RESP-0632,train,Annual Benchmark Wave 2027,People & Operations,2+ yr,Hybrid,3,4,4,4,3,4,4,4,4,3,2,4,3,2,3,5,5,4,2,5,6,4,5,4,3,4,3,3,4,4,4,4,4,5,4
+RESP-0633,test,Annual Benchmark Wave 2027,Customer Support,2+ yr,On-site,3,3,3,5,4,4,5,3,3,3,1,2,4,5,6,6,4,2,3,4,3,6,5,5,3,3,3,4,5,4,3,3,2,3,2
+RESP-0634,train,Annual Benchmark Wave 2027,People & Operations,2+ yr,Hybrid,5,4,5,1,3,1,2,3,4,6,5,2,2,2,1,2,2,6,6,4,5,6,6,6,5,6,4,5,5,6,5,6,2,2,3
+RESP-0635,train,Annual Benchmark Wave 2027,Product & Engineering,6-24 mo,Remote,4,3,3,4,4,3,3,4,3,3,2,2,3,6,5,6,5,2,4,3,3,4,5,5,5,6,6,5,5,6,4,5,5,5,6
+RESP-0636,test,Annual Benchmark Wave 2027,Product & Engineering,6-24 mo,Remote,4,5,4,2,2,3,2,4,4,3,3,3,1,6,5,5,3,2,4,4,4,6,6,6,5,4,5,5,3,6,2,4,5,6,6
+RESP-0637,test,Annual Benchmark Wave 2027,Customer Support,6-24 mo,Remote,3,3,2,4,4,4,3,2,3,2,2,4,3,4,4,4,2,3,3,4,4,4,3,3,3,3,3,3,4,3,3,3,1,2,1
+RESP-0638,test,Annual Benchmark Wave 2027,Sales & Marketing,2+ yr,Remote,2,3,3,3,4,3,3,3,3,4,3,6,5,4,4,3,4,4,3,4,2,3,3,4,4,3,3,2,3,2,2,2,3,3,3
+RESP-0639,train,Annual Benchmark Wave 2027,Customer Support,2+ yr,Hybrid,2,2,3,5,5,4,4,3,2,2,2,6,5,6,4,5,4,5,5,3,2,4,4,4,1,2,2,5,6,6,4,4,2,2,2
+RESP-0640,train,Annual Benchmark Wave 2027,Product & Engineering,<6 mo,Remote,5,5,4,2,3,2,3,3,4,3,3,3,3,5,3,4,5,4,3,6,4,5,5,6,5,4,4,6,6,5,6,5,5,4,4
+RESP-0641,test,Annual Benchmark Wave 2027,Product & Engineering,2+ yr,Hybrid,5,4,4,4,4,3,5,2,3,2,3,3,3,5,5,4,5,3,2,3,4,5,6,4,4,5,6,5,5,6,5,5,5,5,4
+RESP-0642,train,Annual Benchmark Wave 2027,Customer Support,<6 mo,Remote,3,4,3,5,4,4,3,3,3,2,1,5,4,4,4,5,5,1,2,4,3,6,6,6,2,2,3,4,4,4,6,4,4,3,4
+RESP-0643,train,Annual Benchmark Wave 2027,Product & Engineering,6-24 mo,Hybrid,3,2,3,5,4,5,5,2,3,2,1,5,5,4,5,5,6,1,1,3,5,5,4,4,4,4,3,5,5,4,4,4,5,4,4
+RESP-0644,train,Annual Benchmark Wave 2027,Product & Engineering,6-24 mo,On-site,3,3,4,3,3,3,3,3,3,2,2,3,2,5,5,4,5,3,3,5,4,4,5,6,6,6,6,3,4,3,3,4,4,4,5
+RESP-0645,train,Annual Benchmark Wave 2027,Legal & Compliance,2+ yr,Remote,3,4,3,4,3,2,3,2,3,3,4,2,4,3,4,3,4,4,2,5,4,3,4,5,4,4,3,5,6,6,5,5,3,3,2
+RESP-0646,train,Annual Benchmark Wave 2027,Product & Engineering,6-24 mo,Hybrid,4,3,4,3,4,3,4,3,5,2,1,3,4,3,3,4,5,3,2,3,4,4,5,4,5,5,4,5,4,4,5,5,5,5,5
+RESP-0647,train,Annual Benchmark Wave 2027,Sales & Marketing,2+ yr,Hybrid,3,3,3,3,3,3,4,3,2,3,3,6,6,4,5,3,4,4,3,3,3,3,5,3,5,3,6,2,3,4,4,5,1,2,2
+RESP-0648,test,Annual Benchmark Wave 2027,Customer Support,2+ yr,Hybrid,3,3,3,3,3,3,4,3,4,4,4,4,4,6,6,6,5,2,3,4,4,3,5,4,3,3,2,4,4,5,6,5,2,1,2
+RESP-0649,val,Annual Benchmark Wave 2027,Customer Support,2+ yr,Hybrid,3,4,3,3,4,2,3,3,3,2,3,4,4,6,5,2,4,4,1,2,4,6,5,6,2,2,1,4,4,4,4,5,3,2,2
+RESP-0650,test,Annual Benchmark Wave 2027,Product & Engineering,6-24 mo,Remote,4,4,2,3,3,4,4,3,4,2,2,4,4,4,3,5,4,2,2,3,3,3,4,4,4,4,3,4,5,6,4,4,3,3,4
+RESP-0651,test,Annual Benchmark Wave 2027,Sales & Marketing,6-24 mo,Remote,3,2,3,2,3,2,4,3,4,3,3,5,4,6,6,5,5,4,3,5,4,3,3,2,3,4,4,3,4,4,4,5,2,2,2
+RESP-0652,train,Annual Benchmark Wave 2027,Legal & Compliance,6-24 mo,Hybrid,3,3,3,3,3,4,3,6,6,5,4,1,2,3,3,2,3,5,6,3,2,4,2,4,4,3,5,5,5,5,4,5,4,5,6
+RESP-0653,train,Annual Benchmark Wave 2027,Customer Support,6-24 mo,Remote,4,3,3,4,4,3,5,3,4,4,2,4,3,6,5,5,6,4,3,4,3,6,6,6,4,2,2,5,4,4,5,4,3,3,2
+RESP-0654,train,Annual Benchmark Wave 2027,Sales & Marketing,6-24 mo,Remote,4,4,4,2,3,2,3,3,3,3,3,4,5,5,5,5,4,5,4,3,3,3,3,4,6,5,4,4,5,5,5,6,3,3,3
+RESP-0655,train,Annual Benchmark Wave 2027,Product & Engineering,6-24 mo,Remote,3,4,3,4,4,4,4,2,2,3,2,4,3,5,4,5,6,3,2,6,3,4,3,4,2,3,3,3,4,3,5,5,2,3,3
+RESP-0656,train,Annual Benchmark Wave 2027,Product & Engineering,6-24 mo,Hybrid,3,3,3,4,4,4,5,3,3,3,3,4,5,3,4,6,5,2,1,4,6,2,2,3,4,4,5,3,3,4,5,5,5,6,6
+RESP-0657,train,Annual Benchmark Wave 2027,Product & Engineering,6-24 mo,Remote,4,3,4,3,3,2,2,5,4,6,6,3,1,5,6,2,1,6,5,5,4,5,5,5,5,5,5,6,5,4,6,5,4,4,5
+RESP-0658,train,Annual Benchmark Wave 2027,Product & Engineering,6-24 mo,Remote,4,4,4,3,3,3,4,3,3,2,2,4,3,4,4,4,4,4,4,4,4,5,5,4,6,5,6,5,4,4,3,4,5,4,4
+RESP-0659,val,Annual Benchmark Wave 2027,Customer Support,6-24 mo,Hybrid,4,3,4,4,3,4,3,2,2,4,3,4,3,4,5,4,4,3,4,3,4,4,2,4,1,1,1,6,5,5,3,3,1,2,1
+RESP-0660,train,Annual Benchmark Wave 2027,Product & Engineering,6-24 mo,Remote,3,3,4,4,3,3,3,3,4,2,2,4,4,4,4,5,2,3,2,4,5,2,2,3,5,5,4,5,6,6,4,4,4,5,4
+RESP-0661,train,Annual Benchmark Wave 2027,People & Operations,6-24 mo,Hybrid,5,4,4,3,2,2,2,6,6,5,5,6,6,3,3,1,2,6,5,6,6,6,6,4,5,5,5,6,4,5,6,6,5,5,5
+RESP-0662,test,Annual Benchmark Wave 2027,Sales & Marketing,2+ yr,Remote,4,3,3,4,5,4,5,3,3,1,1,5,6,4,4,6,6,3,4,2,4,5,4,4,3,4,5,6,5,5,3,2,2,2,2
+RESP-0663,train,Annual Benchmark Wave 2027,Customer Support,<6 mo,Remote,2,2,2,4,3,3,4,2,1,3,1,4,4,5,5,5,5,5,5,4,3,1,4,3,1,1,1,5,5,5,5,5,1,1,1
+RESP-0664,train,Annual Benchmark Wave 2027,Legal & Compliance,6-24 mo,On-site,3,3,3,2,3,3,3,4,4,3,4,4,4,2,4,2,3,6,4,4,3,5,5,5,4,4,3,5,4,6,4,3,6,6,6
+RESP-0665,test,Annual Benchmark Wave 2027,Sales & Marketing,<6 mo,Remote,2,4,3,5,4,5,4,4,3,1,2,4,5,4,3,6,6,1,2,3,2,4,5,5,3,4,3,3,3,3,3,3,3,2,3
+RESP-0666,train,Annual Benchmark Wave 2027,Sales & Marketing,2+ yr,Remote,4,5,4,4,4,3,5,3,4,1,2,6,5,4,4,6,5,3,2,4,4,4,5,4,6,4,5,6,5,6,3,4,3,4,3
+RESP-0667,train,Annual Benchmark Wave 2027,Product & Engineering,6-24 mo,Remote,5,5,5,3,2,3,3,3,4,2,2,3,3,5,3,4,4,3,4,3,4,6,5,5,5,4,3,5,5,6,5,5,3,3,3
+RESP-0668,val,Annual Benchmark Wave 2027,Product & Engineering,2+ yr,On-site,4,3,4,3,4,4,3,3,2,1,3,4,4,4,5,6,6,3,3,4,4,5,5,4,4,3,3,5,4,4,3,3,3,3,3
+RESP-0669,val,Annual Benchmark Wave 2027,Legal & Compliance,6-24 mo,Remote,3,3,3,3,4,4,3,3,5,4,5,2,2,5,4,4,5,4,5,4,3,4,3,4,2,3,3,4,4,4,4,3,5,5,5
+RESP-0670,train,Annual Benchmark Wave 2027,Customer Support,6-24 mo,Remote,3,2,3,4,3,4,4,3,2,2,1,4,4,6,5,5,5,4,3,5,4,6,4,5,2,3,3,2,3,3,5,5,2,2,3
+RESP-0671,train,Annual Benchmark Wave 2027,Sales & Marketing,<6 mo,Hybrid,5,4,3,2,1,1,1,4,4,6,6,2,2,2,1,3,3,5,5,5,6,5,6,5,4,4,5,6,5,6,5,5,2,2,1
+RESP-0672,train,Annual Benchmark Wave 2027,Customer Support,<6 mo,Hybrid,5,4,4,2,2,3,2,4,3,5,3,4,3,3,5,2,1,6,6,4,5,5,5,5,4,3,3,5,5,6,5,6,4,2,3
+RESP-0673,train,Annual Benchmark Wave 2027,Customer Support,6-24 mo,On-site,5,3,4,4,3,4,4,3,4,3,2,2,3,4,4,6,4,3,3,2,2,4,5,4,2,4,3,5,6,5,6,6,2,3,3
+RESP-0674,train,Annual Benchmark Wave 2027,Sales & Marketing,6-24 mo,Hybrid,3,3,3,2,3,2,3,3,3,3,4,4,3,3,3,3,4,3,4,1,2,4,4,3,5,5,4,4,5,6,5,5,3,3,3
+RESP-0675,train,Annual Benchmark Wave 2027,Product & Engineering,6-24 mo,Remote,3,4,5,3,2,2,2,4,4,1,2,4,3,4,3,2,3,3,3,4,4,5,5,4,6,6,6,4,6,5,4,3,3,2,4
+RESP-0676,val,Annual Benchmark Wave 2027,Customer Support,<6 mo,Remote,3,2,2,3,3,3,4,4,4,3,4,3,3,4,4,4,3,4,5,4,4,3,3,4,2,3,1,4,4,4,5,6,3,4,3
+RESP-0677,test,Annual Benchmark Wave 2027,Customer Support,<6 mo,Hybrid,4,2,4,4,4,3,4,4,3,5,4,3,4,5,4,3,3,5,4,4,4,4,3,3,3,3,3,4,4,6,3,4,4,3,4
+RESP-0678,test,Annual Benchmark Wave 2027,Customer Support,6-24 mo,Hybrid,2,2,3,4,4,5,4,3,3,2,1,4,4,4,4,6,5,4,3,2,2,5,4,4,2,2,3,5,4,5,6,5,3,4,3
+RESP-0679,val,Annual Benchmark Wave 2027,Product & Engineering,2+ yr,Remote,3,4,4,5,5,4,5,2,3,1,2,5,4,6,5,5,6,1,1,2,3,4,3,4,3,3,3,5,5,6,6,6,2,2,2
+RESP-0680,test,Annual Benchmark Wave 2027,People & Operations,<6 mo,Remote,4,4,5,3,3,3,3,4,4,5,3,4,3,5,6,4,6,4,4,4,4,3,4,2,3,5,3,6,6,6,5,6,4,3,4
+RESP-0681,train,Annual Benchmark Wave 2027,Product & Engineering,6-24 mo,Remote,4,4,4,4,3,3,2,4,3,1,1,3,3,3,3,4,5,3,4,3,2,5,5,6,3,3,5,4,3,4,5,6,3,4,4
+RESP-0682,train,Annual Benchmark Wave 2027,Sales & Marketing,6-24 mo,On-site,4,4,5,4,4,4,4,3,3,1,3,6,5,2,1,4,4,3,3,5,6,3,5,4,5,4,5,4,4,4,4,3,4,2,3
+RESP-0683,test,Annual Benchmark Wave 2027,Product & Engineering,6-24 mo,Remote,3,2,2,3,4,4,3,3,3,4,5,4,3,3,4,6,5,2,3,4,3,4,4,5,3,4,5,5,4,4,5,5,3,5,4
+RESP-0684,val,Annual Benchmark Wave 2027,Product & Engineering,6-24 mo,Hybrid,5,5,5,2,3,2,3,4,4,2,1,1,1,2,3,1,2,3,5,6,5,5,6,4,5,6,5,5,4,4,6,6,4,5,5
+RESP-0685,val,Annual Benchmark Wave 2027,Customer Support,2+ yr,Remote,3,4,2,2,2,2,3,3,2,4,3,4,3,6,5,3,3,5,5,4,2,4,5,5,5,4,3,2,3,3,5,5,3,2,2
+RESP-0686,train,Annual Benchmark Wave 2027,Sales & Marketing,6-24 mo,Remote,4,4,3,2,3,3,2,5,5,4,5,1,1,2,3,5,6,5,5,5,5,6,6,5,6,5,6,6,6,5,6,4,6,6,6
+RESP-0687,val,Annual Benchmark Wave 2027,Product & Engineering,6-24 mo,Remote,4,3,4,5,4,4,4,3,3,1,2,3,5,6,5,4,6,2,3,5,5,4,4,5,3,3,3,6,5,5,6,3,3,3,4
+RESP-0688,train,Annual Benchmark Wave 2027,Customer Support,2+ yr,Hybrid,3,5,3,4,3,4,5,4,4,2,1,4,3,5,5,5,5,4,4,5,5,4,4,4,2,3,2,5,4,6,4,5,3,2,4
+RESP-0689,train,Annual Benchmark Wave 2027,Customer Support,<6 mo,On-site,4,4,4,3,3,3,4,6,5,5,4,2,1,4,1,6,6,4,6,5,5,4,5,5,5,6,4,3,5,4,6,4,4,4,5
+RESP-0690,val,Annual Benchmark Wave 2027,Product & Engineering,2+ yr,Hybrid,4,4,4,1,2,2,2,5,6,5,5,3,4,4,3,2,3,5,5,5,3,5,6,5,6,6,6,5,5,5,4,4,1,3,2
+RESP-0691,val,Annual Benchmark Wave 2027,Product & Engineering,<6 mo,Remote,4,3,3,4,4,4,3,3,3,3,2,3,3,4,4,3,4,2,2,3,2,5,4,3,4,5,5,5,6,4,4,3,3,5,5
+RESP-0692,train,Annual Benchmark Wave 2027,Sales & Marketing,6-24 mo,Remote,4,4,4,2,2,3,2,4,5,5,3,2,2,6,6,2,3,4,5,5,5,6,5,6,3,4,4,5,6,5,5,5,5,4,5
+RESP-0693,val,Annual Benchmark Wave 2027,People & Operations,<6 mo,Remote,4,4,4,1,1,1,1,6,5,5,6,2,1,3,2,1,1,6,6,5,4,6,6,5,4,5,4,4,5,5,5,5,2,2,1
+RESP-0694,train,Annual Benchmark Wave 2027,Customer Support,6-24 mo,Hybrid,3,4,3,3,4,3,4,1,3,4,3,3,2,5,5,3,4,4,4,5,4,4,3,3,2,2,1,4,4,3,6,4,4,2,3
+RESP-0695,train,Annual Benchmark Wave 2027,Product & Engineering,<6 mo,Hybrid,4,4,4,4,4,4,4,2,2,1,2,4,4,6,6,4,5,2,2,3,4,5,5,4,5,5,4,5,5,5,5,5,4,3,3
+RESP-0696,val,Annual Benchmark Wave 2027,Legal & Compliance,6-24 mo,Remote,4,3,3,4,3,3,3,5,5,3,4,4,4,4,3,4,3,4,3,4,6,5,5,5,4,4,5,4,3,4,3,4,5,4,5
+RESP-0697,test,Annual Benchmark Wave 2027,Product & Engineering,2+ yr,Remote,5,5,5,2,1,1,2,5,5,6,6,6,6,1,1,2,2,5,5,4,5,5,6,6,6,5,6,6,6,6,6,4,6,5,4
+RESP-0698,train,Annual Benchmark Wave 2027,People & Operations,6-24 mo,Hybrid,3,3,3,5,4,4,4,5,6,4,2,3,3,6,5,6,6,3,4,4,4,5,5,5,5,6,6,5,5,6,5,2,6,5,4
+RESP-0699,val,Annual Benchmark Wave 2027,Product & Engineering,6-24 mo,Remote,5,5,4,2,3,3,2,5,5,2,2,2,1,2,1,1,3,6,6,4,4,5,5,5,5,6,5,5,5,5,5,6,5,4,5
+RESP-0700,train,Annual Benchmark Wave 2027,Sales & Marketing,6-24 mo,Remote,3,2,2,3,4,4,3,3,2,4,4,5,4,3,3,5,5,4,3,5,4,5,3,5,4,5,4,5,4,5,6,5,5,2,4
+RESP-0701,train,Annual Benchmark Wave 2027,Customer Support,<6 mo,Remote,3,2,4,3,2,3,3,2,1,2,3,5,6,4,4,5,4,3,4,3,3,4,3,3,1,2,2,4,5,3,4,3,3,3,2
+RESP-0702,train,Annual Benchmark Wave 2027,Product & Engineering,6-24 mo,Remote,3,3,3,3,4,4,4,2,4,1,2,4,4,5,6,5,6,1,2,2,2,5,5,5,3,2,3,5,3,4,4,6,4,4,5
+RESP-0703,val,Annual Benchmark Wave 2027,People & Operations,2+ yr,Hybrid,3,3,3,3,4,4,3,4,4,4,2,4,3,5,4,5,6,4,3,4,5,5,3,3,5,4,5,5,5,6,5,4,5,4,5
+RESP-0704,train,Annual Benchmark Wave 2027,Product & Engineering,2+ yr,Hybrid,4,4,4,2,4,4,2,2,3,3,2,2,1,4,5,6,5,3,3,6,6,5,5,4,5,5,4,4,4,5,6,5,6,6,5
+RESP-0705,val,Annual Benchmark Wave 2027,Sales & Marketing,6-24 mo,Remote,3,3,4,3,4,4,3,4,3,5,4,4,3,4,4,4,4,4,3,5,4,4,5,5,3,4,4,4,4,4,4,3,2,1,1
+RESP-0706,test,Annual Benchmark Wave 2027,People & Operations,6-24 mo,Remote,3,4,3,4,4,5,4,4,3,2,2,4,3,6,4,5,6,5,4,5,5,5,4,4,4,4,5,6,6,6,4,4,6,5,4
+RESP-0707,val,Annual Benchmark Wave 2027,People & Operations,<6 mo,Hybrid,5,5,5,1,1,1,2,5,6,4,5,1,1,3,2,3,2,5,6,4,5,3,5,6,5,5,4,5,5,5,6,5,2,1,1
+RESP-0708,val,Annual Benchmark Wave 2027,Product & Engineering,<6 mo,Remote,3,3,4,3,2,3,4,4,2,4,2,2,3,4,4,4,5,3,2,5,4,6,5,6,5,5,5,5,6,3,4,4,4,3,5
+RESP-0709,test,Annual Benchmark Wave 2027,People & Operations,<6 mo,Hybrid,3,3,3,3,4,3,4,5,4,3,4,4,4,3,3,3,4,4,3,4,4,4,5,3,2,2,3,3,3,3,6,4,4,4,5
+RESP-0710,train,Annual Benchmark Wave 2027,Product & Engineering,2+ yr,Remote,4,4,4,3,3,3,2,2,2,2,2,3,4,2,2,3,2,3,3,5,4,4,6,3,5,5,4,5,6,5,5,5,3,2,4
+RESP-0711,val,Annual Benchmark Wave 2027,Legal & Compliance,6-24 mo,Hybrid,5,4,4,2,3,3,2,4,5,2,1,2,2,2,1,2,2,4,5,4,5,4,4,4,6,4,5,5,5,6,5,6,6,5,5
+RESP-0712,test,Annual Benchmark Wave 2027,Product & Engineering,6-24 mo,On-site,3,4,2,4,3,4,3,3,4,1,3,3,4,4,4,4,5,2,3,3,2,5,4,5,5,4,4,4,4,4,4,3,3,4,3
+RESP-0713,test,Annual Benchmark Wave 2027,Sales & Marketing,<6 mo,Remote,4,4,4,3,4,3,4,4,4,5,4,4,4,4,4,4,4,2,1,5,5,5,6,5,4,4,4,3,4,3,6,4,5,4,3
+RESP-0714,train,Annual Benchmark Wave 2027,Sales & Marketing,<6 mo,Remote,3,5,4,2,1,1,1,5,5,6,5,1,3,6,5,1,2,6,4,5,5,5,6,6,4,6,6,4,5,5,4,4,5,5,5
+RESP-0715,val,Annual Benchmark Wave 2027,People & Operations,2+ yr,Hybrid,4,4,4,3,3,4,4,4,4,2,2,4,5,4,4,5,6,4,3,4,4,6,6,5,4,3,5,4,4,3,5,4,4,5,4
+RESP-0716,test,Annual Benchmark Wave 2027,Customer Support,2+ yr,On-site,4,4,3,3,3,3,3,2,3,3,2,2,2,6,6,4,4,3,3,3,3,5,4,4,2,3,3,6,5,5,6,5,4,5,4
+RESP-0717,train,Annual Benchmark Wave 2027,Sales & Marketing,<6 mo,Remote,4,3,3,4,4,4,3,2,3,1,1,4,4,4,5,6,6,3,1,3,4,3,3,3,5,5,5,2,3,3,5,5,3,3,2
+RESP-0718,val,Annual Benchmark Wave 2027,Product & Engineering,6-24 mo,Remote,3,3,4,4,4,4,4,2,3,3,2,3,3,4,4,5,4,2,3,4,4,3,4,5,5,6,4,5,5,6,5,6,4,3,3
+RESP-0719,train,Annual Benchmark Wave 2027,Sales & Marketing,2+ yr,Hybrid,4,3,4,3,2,3,2,2,2,5,6,4,4,4,4,4,5,3,5,3,3,3,4,3,4,4,4,5,6,5,4,4,1,1,2
+RESP-0720,train,Annual Benchmark Wave 2027,Legal & Compliance,<6 mo,Hybrid,3,4,4,2,2,3,1,6,5,4,3,4,4,4,4,1,2,4,6,6,6,4,5,4,5,4,4,3,4,4,3,3,5,5,6
+RESP-0721,train,Annual Benchmark Wave 2027,Sales & Marketing,<6 mo,Remote,4,4,3,5,4,3,3,2,4,2,2,4,5,5,4,5,6,2,3,4,5,5,6,6,5,4,5,3,2,2,5,5,3,3,3
+RESP-0722,train,Annual Benchmark Wave 2027,Product & Engineering,2+ yr,Remote,3,4,3,3,2,2,3,3,3,1,1,3,3,4,4,4,4,4,2,3,4,5,4,4,5,4,4,4,3,4,3,4,4,3,4
+RESP-0723,train,Annual Benchmark Wave 2027,Legal & Compliance,6-24 mo,Hybrid,3,3,3,2,2,2,1,4,4,6,6,3,1,2,2,2,2,5,5,5,5,6,6,5,2,1,1,4,4,5,6,6,5,5,6
+RESP-0724,val,Annual Benchmark Wave 2027,Product & Engineering,2+ yr,On-site,4,4,3,3,4,4,3,4,4,3,2,3,3,3,3,4,5,2,2,3,3,4,5,5,3,4,3,5,5,5,5,5,5,4,5
+RESP-0725,test,Annual Benchmark Wave 2027,Sales & Marketing,6-24 mo,On-site,3,3,2,4,4,4,4,2,2,2,3,6,6,4,6,4,5,1,3,4,4,2,3,3,3,3,3,4,4,3,4,3,1,2,2
+RESP-0726,train,Annual Benchmark Wave 2027,People & Operations,6-24 mo,On-site,4,4,4,2,3,3,3,3,3,3,2,2,2,2,3,2,2,5,5,4,3,3,3,4,4,3,4,5,5,5,6,4,3,4,3
+RESP-0727,train,Annual Benchmark Wave 2027,Sales & Marketing,<6 mo,Remote,4,3,2,5,5,5,4,2,2,2,2,5,6,5,5,5,5,3,3,3,3,5,4,4,4,4,4,2,2,3,4,5,2,4,3
+RESP-0728,val,Annual Benchmark Wave 2027,Customer Support,<6 mo,Hybrid,3,4,4,2,1,1,2,3,3,5,5,2,3,3,3,3,3,5,3,3,3,4,4,3,2,3,2,4,4,4,6,6,3,3,4
+RESP-0729,train,Annual Benchmark Wave 2027,Product & Engineering,2+ yr,Remote,4,4,3,4,3,2,4,3,3,2,2,3,4,5,4,6,6,2,3,5,4,5,4,4,5,4,4,5,6,4,5,4,4,4,4
+RESP-0730,test,Annual Benchmark Wave 2027,Product & Engineering,2+ yr,Remote,4,4,2,2,2,2,2,4,4,4,4,2,2,3,2,3,2,5,6,4,5,6,5,6,2,2,2,6,5,5,6,4,4,6,6
+RESP-0731,train,Annual Benchmark Wave 2027,Customer Support,<6 mo,Remote,3,2,4,3,4,3,3,3,3,4,5,5,5,5,5,5,5,4,4,4,6,4,4,3,1,2,1,5,6,5,4,6,5,3,3
+RESP-0732,train,Annual Benchmark Wave 2027,Product & Engineering,6-24 mo,Remote,3,3,4,3,4,3,3,3,2,1,3,3,1,4,5,4,6,2,2,2,3,4,6,5,3,4,5,5,5,4,4,3,4,4,5
+RESP-0733,test,Annual Benchmark Wave 2027,Customer Support,6-24 mo,Hybrid,3,2,4,3,4,3,3,3,3,4,4,3,4,4,5,2,2,4,5,5,4,5,5,5,3,3,3,3,5,4,4,5,3,3,4
+RESP-0734,train,Annual Benchmark Wave 2027,Customer Support,<6 mo,Hybrid,4,3,3,4,4,4,4,3,4,3,3,4,5,5,5,3,4,5,4,4,4,5,4,4,2,2,2,5,4,4,4,5,3,3,3
+RESP-0735,train,Annual Benchmark Wave 2027,Customer Support,2+ yr,Remote,1,2,2,4,4,3,3,2,4,2,2,4,4,6,4,6,6,4,3,2,2,3,3,2,3,1,1,5,6,6,5,3,1,1,2
+RESP-0736,train,Annual Benchmark Wave 2027,Product & Engineering,<6 mo,Hybrid,3,3,3,5,4,4,4,2,3,2,1,2,3,5,5,5,6,2,2,3,4,4,5,4,3,3,3,5,4,4,5,6,3,3,3
+RESP-0737,train,Annual Benchmark Wave 2027,Customer Support,<6 mo,Hybrid,3,4,5,3,3,3,3,4,4,6,6,3,4,4,5,3,3,4,3,4,4,5,5,6,2,3,2,3,4,4,4,6,3,4,3
+RESP-0738,test,Annual Benchmark Wave 2027,Product & Engineering,6-24 mo,Remote,2,3,2,4,5,5,5,2,2,2,3,4,4,3,2,6,6,1,1,3,4,3,3,4,3,5,5,4,4,4,3,4,3,4,4
+RESP-0739,train,Annual Benchmark Wave 2027,Customer Support,6-24 mo,Hybrid,4,3,3,3,3,3,3,3,5,5,3,4,3,4,4,3,4,4,4,3,4,3,3,4,3,2,2,4,4,6,6,3,2,3,2
+RESP-0740,train,Annual Benchmark Wave 2027,Sales & Marketing,2+ yr,Hybrid,3,3,3,3,2,4,4,4,3,2,2,2,3,5,5,5,4,3,4,5,5,3,3,2,2,2,2,3,3,3,3,2,1,2,2
+RESP-0741,train,Annual Benchmark Wave 2027,Product & Engineering,6-24 mo,Remote,3,3,4,4,4,4,4,1,2,3,2,5,3,4,4,5,6,2,3,5,5,5,4,4,6,5,5,4,5,5,4,5,4,4,4
+RESP-0742,train,Annual Benchmark Wave 2027,Sales & Marketing,<6 mo,On-site,3,4,3,4,3,4,4,3,3,2,2,6,5,5,5,6,6,2,3,5,6,4,3,3,3,3,3,4,4,3,3,5,4,4,3
+RESP-0743,test,Annual Benchmark Wave 2027,Customer Support,6-24 mo,On-site,3,3,3,3,3,3,3,4,4,5,6,3,3,4,4,4,4,5,4,4,5,5,4,4,3,4,4,4,6,5,5,4,2,2,3
+RESP-0744,train,Annual Benchmark Wave 2027,Product & Engineering,6-24 mo,Remote,3,3,3,2,4,4,4,3,4,4,4,3,2,4,4,4,3,2,3,4,4,6,5,6,6,5,5,4,4,4,4,4,5,5,3
+RESP-0745,test,Annual Benchmark Wave 2027,Product & Engineering,<6 mo,Hybrid,5,4,4,1,1,2,2,3,4,5,6,5,6,2,1,2,3,5,6,4,5,6,5,5,6,4,6,6,6,6,6,5,6,6,6
+RESP-0746,train,Annual Benchmark Wave 2027,Customer Support,<6 mo,Remote,4,4,4,3,3,2,2,3,4,4,5,4,3,4,4,3,4,6,4,4,3,5,5,6,2,2,3,4,5,5,4,5,2,4,3
+RESP-0747,train,Annual Benchmark Wave 2027,Sales & Marketing,2+ yr,Hybrid,4,3,3,3,4,4,3,4,3,5,4,4,5,4,5,5,5,2,2,4,4,2,4,4,3,5,4,3,3,3,4,5,3,2,4
+RESP-0748,val,Annual Benchmark Wave 2027,Legal & Compliance,6-24 mo,On-site,4,5,4,3,2,3,3,3,4,2,4,3,1,4,3,2,3,4,5,6,6,5,5,5,3,2,3,5,6,6,5,5,5,4,5
+RESP-0749,train,Annual Benchmark Wave 2027,Sales & Marketing,6-24 mo,Hybrid,4,3,3,3,2,4,3,5,5,5,5,2,3,6,5,1,2,6,5,6,6,5,6,5,4,5,4,5,5,5,5,4,4,4,5
+RESP-0750,train,Annual Benchmark Wave 2027,Product & Engineering,2+ yr,Hybrid,4,5,4,3,3,3,3,3,3,4,5,3,4,3,4,6,6,2,3,4,3,4,4,4,6,6,6,6,3,5,4,3,5,6,4
+RESP-0751,train,Annual Benchmark Wave 2027,Product & Engineering,2+ yr,Remote,3,3,3,4,5,4,5,3,2,2,2,5,5,4,4,6,5,1,2,5,5,3,4,2,5,3,4,5,4,4,4,2,4,4,5
+RESP-0752,val,Annual Benchmark Wave 2027,People & Operations,2+ yr,Remote,4,4,4,1,3,1,3,5,4,4,3,4,3,3,4,3,3,4,4,4,4,4,5,4,3,3,4,4,5,5,4,4,3,3,3
+RESP-0753,test,Annual Benchmark Wave 2027,Customer Support,2+ yr,On-site,4,5,4,1,1,1,1,4,3,6,5,2,3,5,6,1,2,5,6,6,5,3,5,5,5,5,5,5,5,4,6,6,4,4,5
+RESP-0754,train,Annual Benchmark Wave 2027,Legal & Compliance,6-24 mo,Remote,4,3,3,2,3,3,2,5,4,4,4,3,4,6,5,3,2,5,5,5,6,5,3,5,4,5,5,4,5,5,4,4,6,5,5
+RESP-0755,test,Annual Benchmark Wave 2027,Customer Support,<6 mo,Hybrid,3,4,4,3,3,3,3,3,2,3,4,3,2,5,4,2,4,3,2,3,3,4,4,4,2,3,4,5,4,5,5,6,2,2,2
+RESP-0756,train,Annual Benchmark Wave 2027,Customer Support,2+ yr,Hybrid,3,3,3,3,3,3,3,4,3,3,3,4,2,5,5,2,3,4,6,5,4,5,5,4,1,3,1,4,4,5,5,4,2,1,3
+RESP-0757,train,Annual Benchmark Wave 2027,Product & Engineering,2+ yr,Remote,3,3,4,4,4,4,5,3,2,1,3,4,4,5,5,6,6,3,3,5,4,5,6,5,4,3,4,4,5,5,5,6,4,5,6
+RESP-0758,val,Annual Benchmark Wave 2027,Product & Engineering,6-24 mo,Remote,4,3,3,3,4,4,4,3,4,2,2,3,3,4,3,6,6,2,2,4,4,6,6,6,4,4,4,4,6,6,6,4,5,4,4
+RESP-0759,val,Annual Benchmark Wave 2027,People & Operations,2+ yr,Remote,4,4,3,2,2,3,2,4,4,3,4,4,4,5,4,3,4,6,5,5,5,5,5,5,2,2,2,5,5,4,5,6,6,5,4
+RESP-0760,test,Annual Benchmark Wave 2027,Product & Engineering,<6 mo,On-site,5,3,3,5,5,5,5,2,2,2,2,4,4,4,6,5,5,1,1,5,6,4,4,4,5,5,5,4,4,4,6,5,4,5,5
+RESP-0761,train,Annual Benchmark Wave 2027,Product & Engineering,<6 mo,Remote,3,3,2,4,4,4,4,2,2,1,1,5,5,4,5,5,4,1,1,4,3,5,5,5,3,4,4,5,4,4,3,4,3,4,3
+RESP-0762,val,Annual Benchmark Wave 2027,Customer Support,<6 mo,On-site,3,3,3,2,3,3,3,2,4,3,4,4,4,4,5,5,3,4,4,3,4,6,5,6,3,2,2,4,4,4,5,4,2,3,1
+RESP-0763,train,Annual Benchmark Wave 2027,Product & Engineering,6-24 mo,Remote,3,4,4,3,3,3,3,5,3,5,6,3,2,3,2,2,3,5,4,5,5,6,5,5,2,2,3,4,4,6,5,6,6,6,5
+RESP-0764,test,Annual Benchmark Wave 2027,Product & Engineering,6-24 mo,Remote,3,3,3,3,4,4,3,2,3,1,1,3,4,5,4,6,5,2,2,4,4,4,4,2,2,3,3,4,5,4,6,6,5,4,3
+RESP-0765,train,Annual Benchmark Wave 2027,People & Operations,<6 mo,Hybrid,4,3,4,3,2,3,2,5,5,4,5,2,4,3,2,1,2,4,4,6,6,4,5,4,4,4,6,5,5,5,5,4,6,5,5
+RESP-0766,train,Annual Benchmark Wave 2027,Sales & Marketing,<6 mo,Hybrid,5,3,4,4,4,4,4,5,4,5,6,3,2,2,3,4,5,4,5,6,4,4,4,4,5,4,5,5,5,6,4,6,6,6,6
+RESP-0767,train,Annual Benchmark Wave 2027,Product & Engineering,2+ yr,Hybrid,5,4,5,3,3,3,2,3,3,3,5,3,4,4,4,5,5,2,3,4,5,6,4,3,5,5,5,6,6,6,6,6,3,4,4
+RESP-0768,train,Annual Benchmark Wave 2027,Product & Engineering,<6 mo,Remote,3,3,3,2,3,2,3,2,2,3,2,3,2,2,3,4,6,2,3,3,3,4,4,4,4,4,4,6,6,6,4,4,6,6,5
+RESP-0769,train,Annual Benchmark Wave 2027,Legal & Compliance,6-24 mo,Hybrid,5,3,5,5,5,5,4,4,5,3,3,4,3,4,6,5,5,3,2,5,5,4,4,5,5,4,3,5,5,6,6,5,6,5,5
+RESP-0770,train,Annual Benchmark Wave 2027,Customer Support,6-24 mo,On-site,3,3,3,3,4,4,4,3,4,2,1,5,4,6,5,5,6,3,4,5,4,5,4,4,3,4,4,6,6,5,3,4,3,3,2
+RESP-0771,test,Annual Benchmark Wave 2027,Product & Engineering,2+ yr,Remote,4,3,4,4,4,4,3,2,2,1,3,5,4,3,4,4,4,1,1,3,3,5,4,5,4,6,4,5,6,5,5,5,6,4,5
+RESP-0772,train,Annual Benchmark Wave 2027,Sales & Marketing,<6 mo,Hybrid,3,3,4,5,3,5,5,4,2,4,3,6,5,3,4,5,4,3,1,4,3,5,4,4,4,4,4,3,3,3,3,3,1,3,2
+RESP-0773,val,Annual Benchmark Wave 2027,Product & Engineering,2+ yr,Remote,3,3,4,3,4,3,3,4,3,4,4,4,5,3,3,6,6,2,2,4,4,5,5,4,4,5,4,6,5,5,5,5,3,4,5
+RESP-0774,train,Annual Benchmark Wave 2027,Product & Engineering,<6 mo,Hybrid,2,2,3,5,4,4,4,1,2,2,1,6,5,4,4,4,6,2,3,4,4,3,4,4,3,4,3,4,2,5,3,4,3,2,3
+RESP-0775,test,Annual Benchmark Wave 2027,Legal & Compliance,2+ yr,Remote,3,3,3,3,3,4,4,4,4,2,5,3,2,5,3,5,4,4,4,4,5,4,4,4,4,4,4,5,5,4,4,3,2,3,3
+RESP-0776,train,Annual Benchmark Wave 2027,Product & Engineering,6-24 mo,Remote,5,4,5,2,1,2,1,4,5,5,5,6,5,2,2,2,3,5,5,5,5,6,6,5,6,5,5,5,6,5,5,5,5,3,5
+RESP-0777,train,Annual Benchmark Wave 2027,Legal & Compliance,<6 mo,Remote,5,4,4,3,3,4,3,5,4,1,1,4,4,3,4,5,4,4,4,6,6,4,6,5,4,4,4,2,4,3,6,4,4,5,5
+RESP-0778,train,Annual Benchmark Wave 2027,Sales & Marketing,6-24 mo,Remote,4,4,4,3,3,4,3,3,2,4,5,5,4,4,4,4,3,3,2,5,3,4,4,4,5,4,3,5,5,6,3,5,3,3,2
+RESP-0779,train,Annual Benchmark Wave 2027,Product & Engineering,6-24 mo,Remote,4,5,4,3,4,4,4,2,2,3,2,3,3,4,5,5,6,3,1,3,3,4,6,6,5,5,5,4,4,5,5,4,3,3,4
+RESP-0780,train,Annual Benchmark Wave 2027,Customer Support,6-24 mo,Hybrid,2,3,3,2,3,3,3,5,4,4,4,3,4,4,3,3,2,4,4,4,4,4,4,3,3,3,4,3,3,3,5,3,5,5,4
+RESP-0781,train,Annual Benchmark Wave 2027,Product & Engineering,6-24 mo,Remote,3,4,3,4,5,3,4,4,3,1,1,2,3,4,4,6,5,3,2,5,4,1,4,3,4,4,4,4,4,4,4,4,5,4,4
+RESP-0782,val,Annual Benchmark Wave 2027,Customer Support,<6 mo,Remote,3,3,3,4,4,3,3,2,1,3,3,5,4,6,6,4,5,3,2,5,5,4,4,3,2,2,1,4,5,5,5,5,2,2,2
+RESP-0783,train,Annual Benchmark Wave 2027,Product & Engineering,2+ yr,Remote,5,5,5,2,2,2,2,6,6,6,5,1,2,6,6,3,1,6,6,5,6,5,5,4,5,5,6,5,6,5,5,6,6,5,5
+RESP-0784,val,Annual Benchmark Wave 2027,Sales & Marketing,2+ yr,Hybrid,2,3,3,4,4,3,3,2,2,5,4,4,5,5,5,2,4,4,3,4,5,3,3,4,5,4,5,3,3,3,5,4,4,4,4
+RESP-0785,test,Annual Benchmark Wave 2027,Sales & Marketing,2+ yr,Hybrid,4,4,4,4,3,4,5,4,3,4,4,4,4,3,4,5,3,5,4,4,4,3,5,5,5,4,4,5,4,4,4,5,3,3,3
+RESP-0786,val,Annual Benchmark Wave 2027,Customer Support,6-24 mo,Hybrid,3,3,4,2,2,2,3,4,3,4,5,3,2,5,5,4,2,4,3,2,2,4,4,4,3,3,3,4,3,5,6,6,3,3,3
+RESP-0787,test,Annual Benchmark Wave 2027,Sales & Marketing,<6 mo,Hybrid,3,4,4,3,3,2,3,3,3,4,4,4,5,4,3,3,3,4,4,3,3,4,5,4,4,4,4,5,5,5,5,5,3,4,4
+RESP-0788,train,Annual Benchmark Wave 2027,People & Operations,6-24 mo,Hybrid,2,3,2,3,2,2,3,5,4,4,5,1,1,5,4,4,2,4,4,4,5,6,5,6,2,2,2,4,4,4,5,5,4,5,3
+RESP-0789,train,Annual Benchmark Wave 2027,Sales & Marketing,6-24 mo,Remote,3,3,4,4,4,4,4,1,1,3,2,6,5,5,4,4,4,3,2,4,5,2,1,2,5,4,5,4,5,5,4,3,2,3,3
+RESP-0790,test,Annual Benchmark Wave 2027,Sales & Marketing,6-24 mo,Remote,4,4,3,3,4,5,5,3,3,3,4,6,5,5,3,4,5,3,3,3,2,4,3,4,3,3,2,2,4,3,3,3,3,3,3
+RESP-0791,train,Annual Benchmark Wave 2027,Customer Support,6-24 mo,Hybrid,4,4,4,1,1,1,1,3,3,6,6,2,1,1,4,3,2,6,6,4,4,6,5,5,5,5,5,6,5,5,6,5,2,1,2
+RESP-0792,val,Annual Benchmark Wave 2027,Customer Support,2+ yr,Remote,3,3,3,3,3,4,4,3,2,2,2,2,4,6,5,3,3,3,4,3,4,4,5,4,1,1,2,4,2,5,6,4,3,2,1
+RESP-0793,train,Annual Benchmark Wave 2027,Product & Engineering,6-24 mo,On-site,4,4,5,3,4,3,4,4,5,4,4,4,4,3,4,5,5,3,2,5,5,6,6,6,6,6,6,6,6,6,4,5,5,6,6
+RESP-0794,test,Annual Benchmark Wave 2027,Customer Support,<6 mo,On-site,4,4,3,3,3,2,2,3,3,5,4,4,3,6,6,4,5,5,5,4,5,3,3,2,3,2,3,5,4,5,5,6,3,3,3
+RESP-0795,train,Annual Benchmark Wave 2027,Product & Engineering,2+ yr,Remote,4,3,3,3,4,4,3,4,2,1,2,4,3,5,6,5,6,1,2,3,3,6,5,5,4,5,5,5,4,5,5,3,4,4,4
+RESP-0796,val,Annual Benchmark Wave 2027,Product & Engineering,2+ yr,Remote,4,5,4,3,4,4,4,2,3,1,2,4,4,3,2,4,5,1,1,3,3,3,4,4,5,5,5,6,5,5,6,6,4,5,5
+RESP-0797,test,Annual Benchmark Wave 2027,Sales & Marketing,6-24 mo,Remote,2,3,3,3,4,3,4,3,2,3,2,4,4,4,4,4,3,4,4,2,3,3,3,4,5,4,3,4,4,3,3,3,3,3,4
+RESP-0798,test,Annual Benchmark Wave 2027,Legal & Compliance,2+ yr,Remote,3,3,3,5,3,3,3,4,4,2,3,4,4,5,5,4,4,2,2,4,4,4,5,3,3,3,4,3,5,5,5,5,5,5,4
+RESP-0799,train,Annual Benchmark Wave 2027,People & Operations,2+ yr,Hybrid,3,3,3,2,3,2,2,4,3,4,4,2,2,2,3,2,2,6,6,4,5,6,6,6,2,2,2,5,6,5,5,5,4,6,6
+RESP-0800,test,Annual Benchmark Wave 2027,Product & Engineering,6-24 mo,Hybrid,4,4,4,3,3,3,3,3,4,4,2,2,3,2,2,6,5,1,3,5,4,5,5,4,6,5,6,5,4,5,4,6,3,4,2
+RESP-0801,train,Annual Benchmark Wave 2027,Customer Support,6-24 mo,Remote,3,2,2,4,3,3,3,3,3,2,3,5,4,3,4,3,3,3,3,3,2,3,3,3,3,2,3,5,5,5,4,4,2,2,2
+RESP-0802,train,Annual Benchmark Wave 2027,Legal & Compliance,6-24 mo,Hybrid,4,4,3,2,3,4,2,4,3,4,3,3,2,4,4,4,4,4,4,4,4,4,5,6,5,5,5,5,5,4,6,5,3,4,4
+RESP-0803,train,Annual Benchmark Wave 2027,Product & Engineering,2+ yr,On-site,5,4,4,3,3,3,3,5,5,2,3,4,4,4,3,4,4,2,3,4,4,6,6,6,3,4,4,5,5,6,4,5,3,3,3
+RESP-0804,train,Annual Benchmark Wave 2027,Customer Support,6-24 mo,Remote,3,4,4,2,2,3,3,4,2,3,4,4,3,5,4,3,2,5,5,5,4,4,4,5,2,2,2,6,5,6,5,4,4,3,3
+RESP-0805,train,Annual Benchmark Wave 2027,People & Operations,<6 mo,Hybrid,5,3,4,2,2,2,2,5,4,4,4,4,4,4,3,4,3,4,4,5,4,5,5,3,4,3,4,5,5,4,5,6,4,4,4
+RESP-0806,test,Annual Benchmark Wave 2027,Customer Support,6-24 mo,On-site,2,3,3,3,3,2,2,4,5,5,5,2,3,4,2,2,2,6,5,3,5,5,5,5,4,3,3,4,5,4,4,5,4,3,2
+RESP-0807,train,Annual Benchmark Wave 2027,Product & Engineering,<6 mo,Remote,3,4,2,2,3,3,3,3,3,3,3,3,3,3,3,5,5,1,2,6,5,3,3,4,4,3,4,5,4,6,5,5,4,5,4
+RESP-0808,test,Annual Benchmark Wave 2027,Product & Engineering,<6 mo,Hybrid,3,4,4,2,3,3,3,3,5,3,4,4,5,5,4,4,5,2,3,3,3,5,5,4,5,4,5,5,4,5,5,6,5,5,5
+RESP-0809,train,Annual Benchmark Wave 2027,Product & Engineering,6-24 mo,Hybrid,5,5,5,2,2,2,2,5,6,6,4,6,5,1,3,3,3,6,6,6,6,5,6,6,5,5,6,5,5,5,6,5,5,4,5
+RESP-0810,test,Annual Benchmark Wave 2027,Sales & Marketing,2+ yr,Hybrid,5,4,4,4,4,4,4,4,4,4,3,4,5,6,6,6,5,3,2,5,4,5,3,5,6,6,5,5,4,5,3,4,4,3,4
+RESP-0811,test,Annual Benchmark Wave 2027,Product & Engineering,<6 mo,Hybrid,2,2,3,4,4,5,4,2,2,1,1,4,5,5,5,4,5,1,2,4,5,4,4,3,3,3,4,4,5,4,2,1,4,4,4
+RESP-0812,val,Annual Benchmark Wave 2027,Product & Engineering,2+ yr,Hybrid,5,4,3,4,4,4,4,3,3,4,4,2,2,3,4,6,4,3,4,4,5,5,4,4,4,4,4,6,6,5,4,4,2,3,3
+RESP-0813,val,Annual Benchmark Wave 2027,Customer Support,<6 mo,Remote,3,3,2,2,1,3,2,5,3,5,4,2,2,4,5,4,4,4,4,4,5,4,4,4,3,2,1,5,5,5,5,3,3,3,2
+RESP-0814,train,Annual Benchmark Wave 2027,Product & Engineering,6-24 mo,Hybrid,3,4,4,3,3,5,3,4,4,3,3,4,3,4,3,6,5,3,4,2,3,3,3,3,6,6,5,6,6,6,5,5,5,4,4
+RESP-0815,val,Annual Benchmark Wave 2027,Sales & Marketing,6-24 mo,Hybrid,3,3,3,3,3,3,3,3,3,4,4,5,5,6,6,3,3,3,3,5,5,3,1,4,3,3,5,5,4,4,1,1,3,2,2
+RESP-0816,train,Annual Benchmark Wave 2027,Product & Engineering,2+ yr,Hybrid,4,5,4,3,2,3,3,5,5,6,5,2,2,5,5,3,3,5,6,5,4,6,5,5,6,5,5,5,6,6,5,5,4,6,6
+RESP-0817,train,Annual Benchmark Wave 2027,Product & Engineering,<6 mo,Hybrid,3,4,4,4,3,2,2,3,4,4,3,2,3,3,4,3,3,3,4,6,5,3,5,3,5,3,4,6,6,5,5,5,5,5,5
+RESP-0818,val,Annual Benchmark Wave 2027,Sales & Marketing,<6 mo,Remote,4,4,4,4,3,4,3,3,4,2,2,5,6,5,4,6,5,3,4,6,6,4,3,4,4,4,4,5,4,4,3,3,1,1,2
+RESP-0819,test,Annual Benchmark Wave 2027,Legal & Compliance,6-24 mo,Remote,3,4,3,1,2,2,3,5,4,5,4,4,3,4,4,3,3,6,5,6,5,3,3,4,4,3,4,5,4,4,4,5,5,6,6
+RESP-0820,train,Annual Benchmark Wave 2027,Customer Support,6-24 mo,Hybrid,4,4,3,3,2,3,3,4,5,4,5,3,3,5,4,2,2,4,4,4,5,6,5,6,3,4,3,4,5,4,6,6,3,4,3
+RESP-0821,val,Annual Benchmark Wave 2027,People & Operations,6-24 mo,On-site,3,4,4,1,2,1,2,5,4,5,5,3,1,3,2,2,2,4,5,4,4,5,4,6,4,3,4,5,5,5,5,4,5,4,6
+RESP-0822,train,Annual Benchmark Wave 2027,Sales & Marketing,<6 mo,Hybrid,3,2,3,2,3,3,2,2,4,4,3,5,5,4,3,3,3,5,3,4,4,4,4,4,5,4,4,2,3,3,4,3,3,2,2
+RESP-0823,train,Annual Benchmark Wave 2027,Sales & Marketing,2+ yr,Remote,3,3,2,4,3,3,3,4,4,4,4,4,4,3,3,4,4,2,3,3,3,4,2,4,3,4,3,5,6,5,2,3,4,3,3
+RESP-0824,train,Annual Benchmark Wave 2027,Customer Support,6-24 mo,Hybrid,4,4,3,4,3,3,3,4,4,3,4,3,4,4,3,5,3,3,3,5,5,3,2,2,3,2,2,5,5,5,4,6,2,3,3
+RESP-0825,val,Annual Benchmark Wave 2027,People & Operations,6-24 mo,Hybrid,2,3,2,3,3,4,4,4,4,4,4,3,3,4,3,4,3,4,5,5,6,3,5,4,2,2,3,5,5,5,2,4,4,2,4
+RESP-0826,train,Annual Benchmark Wave 2027,Sales & Marketing,2+ yr,On-site,4,4,5,3,4,4,3,2,3,4,4,6,5,4,2,5,5,3,2,4,5,4,5,4,5,3,3,4,5,4,6,6,3,3,3
+RESP-0827,train,Annual Benchmark Wave 2027,Legal & Compliance,2+ yr,Hybrid,5,5,5,3,3,2,3,3,4,4,2,3,3,3,3,1,2,4,4,4,4,4,5,5,6,6,6,4,4,4,5,5,3,3,3
+RESP-0828,train,Annual Benchmark Wave 2027,Product & Engineering,2+ yr,Hybrid,3,2,2,4,3,3,3,2,3,3,3,3,3,3,4,4,5,4,3,4,4,4,3,2,4,2,4,6,6,5,5,5,3,5,4
+RESP-0829,train,Annual Benchmark Wave 2027,Product & Engineering,2+ yr,Remote,3,4,3,5,4,3,3,2,2,2,2,6,5,4,3,5,5,2,3,3,3,3,3,3,3,4,4,5,6,6,4,5,4,5,4
+RESP-0830,train,Annual Benchmark Wave 2027,Customer Support,6-24 mo,On-site,3,4,3,3,2,2,3,3,2,4,5,4,4,5,4,2,2,4,5,3,4,5,5,5,2,3,3,3,5,3,6,6,2,2,3
+RESP-0831,train,Annual Benchmark Wave 2027,Customer Support,2+ yr,Remote,3,3,3,4,4,2,3,2,3,1,1,4,4,4,5,4,2,4,4,3,3,2,3,2,1,1,2,6,5,5,5,5,4,3,4
+RESP-0832,train,Annual Benchmark Wave 2027,Customer Support,<6 mo,Hybrid,3,3,4,3,2,2,2,5,5,4,6,6,5,2,4,1,2,6,5,4,5,6,5,5,5,5,5,6,4,6,5,6,5,6,5
+RESP-0833,test,Annual Benchmark Wave 2027,Product & Engineering,<6 mo,Hybrid,3,3,3,4,4,4,4,3,3,1,2,2,2,4,4,6,5,2,1,4,4,6,5,5,3,3,2,4,3,4,6,5,6,5,4
+RESP-0834,test,Annual Benchmark Wave 2027,Sales & Marketing,<6 mo,Remote,4,3,4,4,3,3,4,3,4,4,3,4,4,5,5,4,4,3,3,5,4,4,3,5,5,5,5,4,5,4,5,5,1,1,1
+RESP-0835,train,Annual Benchmark Wave 2027,Product & Engineering,6-24 mo,Remote,2,3,3,4,4,3,3,2,2,2,2,3,3,6,5,5,4,2,3,3,3,4,3,4,3,4,3,5,5,5,4,4,5,6,5
+RESP-0836,train,Annual Benchmark Wave 2027,Customer Support,2+ yr,On-site,3,2,3,5,4,5,4,2,2,4,3,5,4,6,6,4,5,4,4,4,4,5,5,4,1,1,1,4,3,4,6,6,2,2,4
+RESP-0837,train,Annual Benchmark Wave 2027,People & Operations,2+ yr,Hybrid,4,5,5,2,2,3,2,5,5,3,4,5,4,2,3,1,3,4,4,5,5,6,6,6,5,4,5,5,5,5,5,4,6,6,5
+RESP-0838,train,Annual Benchmark Wave 2027,Legal & Compliance,2+ yr,On-site,4,4,3,2,3,3,4,3,2,4,3,2,3,3,2,4,4,3,3,5,4,3,3,4,3,2,2,2,2,2,5,4,5,5,5
+RESP-0839,train,Annual Benchmark Wave 2027,Legal & Compliance,6-24 mo,Remote,4,5,4,4,3,3,4,5,5,4,4,4,3,4,5,5,4,2,3,5,4,4,4,4,3,4,4,4,3,5,3,4,5,5,5
+RESP-0840,val,Annual Benchmark Wave 2027,Customer Support,6-24 mo,Hybrid,3,2,2,4,4,4,4,2,2,3,1,4,5,6,6,6,6,3,3,4,6,5,4,3,2,1,2,6,5,5,5,5,3,3,3
+RESP-0841,train,Annual Benchmark Wave 2027,Product & Engineering,2+ yr,Hybrid,4,5,3,5,3,4,4,4,3,1,2,3,2,4,3,6,5,4,2,4,3,4,5,5,6,5,4,5,5,5,5,4,5,4,5
+RESP-0842,val,Annual Benchmark Wave 2027,Customer Support,6-24 mo,Hybrid,3,4,5,2,2,3,2,4,3,6,4,2,1,4,3,2,3,3,4,4,5,6,6,4,3,2,2,4,4,4,5,6,1,2,2
+RESP-0843,train,Annual Benchmark Wave 2027,Sales & Marketing,2+ yr,Hybrid,4,3,2,2,3,3,3,4,3,4,4,5,6,4,5,4,4,4,3,4,5,4,5,5,3,3,3,5,5,5,4,4,4,3,3
+RESP-0844,train,Annual Benchmark Wave 2027,Product & Engineering,2+ yr,Remote,4,3,3,2,3,4,3,4,2,4,3,3,2,4,4,3,4,3,4,4,5,4,4,4,4,4,3,6,6,6,4,4,5,4,4
+RESP-0845,val,Annual Benchmark Wave 2027,Product & Engineering,2+ yr,Remote,4,4,4,3,3,3,3,3,3,3,3,2,4,3,4,2,3,3,3,5,4,5,3,5,6,5,6,6,6,6,5,4,6,6,5
+RESP-0846,val,Annual Benchmark Wave 2027,Product & Engineering,6-24 mo,Hybrid,2,3,4,4,4,4,4,2,3,2,2,3,4,3,4,5,4,3,3,4,4,6,6,6,3,4,4,4,4,4,5,5,4,2,4
+RESP-0847,test,Annual Benchmark Wave 2027,Product & Engineering,2+ yr,Remote,4,4,3,4,4,4,4,3,3,2,1,4,4,4,5,5,6,2,1,6,3,4,4,4,5,5,5,5,4,4,4,6,5,4,4
+RESP-0848,val,Annual Benchmark Wave 2027,Sales & Marketing,6-24 mo,Hybrid,2,2,3,4,5,5,5,1,1,1,3,5,6,4,3,5,5,4,2,6,6,3,3,2,3,3,4,3,3,3,3,1,2,2,4
+RESP-0849,train,Annual Benchmark Wave 2027,Customer Support,6-24 mo,Remote,4,4,4,3,3,2,4,2,4,4,2,5,5,5,5,3,3,4,4,3,4,2,3,3,3,4,3,4,4,5,4,3,3,3,2
+RESP-0850,train,Annual Benchmark Wave 2027,Customer Support,6-24 mo,Remote,3,2,3,3,4,3,3,2,2,4,5,5,3,3,4,3,5,5,3,5,4,1,2,1,1,1,1,3,3,4,6,4,2,3,2
+RESP-0851,train,Annual Benchmark Wave 2027,Product & Engineering,2+ yr,Remote,3,3,3,4,5,4,4,2,2,1,1,5,4,4,4,6,5,1,1,5,4,6,4,4,4,3,4,5,4,3,3,4,4,5,4
+RESP-0852,train,Annual Benchmark Wave 2027,Product & Engineering,6-24 mo,On-site,4,3,5,5,4,5,5,2,2,2,1,4,5,6,5,5,6,1,2,6,5,5,5,5,4,5,5,4,5,5,5,5,5,5,5
+RESP-0853,val,Annual Benchmark Wave 2027,Product & Engineering,2+ yr,Hybrid,3,3,4,3,5,4,3,3,3,4,3,4,3,3,4,5,6,2,2,4,5,5,6,6,4,5,4,5,4,4,5,4,5,6,5
+RESP-0854,val,Annual Benchmark Wave 2027,Legal & Compliance,<6 mo,On-site,3,5,4,3,2,2,3,5,5,4,4,2,3,6,3,2,2,5,4,6,4,3,4,4,6,6,6,4,4,3,4,6,5,6,6
+RESP-0855,train,Annual Benchmark Wave 2027,Product & Engineering,2+ yr,Remote,4,3,4,3,3,2,3,3,4,4,3,4,5,3,4,3,3,3,4,4,3,4,4,4,4,3,4,6,6,6,4,3,4,5,5
+RESP-0856,val,Annual Benchmark Wave 2027,People & Operations,2+ yr,On-site,4,4,4,2,2,3,3,5,4,4,4,2,3,2,3,3,3,6,4,5,6,5,5,5,6,6,5,3,2,4,5,6,4,4,4
+RESP-0857,train,Annual Benchmark Wave 2027,People & Operations,2+ yr,Hybrid,4,4,4,3,3,2,2,4,4,3,4,2,2,3,3,4,5,4,4,4,5,4,3,4,3,4,3,4,6,4,4,4,4,4,2
+RESP-0858,val,Annual Benchmark Wave 2027,People & Operations,6-24 mo,Hybrid,3,4,4,2,2,2,1,5,5,5,5,4,3,4,3,2,3,5,4,5,3,4,4,3,2,1,3,5,5,6,4,4,4,3,5
+RESP-0859,test,Annual Benchmark Wave 2027,Customer Support,6-24 mo,Remote,5,5,5,3,4,3,3,3,2,3,4,4,3,5,3,4,3,4,5,5,5,6,5,6,1,2,2,4,4,4,6,5,4,3,4
+RESP-0860,train,Annual Benchmark Wave 2027,Product & Engineering,6-24 mo,Hybrid,3,3,4,3,4,4,4,2,2,2,1,2,2,5,4,5,5,2,3,4,5,3,3,2,4,5,4,5,4,5,5,6,5,6,4
+RESP-0861,val,Annual Benchmark Wave 2027,Product & Engineering,6-24 mo,On-site,4,3,4,5,5,5,4,1,3,1,1,5,5,3,4,4,6,3,2,3,3,5,4,5,3,5,4,4,5,4,5,4,4,4,5
+RESP-0862,val,Annual Benchmark Wave 2027,Sales & Marketing,6-24 mo,Hybrid,3,3,4,4,4,3,4,2,2,4,4,5,5,4,3,3,4,2,4,5,5,3,3,4,3,3,3,4,4,4,4,4,3,5,3
+RESP-0863,train,Annual Benchmark Wave 2027,Product & Engineering,6-24 mo,Remote,4,4,4,2,2,2,3,6,6,5,4,6,6,2,2,1,3,6,5,5,6,5,6,5,5,5,5,6,6,6,5,4,5,5,6
+RESP-0864,train,Annual Benchmark Wave 2027,Product & Engineering,6-24 mo,Remote,3,3,3,4,5,4,5,3,2,2,1,5,4,3,3,5,3,4,2,3,4,3,5,4,4,5,4,3,3,3,5,4,3,3,3
+RESP-0865,train,Annual Benchmark Wave 2027,Legal & Compliance,6-24 mo,Hybrid,4,5,4,2,3,2,3,4,3,3,2,1,3,2,3,5,4,3,3,2,4,5,5,6,4,5,4,3,5,4,5,4,4,2,4
+RESP-0866,val,Annual Benchmark Wave 2027,Product & Engineering,<6 mo,Hybrid,3,5,4,4,3,4,3,2,3,3,3,3,4,3,3,5,4,3,2,3,3,4,4,4,3,4,4,5,5,5,4,5,4,4,4
+RESP-0867,test,Annual Benchmark Wave 2027,Product & Engineering,6-24 mo,Remote,5,4,5,3,4,3,4,4,4,3,2,3,3,4,3,3,4,2,4,3,3,4,5,4,5,5,6,5,6,6,4,4,4,4,4
+RESP-0868,test,Annual Benchmark Wave 2027,People & Operations,6-24 mo,Remote,3,3,3,5,3,4,4,4,4,2,2,3,3,5,5,6,5,4,3,5,4,5,5,6,4,4,5,4,3,4,5,5,4,4,4
+RESP-0869,train,Annual Benchmark Wave 2027,Customer Support,<6 mo,Hybrid,3,3,3,3,2,3,3,2,1,4,4,2,2,5,5,3,3,6,6,4,6,6,5,5,2,3,4,6,5,6,4,5,2,4,2
+RESP-0870,train,Annual Benchmark Wave 2027,Product & Engineering,6-24 mo,Remote,4,4,4,4,4,4,4,2,2,1,1,4,5,3,4,6,5,1,2,5,6,3,3,4,4,4,5,6,5,6,4,4,1,3,2
+RESP-0871,train,Annual Benchmark Wave 2027,Customer Support,6-24 mo,Hybrid,2,3,3,5,4,3,4,2,4,2,2,3,4,5,4,6,6,4,3,6,6,4,4,4,2,1,1,6,5,5,4,5,1,2,1
+RESP-0872,val,Annual Benchmark Wave 2027,Product & Engineering,2+ yr,On-site,5,5,5,2,1,2,3,4,4,5,5,2,2,3,1,2,2,5,4,4,5,5,5,4,5,5,5,6,6,6,5,5,2,2,1
+RESP-0873,train,Annual Benchmark Wave 2027,Customer Support,6-24 mo,On-site,5,5,5,2,2,2,2,4,3,5,5,3,3,4,3,2,2,6,5,5,6,5,5,6,3,2,3,4,4,5,5,6,2,2,4
+RESP-0874,train,Annual Benchmark Wave 2027,Sales & Marketing,2+ yr,On-site,3,4,3,1,2,2,2,4,4,6,6,3,3,1,4,2,2,5,5,4,5,5,5,5,1,2,2,6,6,5,5,5,6,6,5
+RESP-0875,train,Annual Benchmark Wave 2027,Customer Support,<6 mo,Remote,4,4,4,3,3,4,4,3,3,1,1,4,2,4,5,5,5,3,4,4,3,6,6,6,2,2,2,4,5,5,4,5,2,1,2
+RESP-0876,train,Annual Benchmark Wave 2027,Customer Support,6-24 mo,Remote,2,3,3,3,3,2,2,2,3,4,5,3,3,5,5,3,2,4,5,4,4,5,4,4,1,3,1,5,4,4,5,5,1,3,2
+RESP-0877,test,Annual Benchmark Wave 2027,Sales & Marketing,2+ yr,Remote,3,4,3,3,3,3,3,2,2,3,4,5,4,4,4,4,4,4,4,4,3,2,3,2,4,4,4,4,3,3,5,4,3,4,4
+RESP-0878,train,Annual Benchmark Wave 2027,Product & Engineering,2+ yr,Remote,5,5,5,2,3,3,2,4,4,6,5,1,1,3,2,3,3,3,4,6,6,6,5,6,6,6,6,6,6,6,6,5,3,3,2
+RESP-0879,train,Annual Benchmark Wave 2027,Sales & Marketing,6-24 mo,On-site,3,4,4,4,5,4,4,2,3,1,2,5,5,5,4,4,4,4,3,4,6,6,5,5,4,4,4,5,5,5,2,5,4,3,4
+RESP-0880,train,Annual Benchmark Wave 2027,People & Operations,2+ yr,On-site,4,4,4,2,3,2,3,5,5,5,5,3,2,5,5,4,3,4,5,6,6,5,6,4,5,4,5,6,6,6,4,5,5,5,6
+RESP-0881,train,Annual Benchmark Wave 2027,Product & Engineering,6-24 mo,Hybrid,4,4,5,3,4,4,4,3,3,3,4,3,3,6,5,5,5,4,4,4,5,6,6,6,4,3,4,5,5,5,3,4,5,5,5
+RESP-0882,train,Annual Benchmark Wave 2027,Legal & Compliance,2+ yr,Remote,4,4,4,3,3,3,3,4,4,4,4,1,3,2,3,3,4,2,4,4,4,6,6,6,4,3,4,4,3,3,5,4,5,4,5
+RESP-0883,train,Annual Benchmark Wave 2027,Product & Engineering,<6 mo,Remote,3,5,4,4,5,4,5,2,4,4,4,6,4,4,5,5,6,3,4,4,6,5,6,5,4,5,4,6,5,5,4,5,4,4,5
+RESP-0884,train,Annual Benchmark Wave 2027,Customer Support,6-24 mo,Remote,4,4,4,2,2,3,2,6,5,5,5,2,2,5,5,3,2,4,5,6,5,5,6,6,6,5,5,5,6,6,5,4,5,5,5
+RESP-0885,train,Annual Benchmark Wave 2027,Customer Support,<6 mo,Hybrid,2,3,3,3,3,4,3,2,1,4,4,3,3,5,3,5,4,2,2,4,4,6,6,5,2,2,1,4,4,5,3,3,1,2,2
+RESP-0886,train,Annual Benchmark Wave 2027,People & Operations,<6 mo,Hybrid,4,4,4,4,4,4,4,5,4,2,2,3,3,2,2,5,5,3,3,5,5,4,3,3,3,4,3,5,4,6,5,5,5,6,4
+RESP-0887,val,Annual Benchmark Wave 2027,Customer Support,2+ yr,Hybrid,3,2,2,2,1,2,3,1,3,4,4,3,3,5,6,2,1,5,5,2,4,5,3,4,4,2,3,5,5,5,6,5,2,3,2
+RESP-0888,train,Annual Benchmark Wave 2027,Legal & Compliance,<6 mo,Hybrid,3,3,2,4,3,3,4,4,4,1,2,3,3,4,4,4,5,1,3,6,6,5,4,2,2,1,3,4,5,5,4,4,3,5,4
+RESP-0889,train,Annual Benchmark Wave 2027,Sales & Marketing,6-24 mo,Remote,5,4,5,2,1,1,1,4,5,3,3,1,3,3,3,2,2,4,5,4,3,5,5,6,5,5,4,5,6,5,6,5,2,2,1
+RESP-0890,train,Annual Benchmark Wave 2027,Customer Support,2+ yr,Remote,4,4,3,4,3,4,4,3,2,2,3,4,3,6,5,6,4,3,4,4,5,4,4,6,1,1,1,6,6,5,4,6,3,3,4
+RESP-0891,train,Annual Benchmark Wave 2027,Customer Support,6-24 mo,Remote,4,3,4,3,4,3,3,3,3,4,4,5,4,3,4,4,3,3,4,3,3,3,3,3,3,3,3,4,5,4,5,6,3,3,3
+RESP-0892,train,Annual Benchmark Wave 2027,People & Operations,2+ yr,Hybrid,4,4,4,5,5,3,4,5,4,2,2,4,2,3,4,6,6,5,4,6,5,6,6,6,3,3,2,5,5,5,3,4,6,6,5
+RESP-0893,test,Annual Benchmark Wave 2027,Customer Support,<6 mo,On-site,5,5,4,2,3,2,3,4,5,1,2,2,1,4,1,1,2,6,5,4,5,4,5,5,5,5,6,5,5,5,6,6,4,5,4
+RESP-0894,val,Annual Benchmark Wave 2027,Product & Engineering,6-24 mo,Hybrid,3,4,5,4,3,3,4,2,3,2,1,6,4,5,5,6,6,4,4,5,6,5,6,4,4,5,3,6,6,5,3,2,4,4,4
+RESP-0895,val,Annual Benchmark Wave 2027,Sales & Marketing,6-24 mo,Hybrid,3,3,3,3,4,3,3,3,3,5,4,6,5,5,6,4,4,2,3,3,3,3,2,3,4,3,4,3,3,3,3,4,4,3,2
+RESP-0896,train,Annual Benchmark Wave 2027,Sales & Marketing,<6 mo,Hybrid,4,3,3,2,2,2,1,4,6,4,5,1,1,2,2,3,2,5,6,5,5,4,5,3,3,2,1,5,5,6,5,4,6,5,5
+RESP-0897,train,Annual Benchmark Wave 2027,Customer Support,6-24 mo,Hybrid,4,4,4,2,2,3,3,6,5,6,6,5,6,2,2,2,1,5,6,5,6,4,4,5,6,6,6,6,5,5,5,6,5,5,6
+RESP-0898,val,Annual Benchmark Wave 2027,Customer Support,2+ yr,Remote,2,3,4,4,3,4,4,4,3,2,1,3,4,5,6,3,5,3,3,3,4,4,3,4,3,3,2,6,5,5,6,4,3,2,3
+RESP-0899,test,Annual Benchmark Wave 2027,Product & Engineering,2+ yr,Hybrid,3,3,4,3,4,4,3,3,3,4,3,3,3,2,4,6,6,2,2,3,4,4,6,4,4,3,5,5,6,6,4,4,3,2,4
+RESP-0900,train,Annual Benchmark Wave 2027,People & Operations,6-24 mo,Remote,4,4,4,2,1,1,1,4,3,5,4,3,2,2,1,2,2,5,5,5,6,5,5,4,4,5,4,6,6,5,4,6,2,3,2
+RESP-0901,test,Annual Benchmark Wave 2027,Customer Support,2+ yr,Remote,3,3,4,5,4,3,3,2,3,3,3,5,4,5,6,4,4,2,3,2,3,5,5,5,2,2,2,3,3,3,4,4,2,2,2
+RESP-0902,val,Annual Benchmark Wave 2027,Product & Engineering,2+ yr,Remote,4,4,4,4,4,3,4,2,2,2,2,5,4,5,6,5,5,3,2,3,3,4,5,3,5,5,4,5,5,6,5,5,3,5,4
+RESP-0903,train,Annual Benchmark Wave 2027,Sales & Marketing,2+ yr,Hybrid,3,3,4,2,4,4,4,3,3,3,3,5,4,4,4,4,3,5,4,5,4,3,2,3,4,3,4,5,5,5,4,6,4,3,4
+RESP-0904,test,Annual Benchmark Wave 2027,Customer Support,<6 mo,Remote,3,3,2,3,4,3,3,3,3,2,2,4,4,4,4,5,6,3,3,2,3,4,4,4,3,2,2,6,5,5,6,5,3,2,2
+RESP-0905,val,Annual Benchmark Wave 2027,Sales & Marketing,<6 mo,Remote,4,2,3,5,5,5,5,3,3,2,2,5,5,4,3,4,5,3,3,2,3,4,4,5,3,3,3,3,4,2,6,6,4,4,4
+RESP-0906,train,Annual Benchmark Wave 2027,Sales & Marketing,2+ yr,Hybrid,4,5,3,2,2,2,2,5,5,5,4,3,2,2,2,4,2,6,4,5,5,5,5,5,4,6,4,5,5,4,5,5,2,1,3
+RESP-0907,test,Annual Benchmark Wave 2027,Product & Engineering,<6 mo,Remote,4,4,4,3,2,3,3,3,2,3,2,3,3,4,4,5,6,2,4,2,3,5,5,5,5,3,6,4,5,3,4,4,5,5,5
+RESP-0908,train,Annual Benchmark Wave 2027,Customer Support,6-24 mo,Hybrid,4,4,4,2,2,2,3,4,4,4,6,2,2,3,2,2,3,4,6,5,4,5,5,6,2,1,1,5,6,5,6,6,4,4,4
+RESP-0909,test,Annual Benchmark Wave 2027,Customer Support,2+ yr,Hybrid,3,3,4,4,4,4,3,3,3,5,3,4,2,6,5,4,5,3,3,3,3,3,3,3,3,3,2,5,6,4,6,4,3,4,4
+RESP-0910,train,Annual Benchmark Wave 2027,Customer Support,6-24 mo,Remote,4,3,3,3,2,4,2,2,1,4,4,4,4,4,6,4,4,4,5,3,2,3,3,4,2,2,2,3,5,5,5,5,4,3,4
+RESP-0911,train,Annual Benchmark Wave 2027,Sales & Marketing,6-24 mo,Hybrid,4,4,3,5,5,5,5,2,2,3,1,6,5,4,3,6,5,3,4,5,5,6,6,5,5,4,5,5,5,4,2,3,2,1,2
+RESP-0912,test,Annual Benchmark Wave 2027,People & Operations,2+ yr,Hybrid,3,4,4,4,3,3,4,2,4,3,1,2,2,5,4,5,4,3,3,4,4,6,5,4,4,4,4,4,4,3,5,6,4,5,4
+RESP-0913,train,Annual Benchmark Wave 2027,Customer Support,6-24 mo,Hybrid,2,3,4,3,4,4,4,2,3,4,4,3,2,4,5,4,5,3,5,2,3,5,5,5,1,2,1,4,5,4,4,4,5,3,3
+RESP-0914,val,Annual Benchmark Wave 2027,Sales & Marketing,6-24 mo,Hybrid,3,4,3,2,3,4,3,3,4,4,3,5,6,5,5,3,4,3,2,4,4,5,5,6,5,4,4,4,3,4,5,4,2,4,3
+RESP-0915,train,Annual Benchmark Wave 2027,Customer Support,2+ yr,Remote,3,3,3,4,4,3,4,3,3,2,2,3,5,5,4,6,6,4,3,5,4,4,5,5,2,2,2,3,3,4,4,4,3,1,2
+RESP-0916,val,Annual Benchmark Wave 2027,Legal & Compliance,2+ yr,Remote,4,4,3,2,3,3,3,5,3,5,6,2,3,4,3,3,3,4,5,4,5,4,4,5,4,3,3,3,4,3,6,5,4,5,3
+RESP-0917,val,Annual Benchmark Wave 2027,Legal & Compliance,2+ yr,Hybrid,5,4,4,2,3,3,3,5,6,5,4,3,2,4,4,3,4,4,4,4,2,3,3,4,6,6,6,2,3,3,6,6,5,5,5
+RESP-0918,train,Annual Benchmark Wave 2027,People & Operations,2+ yr,Hybrid,5,5,5,4,4,2,4,5,4,5,5,1,2,2,2,6,5,5,4,6,6,6,6,5,5,5,5,5,5,5,5,5,5,5,6
+RESP-0919,test,Annual Benchmark Wave 2027,Legal & Compliance,2+ yr,Hybrid,3,4,4,3,3,2,3,4,5,4,4,6,4,2,4,4,4,3,3,5,5,4,5,6,4,4,4,4,4,5,5,5,6,4,4
+RESP-0920,val,Annual Benchmark Wave 2027,Sales & Marketing,<6 mo,On-site,5,5,4,4,5,3,5,3,2,2,3,5,4,5,5,4,5,3,2,5,6,3,4,3,5,5,5,4,2,3,4,5,1,2,3
+RESP-0921,train,Annual Benchmark Wave 2027,Product & Engineering,6-24 mo,Remote,3,3,2,4,3,4,3,2,2,2,3,4,3,3,3,5,5,1,2,3,4,3,3,3,5,4,5,4,4,5,4,5,4,3,4
+RESP-0922,test,Annual Benchmark Wave 2027,Product & Engineering,<6 mo,Remote,4,3,4,5,4,4,4,1,2,1,1,5,5,5,5,4,6,2,2,4,4,4,4,4,3,4,4,4,3,4,6,5,5,5,5
+RESP-0923,train,Annual Benchmark Wave 2027,Customer Support,6-24 mo,On-site,5,5,4,2,2,2,2,4,4,4,6,2,2,2,2,2,1,6,6,4,5,5,5,6,2,2,1,6,5,5,6,4,6,5,6
+RESP-0924,test,Annual Benchmark Wave 2027,Product & Engineering,<6 mo,Remote,4,3,3,4,4,4,4,3,3,3,1,3,3,4,3,6,5,1,2,3,4,2,2,2,5,5,6,5,4,4,6,5,4,3,3
+RESP-0925,test,Annual Benchmark Wave 2027,Product & Engineering,6-24 mo,Remote,4,3,4,4,5,3,5,4,3,3,3,3,3,4,4,4,4,3,3,5,5,4,5,5,5,5,5,4,5,3,6,5,4,6,5
+RESP-0926,train,Annual Benchmark Wave 2027,People & Operations,2+ yr,On-site,5,5,5,3,2,2,3,5,5,5,5,2,1,1,1,5,6,3,3,6,5,5,5,5,5,5,5,5,6,5,6,6,5,6,5
+RESP-0927,val,Annual Benchmark Wave 2027,People & Operations,2+ yr,Hybrid,5,4,4,2,3,2,4,4,5,5,4,3,4,6,5,2,2,6,5,5,4,4,3,5,5,5,4,6,6,6,4,5,4,5,3
+RESP-0928,train,Annual Benchmark Wave 2027,Product & Engineering,6-24 mo,Hybrid,4,3,3,4,4,4,4,3,2,1,2,4,4,5,5,3,4,2,2,4,4,4,4,3,4,3,3,4,5,6,5,5,4,5,4
+RESP-0929,train,Annual Benchmark Wave 2027,Customer Support,2+ yr,On-site,4,4,3,4,3,4,5,3,2,2,4,4,4,5,4,2,2,4,4,4,4,5,5,5,2,1,1,3,3,3,6,6,3,4,4
+RESP-0930,train,Annual Benchmark Wave 2027,People & Operations,6-24 mo,On-site,3,4,3,2,2,2,1,4,4,6,6,5,5,4,4,4,5,4,4,3,4,5,4,4,4,5,4,5,4,5,5,5,3,3,4
+RESP-0931,val,Annual Benchmark Wave 2027,Customer Support,6-24 mo,On-site,3,4,4,1,1,1,1,4,5,6,5,2,2,2,3,2,3,4,5,5,5,6,5,5,6,5,5,6,6,6,6,5,1,2,1
+RESP-0932,train,Annual Benchmark Wave 2027,Customer Support,<6 mo,Remote,5,5,5,3,2,2,1,6,6,6,6,2,1,3,2,6,5,4,4,5,5,5,6,5,5,6,6,4,5,6,5,6,6,5,5
+RESP-0933,train,Annual Benchmark Wave 2027,Legal & Compliance,2+ yr,Hybrid,3,3,3,3,3,3,2,5,4,5,5,2,3,2,3,3,2,5,5,6,5,4,5,4,1,1,1,6,5,6,6,5,5,5,6
+RESP-0934,train,Annual Benchmark Wave 2027,People & Operations,6-24 mo,Remote,3,3,2,3,2,3,3,4,3,2,3,4,6,5,4,3,3,4,5,5,5,3,4,3,4,3,4,4,4,3,4,5,4,3,3
+RESP-0935,test,Annual Benchmark Wave 2027,Sales & Marketing,6-24 mo,Remote,3,4,3,4,4,4,4,4,3,3,3,4,6,6,5,5,5,3,3,4,5,4,5,5,4,5,3,4,4,4,4,4,2,3,3
+RESP-0936,val,Annual Benchmark Wave 2027,Product & Engineering,<6 mo,Remote,2,3,2,4,5,5,4,3,3,3,1,5,4,3,4,6,5,2,3,3,3,3,4,5,4,4,4,6,4,5,5,6,3,4,4
+RESP-0937,train,Annual Benchmark Wave 2027,Product & Engineering,<6 mo,Remote,4,4,4,3,4,3,4,2,3,3,2,4,5,3,3,4,4,2,2,3,4,4,6,4,4,4,4,5,6,6,4,5,6,5,5
+RESP-0938,train,Annual Benchmark Wave 2027,Product & Engineering,2+ yr,Hybrid,4,3,4,4,4,3,4,2,3,1,2,3,4,3,4,5,5,1,2,3,3,4,4,4,5,5,5,6,6,5,4,5,3,4,3
+RESP-0939,val,Annual Benchmark Wave 2027,Product & Engineering,2+ yr,Remote,4,4,4,3,4,4,4,4,4,2,2,3,3,4,4,4,4,3,4,4,4,5,5,4,4,4,4,5,6,6,5,5,4,3,3
+RESP-0940,test,Annual Benchmark Wave 2027,Product & Engineering,6-24 mo,Hybrid,3,3,3,3,3,3,3,3,4,2,3,4,4,4,6,6,6,1,1,4,3,5,6,5,3,3,2,5,5,5,3,3,4,4,5
+RESP-0941,train,Annual Benchmark Wave 2027,Customer Support,2+ yr,Hybrid,5,4,4,2,2,1,2,4,4,5,5,1,2,1,1,1,2,6,5,5,5,5,6,5,5,6,6,5,5,4,5,5,1,1,1
+RESP-0942,train,Annual Benchmark Wave 2027,Product & Engineering,<6 mo,Hybrid,5,4,5,2,3,4,3,5,5,5,5,1,1,1,1,5,6,5,4,5,6,6,5,5,5,6,6,5,5,6,5,5,4,6,6
+RESP-0943,val,Annual Benchmark Wave 2027,Customer Support,<6 mo,Remote,3,3,3,3,3,4,3,2,2,4,3,3,3,5,5,3,2,4,3,2,4,3,2,3,2,3,2,6,5,4,5,5,1,1,1
+RESP-0944,val,Annual Benchmark Wave 2027,Product & Engineering,6-24 mo,Remote,3,3,3,4,3,4,4,4,2,2,1,4,4,2,4,5,4,3,3,3,3,2,4,4,4,4,4,6,6,5,5,4,4,6,5
+RESP-0945,val,Annual Benchmark Wave 2027,Product & Engineering,2+ yr,Remote,4,4,3,3,3,3,3,3,4,1,3,1,3,2,3,3,3,4,6,6,5,4,4,4,6,4,4,6,6,6,5,5,5,5,4
+RESP-0946,train,Annual Benchmark Wave 2027,Legal & Compliance,2+ yr,Hybrid,3,2,3,5,4,4,4,4,4,3,1,4,4,3,4,4,5,4,4,3,1,5,3,6,1,2,1,6,4,4,4,5,5,4,4
+RESP-0947,train,Annual Benchmark Wave 2027,Sales & Marketing,<6 mo,Hybrid,3,3,3,2,3,2,2,5,6,6,5,2,3,1,2,1,2,5,4,6,6,5,6,6,1,1,1,5,6,5,5,5,4,5,4
+RESP-0948,train,Annual Benchmark Wave 2027,Product & Engineering,2+ yr,Remote,3,3,3,5,5,5,5,1,2,2,1,6,6,4,3,6,6,1,2,2,3,4,3,5,3,3,4,3,4,5,5,5,5,5,4
+RESP-0949,train,Annual Benchmark Wave 2027,Product & Engineering,2+ yr,Remote,4,5,5,4,4,5,4,3,3,3,2,4,3,3,3,5,6,3,2,1,3,6,6,6,6,4,5,6,5,4,6,6,3,5,5
+RESP-0950,train,Annual Benchmark Wave 2027,Sales & Marketing,2+ yr,Remote,3,4,3,4,5,5,4,2,2,2,2,6,5,4,5,5,5,3,3,4,4,4,4,4,3,5,5,5,6,6,3,3,2,4,2
+RESP-0951,val,Annual Benchmark Wave 2027,People & Operations,6-24 mo,On-site,4,4,5,3,3,4,4,4,4,2,2,3,2,3,3,4,5,3,3,5,5,5,4,4,4,4,3,5,5,4,6,5,5,5,6
+RESP-0952,test,Annual Benchmark Wave 2027,Product & Engineering,6-24 mo,Remote,3,4,4,2,2,3,2,5,6,4,5,2,2,3,2,1,1,5,4,5,5,4,5,5,1,3,2,6,6,5,6,6,5,5,4
+RESP-0953,train,Annual Benchmark Wave 2027,Legal & Compliance,6-24 mo,Hybrid,4,5,4,4,4,4,3,4,3,4,4,2,4,5,6,4,5,5,4,5,5,6,5,5,4,4,4,6,5,6,4,4,5,5,5
+RESP-0954,val,Annual Benchmark Wave 2027,People & Operations,2+ yr,Hybrid,4,5,4,3,2,2,3,6,6,2,1,2,3,2,2,1,1,5,5,6,5,6,5,6,6,6,6,5,5,5,5,6,5,5,4
+RESP-0955,val,Annual Benchmark Wave 2027,Product & Engineering,2+ yr,On-site,3,3,3,3,4,3,4,4,3,2,2,3,4,3,3,6,5,3,3,3,4,5,5,5,3,3,2,5,5,4,5,5,3,4,5
+RESP-0956,train,Annual Benchmark Wave 2027,Customer Support,<6 mo,Hybrid,4,3,3,2,2,2,2,6,5,5,4,2,1,3,1,2,3,5,5,5,5,5,4,6,2,3,1,4,5,4,4,6,5,5,5
+RESP-0957,val,Annual Benchmark Wave 2027,Product & Engineering,<6 mo,Hybrid,4,3,4,4,4,2,3,3,3,4,3,3,2,4,3,6,6,4,3,3,4,5,4,5,3,3,2,5,6,6,4,5,4,3,4
+RESP-0958,val,Annual Benchmark Wave 2027,Customer Support,6-24 mo,Remote,4,3,3,2,2,2,2,3,3,4,4,4,4,4,3,2,2,4,4,3,3,3,3,3,3,4,3,4,4,4,3,4,3,1,2
+RESP-0959,test,Annual Benchmark Wave 2027,Sales & Marketing,6-24 mo,Remote,2,4,4,5,4,5,4,3,3,2,2,6,6,4,5,4,5,3,2,4,4,6,5,6,4,4,3,4,4,4,3,3,2,2,2
+RESP-0960,test,Annual Benchmark Wave 2027,Product & Engineering,2+ yr,Hybrid,3,4,4,3,3,4,2,3,3,3,3,3,5,3,4,5,4,2,2,3,2,5,5,6,4,5,4,4,5,5,5,3,3,5,3
+RESP-0961,val,Annual Benchmark Wave 2027,Customer Support,6-24 mo,Remote,2,3,3,2,2,2,3,1,2,5,5,3,4,4,4,2,3,4,5,2,1,4,3,3,1,1,2,4,5,5,6,5,4,4,3
+RESP-0962,train,Annual Benchmark Wave 2027,Product & Engineering,6-24 mo,Remote,4,5,5,4,3,4,4,3,3,1,2,4,5,4,3,3,4,2,1,5,5,4,5,4,6,6,4,4,5,4,5,6,4,4,4
+RESP-0963,val,Annual Benchmark Wave 2027,Product & Engineering,6-24 mo,Remote,3,2,3,2,1,2,2,5,4,4,5,2,3,2,2,1,2,6,4,5,5,5,6,4,5,6,5,5,5,5,5,5,1,2,3
+RESP-0964,train,Annual Benchmark Wave 2027,Legal & Compliance,6-24 mo,Hybrid,3,4,3,3,3,2,3,6,6,3,4,3,3,5,4,3,3,4,4,4,4,4,4,4,4,3,4,5,4,5,4,5,6,5,5
+RESP-0965,val,Annual Benchmark Wave 2027,Product & Engineering,2+ yr,Remote,5,5,4,5,4,5,4,3,3,1,2,3,3,4,5,5,5,2,2,4,3,5,5,5,5,4,5,6,6,6,5,3,4,4,5
+RESP-0966,val,Annual Benchmark Wave 2027,Sales & Marketing,6-24 mo,Hybrid,3,3,2,4,4,5,4,1,2,1,1,6,5,4,5,5,5,1,1,5,5,2,2,3,4,3,4,6,3,4,5,3,1,2,2
+RESP-0967,train,Annual Benchmark Wave 2027,Customer Support,<6 mo,Hybrid,3,3,3,3,3,4,3,4,2,3,4,4,4,6,6,4,4,4,2,5,4,5,5,6,3,2,2,3,4,2,6,5,4,3,3
+RESP-0968,test,Annual Benchmark Wave 2027,Product & Engineering,2+ yr,Remote,5,3,5,2,3,3,3,4,2,4,4,4,4,3,3,5,4,2,3,4,4,4,5,6,4,4,4,6,5,6,5,5,5,4,4
+RESP-0969,train,Annual Benchmark Wave 2027,People & Operations,2+ yr,Remote,4,4,3,3,3,4,3,4,4,1,2,4,4,4,5,4,5,5,2,3,4,5,4,4,4,4,4,3,4,3,4,5,4,5,4
+RESP-0970,train,Annual Benchmark Wave 2027,Customer Support,6-24 mo,Hybrid,3,3,2,5,4,4,5,3,3,1,1,4,3,6,5,5,5,3,3,3,3,6,6,5,1,2,1,3,4,4,5,6,3,2,3
+RESP-0971,train,Annual Benchmark Wave 2027,Customer Support,6-24 mo,Remote,4,4,4,3,3,2,2,2,3,4,5,4,3,4,5,2,2,4,4,4,4,4,4,4,1,2,1,4,5,5,6,6,1,2,3
+RESP-0972,train,Annual Benchmark Wave 2027,Customer Support,6-24 mo,On-site,4,4,3,2,4,3,4,3,4,4,4,3,3,5,6,3,3,3,4,4,4,4,5,5,4,2,4,3,3,3,6,5,3,3,3
+RESP-0973,test,Annual Benchmark Wave 2027,Customer Support,6-24 mo,Remote,3,3,3,2,3,3,3,2,3,3,3,4,3,6,5,5,5,4,3,3,3,4,5,4,1,1,2,3,3,3,4,5,3,3,5
+RESP-0974,test,Annual Benchmark Wave 2027,Customer Support,6-24 mo,Hybrid,2,2,3,4,4,3,3,3,3,2,2,3,4,3,4,4,5,5,3,2,3,5,5,6,2,2,2,4,4,4,5,5,3,3,4
+RESP-0975,train,Annual Benchmark Wave 2027,Sales & Marketing,6-24 mo,Hybrid,4,3,4,2,3,3,2,3,4,5,4,3,4,4,4,3,4,4,2,5,5,5,5,6,3,3,3,6,5,5,5,6,3,3,3
+RESP-0976,train,Annual Benchmark Wave 2027,Customer Support,6-24 mo,Remote,4,3,4,2,3,2,2,4,6,6,5,2,1,3,2,1,2,5,6,4,4,5,5,6,6,6,5,5,5,4,5,4,2,1,2
+RESP-0977,train,Annual Benchmark Wave 2027,Legal & Compliance,2+ yr,Remote,3,3,3,4,5,4,5,3,3,1,1,6,5,4,4,5,5,3,3,4,5,2,2,2,3,3,3,6,6,6,5,5,4,2,4
+RESP-0978,train,Annual Benchmark Wave 2027,Product & Engineering,<6 mo,Hybrid,3,3,2,5,5,4,4,2,3,3,2,3,2,4,4,3,3,1,2,4,4,4,4,4,5,6,4,4,4,4,3,4,3,4,3
+RESP-0979,train,Annual Benchmark Wave 2027,Customer Support,2+ yr,Remote,3,3,2,4,5,4,5,2,2,3,2,6,5,6,6,5,4,3,2,3,1,5,4,5,3,3,2,5,3,2,6,6,1,1,2
+RESP-0980,train,Annual Benchmark Wave 2027,Product & Engineering,2+ yr,Remote,3,3,3,5,4,4,4,2,3,2,3,3,3,3,4,6,5,2,2,5,3,5,4,5,5,4,5,5,5,5,6,5,4,3,5
+RESP-0981,train,Annual Benchmark Wave 2027,Customer Support,6-24 mo,Remote,3,3,3,4,3,4,4,2,3,2,1,5,5,4,4,4,6,3,3,3,4,6,5,5,1,2,2,4,4,3,4,4,2,1,2
+RESP-0982,test,Annual Benchmark Wave 2027,Customer Support,6-24 mo,Remote,2,1,3,3,3,4,3,3,2,5,4,2,4,6,4,4,4,3,2,4,4,5,4,3,1,2,2,4,4,4,3,5,2,2,1
+RESP-0983,test,Annual Benchmark Wave 2027,Sales & Marketing,6-24 mo,Hybrid,4,5,3,2,3,2,2,6,5,2,2,3,3,2,2,2,2,5,6,5,6,5,5,5,6,5,6,6,6,5,5,5,6,4,4
+RESP-0984,train,Annual Benchmark Wave 2027,Product & Engineering,<6 mo,Remote,4,4,4,3,4,4,4,2,2,3,3,2,3,3,3,5,5,3,3,3,2,4,4,6,5,5,4,6,5,5,2,3,3,3,3
+RESP-0985,val,Annual Benchmark Wave 2027,People & Operations,2+ yr,On-site,4,4,4,4,3,4,4,4,4,2,2,4,3,4,3,5,5,3,4,4,3,5,5,5,3,2,3,5,5,4,5,5,6,4,5
+RESP-0986,test,Annual Benchmark Wave 2027,Product & Engineering,6-24 mo,Remote,3,5,4,4,4,4,5,2,2,1,2,5,4,3,5,6,6,2,2,5,5,5,4,5,4,4,4,5,6,5,5,5,3,4,4
+RESP-0987,train,Annual Benchmark Wave 2027,Legal & Compliance,<6 mo,Hybrid,3,2,3,3,2,3,2,4,4,4,3,5,6,3,3,4,2,3,5,4,3,3,3,3,2,4,3,3,2,3,5,5,3,3,3
+RESP-0988,train,Annual Benchmark Wave 2027,Customer Support,6-24 mo,On-site,5,3,3,5,4,5,4,2,3,2,3,4,3,4,6,6,6,2,2,5,3,4,5,3,2,2,3,4,5,5,4,4,4,2,4
+RESP-0989,train,Annual Benchmark Wave 2027,Customer Support,2+ yr,Hybrid,3,3,3,2,4,3,2,3,3,5,5,2,2,4,3,3,3,3,5,4,4,5,4,5,2,1,2,5,5,6,5,6,3,3,3
+RESP-0990,train,Annual Benchmark Wave 2027,Product & Engineering,2+ yr,On-site,3,3,3,4,4,4,4,2,1,2,1,4,4,4,4,5,4,1,3,5,5,3,5,4,4,3,4,3,4,4,5,6,3,4,3
+RESP-0991,test,Annual Benchmark Wave 2027,Sales & Marketing,<6 mo,Remote,3,4,3,3,3,3,3,3,4,4,3,2,4,4,4,2,3,3,4,2,3,4,5,4,5,6,5,3,3,3,5,4,4,4,2
+RESP-0992,train,Annual Benchmark Wave 2027,People & Operations,2+ yr,Hybrid,4,5,4,2,1,1,2,5,5,6,6,4,5,3,3,3,2,5,5,5,5,5,5,3,4,3,5,5,6,5,5,5,5,6,4
+RESP-0993,train,Annual Benchmark Wave 2027,Product & Engineering,6-24 mo,Remote,4,4,3,3,4,4,3,4,3,2,3,2,3,3,4,5,4,2,2,4,5,6,5,6,3,3,4,3,5,5,6,6,3,5,4
+RESP-0994,train,Annual Benchmark Wave 2027,Sales & Marketing,<6 mo,Remote,2,3,3,3,2,3,3,2,4,5,5,6,6,4,3,5,3,3,4,4,5,4,4,5,1,2,2,3,3,2,5,5,3,3,4
+RESP-0995,test,Annual Benchmark Wave 2027,Product & Engineering,2+ yr,Hybrid,3,3,3,4,4,4,3,2,4,3,2,2,3,5,4,6,6,2,1,4,4,5,4,5,4,3,4,5,5,6,4,3,4,3,3
+RESP-0996,train,Annual Benchmark Wave 2027,Product & Engineering,<6 mo,Remote,5,4,4,2,3,3,2,5,4,4,4,1,1,4,4,4,6,2,2,3,3,5,5,5,6,6,6,6,5,6,5,6,5,5,5
+RESP-0997,test,Annual Benchmark Wave 2027,Product & Engineering,6-24 mo,Remote,4,4,4,4,4,5,4,3,3,3,3,4,4,3,1,5,5,2,1,3,3,4,4,4,5,6,6,4,5,4,5,5,6,4,5
+RESP-0998,train,Annual Benchmark Wave 2027,Customer Support,2+ yr,Remote,3,3,2,4,3,3,3,2,1,4,3,3,3,6,6,4,3,3,4,3,2,3,2,3,1,1,1,5,4,5,4,5,1,2,1
+RESP-0999,train,Annual Benchmark Wave 2027,Customer Support,6-24 mo,Hybrid,3,4,4,4,3,5,5,3,4,2,1,2,2,6,5,4,5,3,2,4,4,5,5,5,3,3,2,4,3,4,6,6,3,3,4
+RESP-1000,test,Annual Benchmark Wave 2027,Sales & Marketing,2+ yr,Remote,2,3,4,4,4,5,4,2,3,4,3,6,5,6,5,5,5,3,3,4,5,4,4,3,4,5,5,4,3,4,4,5,4,3,3
+RESP-1001,test,Annual Benchmark Wave 2027,Product & Engineering,6-24 mo,Remote,5,3,3,3,3,3,4,4,3,3,2,2,2,3,4,6,4,3,3,3,3,5,4,5,3,3,4,5,6,4,4,4,3,4,4
+RESP-1002,train,Annual Benchmark Wave 2027,Product & Engineering,6-24 mo,Remote,3,4,5,2,3,2,2,3,3,2,2,1,2,3,2,4,4,2,3,4,5,4,4,5,4,4,5,6,4,5,6,5,5,5,4
+RESP-1003,train,Annual Benchmark Wave 2027,Customer Support,6-24 mo,Remote,3,3,4,3,4,4,3,4,3,4,4,3,5,4,5,2,1,4,3,4,5,3,3,3,3,2,1,3,3,4,6,6,4,4,3
+RESP-1004,train,Annual Benchmark Wave 2027,Legal & Compliance,6-24 mo,Hybrid,3,4,3,4,4,4,3,4,4,6,3,4,5,5,5,4,3,5,3,4,4,4,4,5,5,5,3,5,3,4,2,4,5,4,4
+RESP-1005,train,Annual Benchmark Wave 2027,Sales & Marketing,2+ yr,Hybrid,4,4,3,3,4,3,3,3,4,5,4,4,5,4,4,2,5,2,2,3,4,4,5,4,5,4,4,3,4,3,3,4,1,1,1
+RESP-1006,train,Annual Benchmark Wave 2027,Product & Engineering,6-24 mo,Remote,4,4,4,2,3,2,2,5,5,5,5,3,2,2,2,6,5,3,4,6,6,5,5,5,5,4,5,4,5,6,6,4,6,6,6
+RESP-1007,train,Annual Benchmark Wave 2027,Product & Engineering,6-24 mo,On-site,3,4,3,4,4,5,3,2,4,3,2,3,3,5,5,6,5,3,2,3,3,3,4,4,4,3,2,4,5,5,5,4,5,4,4
+RESP-1008,train,Annual Benchmark Wave 2027,Customer Support,<6 mo,Remote,4,3,3,3,3,3,3,3,2,5,3,2,3,4,2,5,5,3,3,4,4,4,4,5,3,3,2,5,5,6,6,6,4,5,4
+RESP-1009,train,Annual Benchmark Wave 2027,Sales & Marketing,2+ yr,Remote,4,2,2,3,3,4,3,3,4,3,3,3,4,6,5,4,5,3,4,2,1,3,2,2,4,4,2,4,4,4,4,3,2,1,3
+RESP-1010,train,Annual Benchmark Wave 2027,People & Operations,6-24 mo,Hybrid,5,4,5,2,1,2,1,5,4,5,6,2,3,3,2,2,2,5,6,3,6,5,6,6,4,6,6,6,6,6,4,4,6,5,5
+RESP-1011,train,Annual Benchmark Wave 2027,Sales & Marketing,<6 mo,Hybrid,4,3,3,3,3,3,4,2,2,1,2,6,6,4,4,6,6,4,3,4,4,4,4,3,6,4,5,4,5,5,3,3,3,2,2
+RESP-1012,train,Annual Benchmark Wave 2027,Product & Engineering,<6 mo,Hybrid,3,4,4,4,4,3,4,2,2,3,1,4,3,4,5,4,4,4,3,4,4,1,3,3,3,5,4,6,4,4,5,4,3,2,2
+RESP-1013,test,Annual Benchmark Wave 2027,Customer Support,2+ yr,Remote,3,3,3,4,4,4,4,3,3,4,2,4,3,4,5,5,5,4,4,5,6,4,4,3,3,3,4,4,4,4,3,3,2,2,3
+RESP-1014,val,Annual Benchmark Wave 2027,Product & Engineering,<6 mo,On-site,4,3,4,4,4,4,4,2,2,2,3,4,4,2,3,5,6,1,1,4,3,3,3,4,3,4,4,5,5,3,5,4,4,3,4
+RESP-1015,train,Annual Benchmark Wave 2027,Sales & Marketing,2+ yr,Hybrid,2,3,4,4,4,4,4,3,2,2,3,6,5,6,6,5,5,3,4,3,3,4,5,5,2,4,4,2,2,2,5,6,2,1,1
+RESP-1016,train,Annual Benchmark Wave 2027,Sales & Marketing,6-24 mo,Hybrid,4,4,3,4,4,4,3,3,3,2,4,4,4,4,3,5,4,3,2,5,4,5,4,3,5,4,5,3,3,2,4,5,4,4,4
+RESP-1017,train,Annual Benchmark Wave 2027,Product & Engineering,6-24 mo,Hybrid,4,3,2,5,4,4,4,3,3,2,2,4,4,5,5,5,6,2,1,3,2,5,5,6,5,5,5,3,4,4,6,4,3,4,4
+RESP-1018,test,Annual Benchmark Wave 2027,Product & Engineering,6-24 mo,Remote,4,3,3,4,2,4,4,3,4,3,4,3,2,3,4,6,5,3,3,4,6,4,5,5,5,6,6,5,5,4,5,5,3,4,3
+RESP-1019,train,Annual Benchmark Wave 2027,Product & Engineering,2+ yr,Remote,3,4,4,3,2,3,3,4,4,4,5,1,2,4,6,1,4,3,3,5,5,5,6,5,4,4,4,5,6,6,5,4,5,6,6
+RESP-1020,val,Annual Benchmark Wave 2027,Customer Support,<6 mo,Remote,3,4,3,3,2,2,2,4,3,5,4,3,3,6,6,2,2,5,6,4,4,5,5,4,3,4,3,4,4,4,6,6,4,4,4
+RESP-1021,train,Annual Benchmark Wave 2027,Customer Support,<6 mo,On-site,3,3,2,2,3,2,3,5,4,4,4,3,4,6,5,4,5,2,3,3,3,3,3,3,3,4,3,5,4,4,4,5,4,5,4
+RESP-1022,test,Annual Benchmark Wave 2027,Product & Engineering,6-24 mo,Remote,3,3,4,4,4,4,4,2,2,3,2,2,3,3,3,5,4,1,1,4,2,4,3,4,5,4,4,6,5,5,5,5,4,4,3
+RESP-1023,train,Annual Benchmark Wave 2027,Sales & Marketing,<6 mo,Remote,3,3,4,4,4,4,4,3,4,2,3,6,6,4,4,5,6,3,4,5,5,4,4,4,3,5,5,3,4,4,6,5,2,2,3
+RESP-1024,train,Annual Benchmark Wave 2027,People & Operations,<6 mo,Remote,3,4,3,4,3,3,3,3,4,5,5,6,4,4,4,3,2,5,4,6,6,5,5,6,5,3,4,5,5,5,4,4,4,5,4
+RESP-1025,val,Annual Benchmark Wave 2027,Customer Support,2+ yr,Hybrid,3,3,3,3,2,2,3,3,3,4,4,3,4,5,5,3,4,5,3,3,3,4,4,4,1,2,1,5,4,5,5,4,2,2,3
+RESP-1026,test,Annual Benchmark Wave 2027,Product & Engineering,<6 mo,Remote,2,4,3,2,1,2,2,5,5,6,6,2,2,3,2,2,3,5,4,4,4,6,5,6,3,3,3,5,6,5,4,5,6,6,6
+RESP-1027,val,Annual Benchmark Wave 2027,Sales & Marketing,6-24 mo,Remote,4,4,4,4,4,4,3,3,4,4,3,4,5,2,3,4,4,4,3,4,4,4,4,4,2,3,3,3,5,5,5,5,4,3,4
+RESP-1028,val,Annual Benchmark Wave 2027,Customer Support,6-24 mo,Remote,4,3,3,2,3,3,3,3,4,4,4,3,3,3,3,2,2,4,4,5,6,4,4,5,3,3,4,4,5,4,5,6,1,3,2
+RESP-1029,train,Annual Benchmark Wave 2027,Sales & Marketing,6-24 mo,Hybrid,4,3,4,3,3,4,4,3,2,1,1,5,5,5,4,6,5,2,3,3,4,3,4,3,5,5,5,5,6,5,4,3,2,2,2
+RESP-1030,train,Annual Benchmark Wave 2027,Product & Engineering,<6 mo,Hybrid,5,5,4,3,3,2,3,5,6,6,5,2,2,2,2,5,5,3,4,5,5,5,6,6,6,5,5,5,5,5,6,6,4,4,5
+RESP-1031,val,Annual Benchmark Wave 2027,Legal & Compliance,<6 mo,Remote,4,4,4,4,2,3,3,2,3,2,1,3,3,4,6,5,4,4,4,5,5,4,4,5,3,2,3,3,5,6,6,6,4,4,4
+RESP-1032,test,Annual Benchmark Wave 2027,Customer Support,6-24 mo,Remote,3,3,3,4,4,4,3,2,3,3,3,4,3,6,5,4,4,2,4,5,3,5,5,5,1,1,3,2,2,2,5,4,1,1,2
+RESP-1033,train,Annual Benchmark Wave 2027,Product & Engineering,2+ yr,Hybrid,3,3,3,3,4,3,2,4,4,3,3,3,2,3,5,4,4,4,4,5,5,4,4,4,5,5,4,6,6,6,4,5,5,5,5
+RESP-1034,train,Annual Benchmark Wave 2027,People & Operations,6-24 mo,On-site,4,4,4,2,2,2,3,6,5,5,5,2,2,4,5,3,3,5,4,4,4,5,4,4,3,3,3,4,4,4,6,6,5,4,5
+RESP-1035,test,Annual Benchmark Wave 2027,People & Operations,2+ yr,Remote,4,4,5,2,3,2,3,2,3,4,3,2,3,3,2,3,3,4,4,6,5,3,3,3,3,2,4,4,4,4,4,3,4,4,3
+RESP-1036,train,Annual Benchmark Wave 2027,Product & Engineering,2+ yr,Remote,4,3,4,3,3,4,4,2,3,1,2,2,2,4,3,4,4,3,2,4,4,4,4,4,4,5,4,5,4,4,4,4,2,3,3
+RESP-1037,val,Annual Benchmark Wave 2027,Customer Support,6-24 mo,Hybrid,4,3,4,3,2,2,2,4,4,6,6,3,3,4,4,3,2,4,4,4,4,6,5,5,3,4,5,3,3,3,5,6,6,5,5
+RESP-1038,train,Annual Benchmark Wave 2027,Customer Support,6-24 mo,On-site,2,3,4,3,3,3,3,4,3,5,4,2,3,2,2,2,2,5,5,5,5,6,6,6,2,3,1,6,5,5,6,5,4,5,5
+RESP-1039,train,Annual Benchmark Wave 2027,Product & Engineering,6-24 mo,Remote,3,4,4,3,3,3,3,4,2,4,4,3,4,3,4,4,6,2,3,5,5,5,4,5,4,4,4,6,6,5,3,4,6,6,5
+RESP-1040,train,Annual Benchmark Wave 2027,Legal & Compliance,<6 mo,On-site,2,3,2,2,4,4,3,3,3,3,2,2,2,5,4,4,4,2,2,3,3,1,3,3,1,3,2,3,3,3,3,3,5,5,6
+RESP-1041,train,Annual Benchmark Wave 2027,Sales & Marketing,6-24 mo,Hybrid,4,4,3,3,3,3,4,3,4,3,4,6,6,4,5,3,4,3,4,4,4,4,5,4,4,4,4,5,5,5,4,5,1,1,2
+RESP-1042,train,Annual Benchmark Wave 2027,Legal & Compliance,2+ yr,On-site,4,3,4,4,3,3,3,5,5,3,3,3,4,3,3,4,4,3,4,3,5,4,3,5,4,4,3,6,5,6,4,4,3,2,2
+RESP-1043,test,Annual Benchmark Wave 2027,Sales & Marketing,2+ yr,Hybrid,4,4,4,3,4,4,4,3,3,5,4,5,6,5,4,4,3,3,4,4,5,4,4,4,5,5,4,4,4,4,4,3,2,2,3
+RESP-1044,train,Annual Benchmark Wave 2027,People & Operations,<6 mo,Remote,4,4,5,2,3,3,3,4,5,4,5,2,3,4,4,3,3,4,5,4,4,6,6,6,3,3,3,6,6,5,5,4,6,4,5
+RESP-1045,train,Annual Benchmark Wave 2027,Sales & Marketing,6-24 mo,Hybrid,4,3,4,3,3,3,2,5,3,4,5,4,3,4,3,4,5,2,2,6,5,3,4,3,3,4,6,5,6,4,4,4,2,2,2
+RESP-1046,train,Annual Benchmark Wave 2027,Legal & Compliance,<6 mo,Hybrid,4,4,4,2,3,3,4,4,4,3,4,4,2,5,5,3,5,3,4,6,6,5,5,5,3,2,3,4,4,4,4,3,3,3,4
+RESP-1047,val,Annual Benchmark Wave 2027,Customer Support,6-24 mo,On-site,2,2,3,2,2,2,2,1,1,5,5,2,3,6,5,4,3,5,4,5,5,2,2,2,1,1,1,5,4,5,5,4,4,4,3
+RESP-1048,test,Annual Benchmark Wave 2027,Legal & Compliance,2+ yr,Hybrid,3,3,3,3,2,3,2,4,5,3,4,4,3,5,6,4,5,4,5,4,3,4,4,4,4,4,4,5,4,4,5,5,4,3,3
+RESP-1049,train,Annual Benchmark Wave 2027,People & Operations,6-24 mo,Hybrid,3,4,4,4,4,3,2,5,6,2,2,4,3,5,5,6,6,3,3,5,5,4,5,4,6,6,6,6,5,4,5,5,4,4,5
+RESP-1050,train,Annual Benchmark Wave 2027,People & Operations,6-24 mo,Hybrid,4,3,4,3,3,4,4,4,4,5,3,4,3,6,5,3,3,5,6,3,5,5,4,5,3,5,4,4,4,5,6,6,5,4,5
+RESP-1051,train,Annual Benchmark Wave 2027,Customer Support,6-24 mo,Remote,4,3,3,2,3,3,3,3,3,3,2,4,2,5,5,3,3,4,4,4,5,3,3,3,3,2,2,3,4,5,3,4,1,3,3
+RESP-1052,test,Annual Benchmark Wave 2027,Customer Support,<6 mo,Remote,3,2,3,3,3,4,3,1,2,2,2,4,4,5,5,4,3,3,4,1,3,4,4,4,1,1,2,5,4,5,4,3,3,3,2
+RESP-1053,test,Annual Benchmark Wave 2027,Sales & Marketing,6-24 mo,Remote,5,4,5,3,3,1,2,4,5,6,4,5,6,2,1,1,2,4,5,5,6,5,5,5,4,5,5,5,5,6,5,4,5,5,5
+RESP-1054,train,Annual Benchmark Wave 2027,Product & Engineering,2+ yr,Remote,4,4,3,2,2,3,1,4,3,5,5,1,2,2,2,3,2,5,5,5,5,5,5,5,1,1,1,6,5,6,5,6,4,5,6
+RESP-1055,test,Annual Benchmark Wave 2027,Sales & Marketing,6-24 mo,Remote,3,3,4,3,2,3,3,5,3,3,4,3,4,3,4,4,3,4,3,5,4,3,3,4,4,5,4,5,4,4,3,6,3,3,3
+RESP-1056,val,Annual Benchmark Wave 2027,Customer Support,<6 mo,Remote,3,3,3,2,2,2,3,3,3,4,3,3,5,5,5,3,2,5,4,4,4,4,5,4,2,2,1,4,4,5,6,6,3,4,4
+RESP-1057,train,Annual Benchmark Wave 2027,Sales & Marketing,2+ yr,Hybrid,4,4,3,2,2,3,3,4,4,4,4,3,3,4,3,4,4,4,4,4,4,4,3,4,5,4,3,6,5,5,6,6,4,5,5
+RESP-1058,train,Annual Benchmark Wave 2027,Customer Support,6-24 mo,On-site,4,4,4,3,2,2,2,4,6,5,5,5,5,3,3,2,2,5,5,4,6,6,6,6,6,5,5,6,6,5,5,4,4,4,4
+RESP-1059,test,Annual Benchmark Wave 2027,Sales & Marketing,6-24 mo,Hybrid,3,3,3,5,5,4,4,3,3,2,2,4,5,6,5,6,4,3,4,4,5,3,3,3,4,5,4,5,5,5,4,4,2,2,2
+RESP-1060,val,Annual Benchmark Wave 2027,Product & Engineering,<6 mo,Hybrid,4,4,3,4,4,3,4,3,3,1,2,5,4,4,5,6,5,2,1,3,4,5,5,4,3,4,3,4,3,5,6,6,4,6,5
+RESP-1061,test,Annual Benchmark Wave 2027,Product & Engineering,2+ yr,Remote,3,4,4,4,4,4,5,4,1,3,1,5,5,3,4,5,6,2,2,5,4,3,3,3,4,4,4,5,5,6,4,5,4,4,3
+RESP-1062,train,Annual Benchmark Wave 2027,Legal & Compliance,6-24 mo,Hybrid,4,4,4,3,3,2,3,3,4,4,5,2,2,1,1,1,3,5,5,6,6,5,4,5,2,1,2,4,4,6,5,4,5,6,5
+RESP-1063,train,Annual Benchmark Wave 2027,Product & Engineering,6-24 mo,Hybrid,3,3,4,4,4,5,4,3,3,2,3,5,5,5,4,6,5,4,3,3,3,5,5,4,4,3,3,4,4,4,5,4,5,3,4
+RESP-1064,val,Annual Benchmark Wave 2027,Customer Support,6-24 mo,Remote,2,2,1,4,4,4,4,1,2,5,4,5,4,4,6,5,5,4,3,1,2,3,2,1,3,1,2,4,5,4,4,4,3,3,3
+RESP-1065,test,Annual Benchmark Wave 2027,Customer Support,6-24 mo,Hybrid,2,3,2,3,3,3,4,3,3,2,4,4,4,4,5,6,4,3,5,1,2,2,3,3,4,2,3,3,3,4,3,3,2,3,1
+RESP-1066,train,Annual Benchmark Wave 2027,Customer Support,<6 mo,Hybrid,3,2,2,4,4,3,3,3,3,4,5,2,2,4,4,4,3,4,4,1,2,4,4,5,1,2,1,2,4,3,4,4,3,3,3
+RESP-1067,train,Annual Benchmark Wave 2027,Customer Support,6-24 mo,Hybrid,2,4,2,5,4,4,4,2,2,2,1,5,5,6,5,6,6,1,1,4,3,4,4,3,1,3,1,4,4,3,4,6,2,2,4
+RESP-1068,train,Annual Benchmark Wave 2027,People & Operations,<6 mo,Hybrid,4,3,4,3,3,3,3,4,5,5,6,6,6,1,3,3,3,3,5,5,6,6,4,6,5,5,5,5,5,6,5,6,6,5,5
+RESP-1069,train,Annual Benchmark Wave 2027,Customer Support,<6 mo,Hybrid,3,3,2,4,4,4,4,2,4,2,1,4,3,6,5,5,5,3,3,2,1,4,3,4,2,2,2,6,5,6,4,4,3,3,3
+RESP-1070,val,Annual Benchmark Wave 2027,Sales & Marketing,6-24 mo,Remote,3,3,4,2,3,2,2,4,6,2,3,2,2,3,3,1,1,6,5,5,4,5,6,5,5,6,4,4,5,5,5,6,5,4,5
+RESP-1071,val,Annual Benchmark Wave 2027,People & Operations,6-24 mo,On-site,3,4,3,2,2,1,1,6,5,3,2,3,2,4,4,1,1,6,5,4,5,4,4,4,4,4,4,5,3,5,5,5,5,4,4
+RESP-1072,test,Annual Benchmark Wave 2027,People & Operations,2+ yr,Hybrid,4,3,3,4,3,3,3,4,5,3,4,3,3,3,5,3,2,3,3,3,4,5,5,6,3,3,3,5,5,4,5,4,5,5,5
+RESP-1073,train,Annual Benchmark Wave 2027,Product & Engineering,2+ yr,On-site,2,3,3,4,4,4,5,3,2,2,1,4,5,3,4,5,5,2,3,2,4,6,5,6,4,4,3,5,4,5,5,6,4,5,4
+RESP-1074,train,Annual Benchmark Wave 2027,Sales & Marketing,<6 mo,Remote,3,4,3,4,4,4,5,4,3,3,3,6,6,5,6,5,4,3,4,4,3,5,5,5,4,4,4,4,4,5,6,5,3,5,3
+RESP-1075,train,Annual Benchmark Wave 2027,Sales & Marketing,6-24 mo,Remote,3,3,3,4,4,4,4,3,3,4,4,5,4,5,5,5,6,2,2,3,4,4,4,4,3,4,5,4,4,3,5,3,1,2,3
+RESP-1076,train,Annual Benchmark Wave 2027,Customer Support,6-24 mo,Hybrid,4,3,3,3,3,3,2,2,3,4,4,2,3,4,4,5,4,5,5,3,3,5,5,5,2,2,1,4,4,4,6,6,3,2,3
+RESP-1077,train,Annual Benchmark Wave 2027,Customer Support,<6 mo,Remote,3,3,3,1,1,1,1,2,3,5,5,2,2,4,5,3,2,4,4,4,3,6,6,5,2,3,4,2,4,2,3,4,4,3,3
+RESP-1078,train,Annual Benchmark Wave 2027,Sales & Marketing,<6 mo,Hybrid,3,4,4,5,4,4,5,2,2,1,1,6,5,4,5,6,5,2,1,4,4,4,4,3,5,4,5,3,3,3,5,5,4,3,3
+RESP-1079,test,Annual Benchmark Wave 2027,Product & Engineering,6-24 mo,Remote,4,5,5,2,3,3,3,6,4,2,3,1,2,2,3,2,2,5,6,6,6,5,4,5,4,4,5,6,6,5,5,6,5,4,6
+RESP-1080,train,Annual Benchmark Wave 2027,Sales & Marketing,6-24 mo,Hybrid,3,3,2,4,3,4,3,2,2,3,2,4,4,3,3,5,4,2,2,2,4,4,5,3,1,2,2,3,3,3,2,4,3,2,2
+RESP-1081,test,Annual Benchmark Wave 2027,Sales & Marketing,2+ yr,Hybrid,4,4,5,2,3,3,2,3,3,3,2,5,4,4,5,3,3,4,4,4,3,6,6,6,3,4,5,6,4,4,2,4,3,3,3
+RESP-1082,val,Annual Benchmark Wave 2027,Sales & Marketing,6-24 mo,Hybrid,3,3,4,3,3,3,4,3,3,4,5,5,5,4,4,5,4,4,4,4,4,4,5,3,4,4,4,4,4,5,4,3,3,4,3
+RESP-1083,test,Annual Benchmark Wave 2027,Product & Engineering,6-24 mo,Hybrid,5,4,4,3,4,3,4,5,4,2,3,3,2,5,4,3,4,3,4,4,3,6,6,6,3,3,4,6,6,6,5,6,3,5,6
+RESP-1084,train,Annual Benchmark Wave 2027,Customer Support,<6 mo,Hybrid,2,2,3,4,2,3,3,2,3,4,2,3,3,4,4,3,4,6,5,1,2,3,3,2,1,2,1,5,3,4,5,4,2,2,2
+RESP-1085,train,Annual Benchmark Wave 2027,Sales & Marketing,2+ yr,Hybrid,4,5,4,4,5,4,5,4,3,3,2,6,6,3,3,6,6,3,2,6,6,5,5,5,5,5,5,5,4,3,6,5,3,2,1
+RESP-1086,train,Annual Benchmark Wave 2027,Customer Support,<6 mo,Remote,3,4,3,3,3,4,4,3,3,4,3,4,4,5,4,4,4,3,4,4,5,2,4,4,4,4,4,5,5,5,6,5,5,4,4
+RESP-1087,val,Annual Benchmark Wave 2027,People & Operations,2+ yr,Remote,4,3,3,2,3,2,3,3,4,5,5,2,2,3,3,3,2,5,6,5,4,4,4,6,3,2,3,5,4,3,5,6,4,3,3
+RESP-1088,val,Annual Benchmark Wave 2027,Product & Engineering,<6 mo,Remote,4,3,3,4,4,4,5,2,2,3,3,3,5,4,3,5,5,1,3,3,3,4,3,3,3,4,4,4,4,4,3,3,2,3,1
+RESP-1089,train,Annual Benchmark Wave 2027,Product & Engineering,6-24 mo,On-site,4,5,3,4,5,5,5,3,2,2,2,4,4,4,3,5,6,2,2,3,4,6,6,6,5,5,5,6,6,6,6,6,5,6,5
+RESP-1090,train,Annual Benchmark Wave 2027,Product & Engineering,6-24 mo,Remote,3,3,3,4,3,2,3,3,4,2,3,3,4,3,2,4,4,2,3,4,3,4,3,4,4,6,4,4,5,2,5,3,4,4,4
+RESP-1091,train,Annual Benchmark Wave 2027,Product & Engineering,6-24 mo,Hybrid,4,3,3,5,4,5,4,2,3,1,2,3,3,5,4,6,5,2,2,3,4,4,4,3,4,5,4,4,4,4,6,6,6,5,6
+RESP-1092,val,Annual Benchmark Wave 2027,People & Operations,6-24 mo,Hybrid,3,3,4,3,3,3,2,4,3,4,3,4,2,4,2,4,5,3,4,3,4,2,2,2,3,3,4,3,5,4,5,4,4,4,4
+RESP-1093,train,Annual Benchmark Wave 2027,People & Operations,6-24 mo,Hybrid,5,4,4,1,1,1,1,4,5,5,5,1,2,2,4,1,1,5,5,5,6,4,5,6,4,3,2,6,5,6,4,5,6,6,5
+RESP-1094,val,Annual Benchmark Wave 2027,Customer Support,2+ yr,Remote,4,3,3,4,3,3,4,2,1,1,2,5,5,6,6,5,5,3,4,6,5,3,3,2,3,2,3,5,5,5,5,4,1,2,1
+RESP-1095,val,Annual Benchmark Wave 2027,Product & Engineering,2+ yr,Remote,4,4,3,3,3,4,2,5,5,3,5,4,4,4,4,3,4,4,4,3,5,5,4,5,4,4,4,3,4,4,5,3,3,4,3
+RESP-1096,test,Annual Benchmark Wave 2027,Customer Support,6-24 mo,Hybrid,2,2,2,3,4,3,3,2,1,4,2,2,2,4,4,5,4,4,3,3,4,4,3,4,1,1,1,6,5,3,5,5,2,1,2
+RESP-1097,train,Annual Benchmark Wave 2027,Product & Engineering,6-24 mo,Remote,3,4,4,5,5,4,5,1,1,2,1,4,4,4,4,5,5,1,2,4,4,6,4,4,5,6,6,6,5,6,5,4,4,4,3
+RESP-1098,val,Annual Benchmark Wave 2027,Product & Engineering,6-24 mo,Remote,4,3,3,4,4,4,5,1,3,1,2,3,3,3,3,5,6,3,2,5,6,4,5,4,5,5,5,4,4,5,4,5,6,5,5
+RESP-1099,val,Annual Benchmark Wave 2027,Product & Engineering,6-24 mo,Hybrid,4,4,4,5,5,4,5,2,2,2,3,4,4,3,2,5,5,2,1,3,2,5,3,4,6,4,5,4,5,4,6,5,2,3,3
+RESP-1100,test,Annual Benchmark Wave 2027,People & Operations,2+ yr,Remote,3,4,4,2,4,2,2,5,5,4,4,2,3,3,3,2,3,5,5,4,4,6,5,6,4,5,5,5,5,5,5,5,5,3,4
+RESP-1101,train,Annual Benchmark Wave 2027,People & Operations,6-24 mo,Remote,4,4,4,4,4,3,3,4,4,2,3,4,4,4,5,5,4,3,4,5,5,4,4,3,4,4,4,5,5,5,2,4,2,2,3
+RESP-1102,val,Annual Benchmark Wave 2027,Product & Engineering,<6 mo,On-site,3,4,4,2,3,3,3,3,4,2,3,1,2,3,2,3,3,6,6,6,4,6,5,6,5,6,6,4,5,4,5,4,4,6,6
+RESP-1103,val,Annual Benchmark Wave 2027,Customer Support,2+ yr,Remote,2,3,3,4,5,4,4,1,1,1,1,5,6,6,5,6,5,3,1,5,5,5,5,5,1,1,2,3,3,3,4,4,1,2,2
+RESP-1104,train,Annual Benchmark Wave 2027,Product & Engineering,2+ yr,Remote,5,4,4,3,3,2,3,5,6,6,6,1,2,6,6,3,2,6,6,6,5,6,6,6,5,5,5,6,6,5,4,4,5,5,5
+RESP-1105,train,Annual Benchmark Wave 2027,Legal & Compliance,6-24 mo,On-site,3,4,4,2,3,2,1,6,5,6,6,5,6,1,2,2,3,5,4,5,4,6,6,6,5,6,6,5,4,5,4,5,4,4,6
+RESP-1106,train,Annual Benchmark Wave 2027,People & Operations,2+ yr,On-site,4,4,3,2,1,1,2,4,4,5,3,2,2,4,5,3,2,6,6,5,4,6,5,5,4,4,4,6,5,6,4,3,5,4,5
+RESP-1107,train,Annual Benchmark Wave 2027,Legal & Compliance,2+ yr,Remote,4,4,4,2,2,1,1,4,4,5,4,1,1,3,2,2,2,6,5,6,6,6,6,6,5,6,4,5,5,5,4,6,2,1,1
+RESP-1108,val,Annual Benchmark Wave 2027,Sales & Marketing,<6 mo,Hybrid,3,3,3,4,4,4,4,2,3,2,2,6,6,5,5,5,5,2,3,3,4,4,4,5,4,3,2,5,6,6,4,4,4,3,4
+RESP-1109,train,Annual Benchmark Wave 2027,Sales & Marketing,<6 mo,On-site,5,3,4,3,3,2,2,3,3,4,5,4,6,4,4,4,4,2,3,5,4,3,3,4,5,5,6,4,5,4,4,4,4,4,4
+RESP-1110,train,Annual Benchmark Wave 2027,Sales & Marketing,2+ yr,Remote,3,3,2,4,4,4,4,3,3,2,3,5,5,3,3,4,5,3,3,4,6,2,2,2,4,3,4,2,3,2,1,2,3,4,4
+RESP-1111,test,Annual Benchmark Wave 2027,Sales & Marketing,<6 mo,On-site,4,3,3,4,3,4,3,3,2,3,2,5,5,6,5,3,3,3,5,4,4,4,4,3,5,6,4,5,4,3,4,3,1,4,3
+RESP-1112,train,Annual Benchmark Wave 2027,Product & Engineering,6-24 mo,Remote,5,4,4,3,3,3,2,4,5,3,4,2,4,3,3,3,3,3,2,5,6,6,6,5,5,4,5,6,6,6,5,5,4,4,5
+RESP-1113,train,Annual Benchmark Wave 2027,People & Operations,6-24 mo,Remote,5,4,5,3,3,3,3,5,4,6,5,2,3,2,2,5,5,4,5,5,5,4,4,6,5,5,5,5,5,6,6,6,4,5,6
+RESP-1114,val,Annual Benchmark Wave 2027,Legal & Compliance,<6 mo,On-site,5,5,4,2,2,2,2,5,5,4,4,6,5,3,1,1,2,5,4,5,6,4,4,6,6,5,6,6,6,5,5,4,6,5,6
+RESP-1115,train,Annual Benchmark Wave 2027,Customer Support,6-24 mo,On-site,3,3,3,3,3,4,3,3,2,4,2,4,3,6,6,2,2,5,5,3,4,3,3,4,4,3,4,5,4,4,6,6,1,2,3
+RESP-1116,train,Annual Benchmark Wave 2027,Sales & Marketing,<6 mo,Hybrid,3,4,4,2,3,2,3,4,3,4,3,4,5,5,5,3,3,5,3,2,2,4,4,4,5,5,5,3,4,4,5,3,2,2,3
+RESP-1117,train,Annual Benchmark Wave 2027,People & Operations,6-24 mo,Remote,5,4,4,2,2,2,3,3,3,3,6,2,2,2,3,2,3,5,5,6,5,5,5,5,6,5,5,6,6,6,5,5,2,2,2
+RESP-1118,train,Annual Benchmark Wave 2027,Sales & Marketing,2+ yr,Remote,4,2,3,3,4,3,4,4,3,3,4,4,5,6,6,6,5,3,4,3,4,3,4,3,3,4,4,2,3,4,2,2,2,3,3
+RESP-1119,train,Annual Benchmark Wave 2027,Product & Engineering,2+ yr,Hybrid,3,3,2,4,4,4,3,2,2,2,1,5,4,3,4,6,6,1,1,3,5,4,4,3,4,3,3,4,6,6,6,6,3,4,4
+RESP-1120,train,Annual Benchmark Wave 2027,Sales & Marketing,6-24 mo,On-site,4,3,3,4,3,4,3,3,3,3,4,4,4,2,2,5,6,2,3,4,3,4,5,4,4,4,3,3,4,3,6,5,3,3,2
+RESP-1121,val,Annual Benchmark Wave 2027,Sales & Marketing,2+ yr,Remote,2,2,3,3,4,3,4,4,3,2,3,5,5,5,4,4,4,4,2,3,4,3,3,3,4,4,5,4,3,3,4,3,4,2,3
+RESP-1122,val,Annual Benchmark Wave 2027,Sales & Marketing,6-24 mo,Remote,3,3,4,2,2,3,3,3,3,4,5,4,2,4,5,4,5,2,4,3,3,5,5,6,4,4,3,4,3,3,4,4,2,1,2
+RESP-1123,train,Annual Benchmark Wave 2027,Product & Engineering,2+ yr,Remote,3,3,4,4,4,2,4,3,3,3,3,4,4,5,4,6,6,3,1,5,4,5,4,4,6,5,6,5,5,5,4,5,4,4,5
+RESP-1124,val,Annual Benchmark Wave 2027,Customer Support,6-24 mo,Remote,3,3,2,2,3,2,3,3,3,4,3,3,3,4,4,2,3,4,4,4,3,4,4,3,2,2,2,4,5,5,4,5,4,3,4
+RESP-1125,train,Annual Benchmark Wave 2027,Product & Engineering,2+ yr,Remote,4,3,3,3,4,3,3,3,3,4,3,4,3,3,5,6,6,1,1,4,4,3,4,5,5,5,4,3,3,3,4,4,2,3,4
+RESP-1126,train,Annual Benchmark Wave 2027,Product & Engineering,6-24 mo,Remote,4,4,5,4,3,3,4,2,2,4,4,5,5,4,4,5,5,3,3,5,5,5,4,4,5,5,4,6,5,6,5,4,4,5,5
+RESP-1127,test,Annual Benchmark Wave 2027,Product & Engineering,2+ yr,Remote,4,4,4,4,4,5,4,3,2,2,3,4,5,3,4,5,6,2,2,6,6,4,5,4,3,3,4,4,5,5,5,5,4,5,4
+RESP-1128,train,Annual Benchmark Wave 2027,People & Operations,6-24 mo,On-site,3,4,4,2,2,1,2,4,6,6,5,3,2,2,2,3,2,5,6,5,5,4,4,5,5,5,6,4,5,5,4,6,3,2,2
+RESP-1129,val,Annual Benchmark Wave 2027,Customer Support,2+ yr,Hybrid,3,3,4,3,3,2,2,3,4,6,3,5,4,5,3,3,3,3,2,3,3,5,4,4,3,3,2,5,4,5,5,5,4,3,2
+RESP-1130,train,Annual Benchmark Wave 2027,Sales & Marketing,6-24 mo,On-site,4,4,4,3,3,3,2,3,3,1,2,4,5,3,4,5,3,3,4,4,6,3,3,3,3,4,4,3,1,3,4,4,3,2,2
+RESP-1131,train,Annual Benchmark Wave 2027,Customer Support,6-24 mo,Remote,4,4,4,3,3,3,2,3,3,4,4,4,3,5,5,3,3,3,5,2,1,4,4,5,4,3,4,5,5,6,5,6,3,3,3
+RESP-1132,val,Annual Benchmark Wave 2027,People & Operations,2+ yr,Remote,4,4,5,2,2,2,2,4,5,5,5,4,4,3,3,3,2,5,6,5,6,4,5,4,3,4,4,4,6,5,4,3,5,4,4
+RESP-1133,train,Annual Benchmark Wave 2027,Product & Engineering,6-24 mo,Hybrid,3,3,3,3,4,3,4,2,3,1,1,3,3,4,3,4,6,2,1,3,4,4,5,4,4,5,4,4,4,5,5,6,3,3,2
+RESP-1134,test,Annual Benchmark Wave 2027,Sales & Marketing,6-24 mo,Hybrid,3,4,3,3,4,4,3,4,2,3,4,4,5,6,6,4,4,4,3,4,4,4,5,4,4,4,4,2,2,1,4,6,2,1,2
+RESP-1135,train,Annual Benchmark Wave 2027,Product & Engineering,<6 mo,Remote,4,4,3,4,4,5,4,2,3,2,2,4,5,3,4,5,6,3,1,3,4,4,3,4,5,4,4,6,6,6,5,5,5,3,3
+RESP-1136,train,Annual Benchmark Wave 2027,Customer Support,2+ yr,Remote,4,4,3,2,2,2,3,1,2,5,6,3,2,5,5,3,3,5,4,4,2,5,4,3,5,3,3,3,5,5,5,5,4,3,1
+RESP-1137,val,Annual Benchmark Wave 2027,Sales & Marketing,6-24 mo,Remote,4,3,3,4,5,5,4,3,3,1,2,5,4,6,6,6,6,2,3,5,4,4,4,4,5,4,4,4,5,4,3,3,5,3,3
+RESP-1138,train,Annual Benchmark Wave 2027,Product & Engineering,2+ yr,Remote,3,4,4,3,3,3,3,4,4,5,3,3,3,6,6,6,5,2,3,3,4,4,5,4,5,5,5,5,5,4,5,4,4,4,3
+RESP-1139,train,Annual Benchmark Wave 2027,Customer Support,2+ yr,On-site,3,1,3,3,3,3,2,2,2,3,4,3,2,4,4,3,3,3,1,3,2,3,3,2,2,2,1,4,4,3,4,5,1,1,1
+RESP-1140,val,Annual Benchmark Wave 2027,People & Operations,2+ yr,On-site,3,3,3,4,3,3,4,5,4,3,4,3,4,4,5,4,4,3,4,5,5,4,4,3,3,3,3,3,3,3,5,3,5,4,5
+RESP-1141,train,Annual Benchmark Wave 2027,Customer Support,6-24 mo,On-site,3,4,4,3,3,2,2,2,3,4,3,2,3,4,3,2,2,4,4,4,4,3,4,4,5,3,3,3,3,5,5,3,2,3,3
+RESP-1142,train,Annual Benchmark Wave 2027,People & Operations,6-24 mo,Hybrid,4,4,3,2,2,2,3,5,5,5,5,3,3,3,3,3,3,5,5,5,4,4,4,5,3,4,4,5,6,6,5,4,4,5,5
+RESP-1143,test,Annual Benchmark Wave 2027,Sales & Marketing,6-24 mo,Hybrid,5,3,4,3,2,3,3,3,3,4,3,4,4,4,2,5,3,4,4,3,4,4,2,4,5,3,5,4,5,4,3,3,4,4,5
+RESP-1144,train,Annual Benchmark Wave 2027,Customer Support,6-24 mo,Hybrid,2,3,2,5,5,4,4,3,3,3,3,4,3,6,4,4,4,3,2,2,1,4,4,5,2,2,3,5,3,4,5,3,1,1,2
+RESP-1145,train,Annual Benchmark Wave 2027,Legal & Compliance,6-24 mo,Hybrid,3,4,3,4,4,4,4,4,4,2,2,5,4,5,5,5,6,2,4,5,6,5,5,4,1,3,3,6,6,6,5,4,5,3,4
+RESP-1146,train,Annual Benchmark Wave 2027,Sales & Marketing,6-24 mo,Hybrid,4,3,3,3,3,3,3,4,3,2,3,5,5,3,3,4,3,3,4,5,5,5,2,2,4,5,5,4,4,4,3,3,2,2,2
+RESP-1147,val,Annual Benchmark Wave 2027,Product & Engineering,6-24 mo,Hybrid,5,4,3,2,2,3,2,4,4,1,1,3,3,1,2,1,2,5,6,5,4,4,5,4,5,5,6,5,4,5,4,4,4,5,4
+RESP-1148,train,Annual Benchmark Wave 2027,Product & Engineering,<6 mo,Hybrid,3,3,3,4,5,3,3,2,3,2,2,4,4,3,5,5,5,1,1,4,4,3,4,4,4,4,4,5,6,6,3,4,3,5,4
+RESP-1149,test,Annual Benchmark Wave 2027,Product & Engineering,6-24 mo,Remote,5,4,4,3,3,3,3,4,4,1,1,1,1,2,2,3,4,5,6,6,6,5,4,5,6,5,5,6,5,5,4,5,4,5,5
+RESP-1150,train,Annual Benchmark Wave 2027,Product & Engineering,6-24 mo,Hybrid,4,4,4,4,4,3,4,2,2,2,3,2,1,3,3,4,4,3,2,5,6,5,4,5,6,6,6,5,4,6,4,4,5,4,5
+RESP-1151,test,Annual Benchmark Wave 2027,Customer Support,6-24 mo,Hybrid,3,2,3,3,3,2,2,3,1,4,5,3,5,5,6,2,1,5,4,3,4,3,3,2,1,1,1,4,3,4,4,4,2,3,2
+RESP-1152,train,Annual Benchmark Wave 2027,Product & Engineering,2+ yr,Remote,4,4,3,4,4,5,4,4,3,1,1,2,2,5,4,4,6,2,2,6,4,6,5,5,6,5,5,6,5,6,5,6,4,5,2
+RESP-1153,train,Annual Benchmark Wave 2027,Legal & Compliance,6-24 mo,Remote,4,3,5,4,3,4,3,4,4,2,1,4,2,4,5,5,6,2,3,5,4,3,5,3,4,4,4,4,3,4,5,5,5,5,6
+RESP-1154,train,Annual Benchmark Wave 2027,Sales & Marketing,2+ yr,Hybrid,4,3,3,4,4,4,4,3,4,3,3,5,4,5,5,4,5,4,4,3,5,4,5,4,4,4,3,2,2,5,4,4,4,3,3
+RESP-1155,test,Annual Benchmark Wave 2027,Sales & Marketing,2+ yr,Hybrid,3,3,3,4,2,3,3,3,3,4,3,5,6,4,4,4,4,3,4,4,4,4,2,5,4,4,3,4,5,4,3,3,3,2,2
+RESP-1156,val,Annual Benchmark Wave 2027,People & Operations,<6 mo,Hybrid,4,4,4,2,2,3,3,4,4,6,5,4,3,3,2,2,3,6,4,5,4,6,5,6,3,3,3,5,5,5,5,6,5,4,3
+RESP-1157,train,Annual Benchmark Wave 2027,Customer Support,6-24 mo,Remote,3,2,3,3,4,4,4,3,2,3,3,5,5,6,4,5,6,3,4,4,3,3,4,3,4,3,2,4,5,4,5,3,3,2,1
+RESP-1158,val,Annual Benchmark Wave 2027,Legal & Compliance,2+ yr,Hybrid,5,5,4,1,2,1,3,5,4,6,5,3,2,1,2,1,2,6,5,6,5,4,5,4,5,5,5,5,5,4,5,6,1,2,2
+RESP-1159,train,Annual Benchmark Wave 2027,Sales & Marketing,6-24 mo,Remote,2,3,3,5,4,5,4,3,2,3,3,5,6,5,5,4,5,3,2,3,4,3,3,3,3,3,3,2,3,2,4,4,3,3,3
+RESP-1160,test,Annual Benchmark Wave 2027,Customer Support,<6 mo,Remote,4,3,3,3,2,3,3,4,4,3,3,4,2,5,6,3,2,3,3,3,3,4,4,4,3,2,2,5,4,4,3,3,3,5,3
+RESP-1161,test,Annual Benchmark Wave 2027,Product & Engineering,<6 mo,Hybrid,3,3,3,4,4,4,4,3,2,2,1,3,3,5,5,6,6,2,2,3,4,3,3,4,4,5,4,5,6,6,2,3,3,3,5
+RESP-1162,train,Annual Benchmark Wave 2027,Customer Support,<6 mo,Hybrid,2,3,4,4,4,4,4,4,3,4,4,4,3,4,5,4,3,3,3,5,4,5,4,4,2,4,3,4,4,5,5,4,3,3,4
+RESP-1163,train,Annual Benchmark Wave 2027,Product & Engineering,<6 mo,Remote,3,3,3,3,4,3,4,3,2,1,2,5,5,2,2,5,4,3,3,3,4,3,4,4,4,4,3,6,5,6,4,4,4,3,5
+RESP-1164,train,Annual Benchmark Wave 2027,Product & Engineering,2+ yr,Remote,3,4,4,5,4,4,4,1,2,1,1,4,4,5,3,6,5,3,1,3,2,4,3,3,3,4,4,5,3,4,4,5,3,4,4
+RESP-1165,test,Annual Benchmark Wave 2027,Legal & Compliance,6-24 mo,On-site,3,5,4,3,3,2,3,5,5,4,4,4,3,3,3,3,3,5,4,3,4,5,5,6,4,5,5,6,5,5,5,6,4,3,4
+RESP-1166,train,Annual Benchmark Wave 2027,Customer Support,6-24 mo,Remote,3,3,3,2,3,3,2,2,3,2,1,5,5,5,4,3,4,4,4,5,3,3,4,4,2,2,1,5,4,4,4,5,1,2,1
+RESP-1167,train,Annual Benchmark Wave 2027,Product & Engineering,6-24 mo,Hybrid,3,3,2,3,3,3,3,4,4,2,2,2,3,3,2,3,3,4,4,5,5,3,4,4,4,5,3,5,4,5,5,3,4,4,4
+RESP-1168,train,Annual Benchmark Wave 2027,People & Operations,6-24 mo,Hybrid,5,4,4,2,3,2,3,4,5,5,6,2,1,2,2,5,6,4,5,5,5,5,6,5,6,6,6,6,6,6,5,6,5,4,5
+RESP-1169,train,Annual Benchmark Wave 2027,Sales & Marketing,<6 mo,Hybrid,4,3,3,4,3,4,5,2,3,3,4,5,4,5,4,4,4,2,2,3,3,4,4,5,4,4,5,5,4,3,5,5,1,2,2
+RESP-1170,train,Annual Benchmark Wave 2027,Sales & Marketing,6-24 mo,Remote,5,5,5,2,4,4,3,5,5,1,1,5,2,3,4,6,6,3,3,4,4,5,5,5,5,5,6,4,3,4,5,5,4,3,3
+RESP-1171,train,Annual Benchmark Wave 2027,Customer Support,<6 mo,Hybrid,4,5,5,3,2,2,2,5,6,5,6,5,6,1,3,3,2,5,5,5,4,6,6,6,5,6,5,6,5,5,6,6,5,5,5
+RESP-1172,val,Annual Benchmark Wave 2027,Legal & Compliance,<6 mo,Remote,4,3,4,4,3,4,4,5,4,2,1,3,2,4,5,6,5,3,3,5,5,3,5,4,5,5,5,4,4,4,3,4,4,6,5
+RESP-1173,train,Annual Benchmark Wave 2027,Customer Support,2+ yr,On-site,2,2,2,3,4,2,4,3,3,4,5,5,4,6,6,4,4,3,4,1,3,3,3,1,2,4,3,3,4,5,5,5,3,2,3
+RESP-1174,test,Annual Benchmark Wave 2027,Customer Support,<6 mo,Hybrid,4,3,4,3,3,3,2,3,5,2,2,4,4,4,4,3,5,4,2,3,4,4,4,6,3,2,3,3,2,2,6,6,2,3,3
+RESP-1175,train,Annual Benchmark Wave 2027,Product & Engineering,6-24 mo,On-site,3,4,3,4,4,5,5,2,1,2,1,5,4,2,3,6,3,2,3,6,5,5,4,4,4,4,5,3,5,4,4,3,4,6,5
+RESP-1176,val,Annual Benchmark Wave 2027,Customer Support,<6 mo,Remote,3,3,3,2,3,2,3,2,2,3,2,2,2,3,5,3,3,3,4,3,3,5,4,5,1,2,1,4,4,5,5,5,2,1,1
+RESP-1177,train,Annual Benchmark Wave 2027,People & Operations,2+ yr,Hybrid,3,4,2,3,3,4,4,4,3,4,3,5,5,4,4,3,3,3,3,3,4,5,4,4,4,5,3,3,5,4,5,6,4,4,5
+RESP-1178,test,Annual Benchmark Wave 2027,Product & Engineering,6-24 mo,Remote,3,3,3,4,3,2,5,4,4,2,1,2,2,2,4,6,5,3,2,4,3,4,5,4,4,3,5,5,5,5,4,3,5,4,4
+RESP-1179,train,Annual Benchmark Wave 2027,Customer Support,6-24 mo,Hybrid,4,3,3,3,3,3,3,3,2,4,5,2,2,6,4,4,5,2,4,3,2,4,5,3,1,2,2,3,3,3,4,5,2,2,2
+RESP-1180,val,Annual Benchmark Wave 2027,Product & Engineering,2+ yr,Remote,5,5,5,2,3,1,3,5,5,5,4,6,5,2,2,3,2,4,5,6,6,6,6,6,6,5,6,5,5,6,6,4,6,5,6
+RESP-1181,train,Annual Benchmark Wave 2027,Legal & Compliance,2+ yr,Remote,4,3,3,4,4,3,2,3,5,4,4,2,1,6,6,3,3,4,4,2,4,5,4,5,5,3,4,4,5,5,5,4,4,5,5
+RESP-1182,train,Annual Benchmark Wave 2027,Product & Engineering,6-24 mo,Hybrid,2,4,3,3,3,4,4,2,4,3,3,3,3,3,5,4,5,3,4,3,4,5,4,5,4,5,6,5,3,5,4,5,4,3,4
+RESP-1183,test,Annual Benchmark Wave 2027,Sales & Marketing,6-24 mo,Hybrid,3,2,3,4,3,5,3,2,2,1,1,4,3,6,6,4,3,2,2,2,4,3,4,4,4,4,4,4,4,5,5,5,2,2,2
+RESP-1184,train,Annual Benchmark Wave 2027,Customer Support,<6 mo,Hybrid,3,3,2,5,4,4,5,3,3,3,3,5,5,3,4,4,5,2,2,2,1,6,6,6,2,3,2,4,4,5,5,6,2,2,2
+RESP-1185,test,Annual Benchmark Wave 2027,Product & Engineering,2+ yr,Hybrid,3,3,3,3,3,2,2,5,5,5,4,2,2,2,1,3,3,6,5,5,6,6,5,4,1,2,3,5,6,6,6,6,5,5,5
+RESP-1186,train,Annual Benchmark Wave 2027,Product & Engineering,2+ yr,Remote,3,3,4,4,4,4,4,3,4,3,3,4,3,2,2,4,4,3,2,4,4,4,4,4,4,5,5,5,6,5,6,6,4,6,5
+RESP-1187,train,Annual Benchmark Wave 2027,Product & Engineering,6-24 mo,Hybrid,4,4,3,4,4,3,3,1,2,3,3,2,3,4,3,3,2,3,4,4,3,3,4,4,5,5,6,4,4,6,5,5,4,4,3
+RESP-1188,train,Annual Benchmark Wave 2027,Sales & Marketing,<6 mo,Remote,4,4,3,3,4,4,3,3,2,3,2,5,5,3,4,5,5,4,3,5,5,4,4,3,5,5,5,4,4,4,5,5,2,1,2
+RESP-1189,test,Annual Benchmark Wave 2027,Customer Support,6-24 mo,Remote,5,5,4,2,3,2,2,5,4,1,2,2,3,3,3,2,1,6,6,4,5,6,5,6,5,4,5,5,6,6,5,3,4,4,5
+RESP-1190,test,Annual Benchmark Wave 2027,Sales & Marketing,6-24 mo,Remote,4,5,4,1,1,2,1,5,5,4,6,6,6,2,2,3,2,5,5,3,6,5,4,6,5,5,6,5,5,5,5,5,5,4,6
+RESP-1191,test,Annual Benchmark Wave 2027,Product & Engineering,2+ yr,Remote,3,4,4,4,4,3,4,3,3,3,3,5,5,5,5,6,6,1,2,3,4,6,6,6,4,3,4,4,4,3,4,2,3,3,3
+RESP-1192,train,Annual Benchmark Wave 2027,Customer Support,6-24 mo,Remote,5,5,5,2,2,2,2,5,4,6,5,6,5,2,2,2,2,3,4,6,5,5,6,5,5,4,6,6,6,6,4,5,5,5,6
+RESP-1193,test,Annual Benchmark Wave 2027,Customer Support,6-24 mo,Hybrid,4,4,5,4,4,4,3,2,3,3,3,4,4,5,5,3,4,3,3,3,4,4,3,4,3,4,3,5,4,5,6,4,2,2,2
+RESP-1194,test,Annual Benchmark Wave 2027,Product & Engineering,<6 mo,Remote,3,3,4,3,3,4,3,4,3,2,2,3,3,3,4,5,5,1,2,4,3,5,6,5,5,4,3,3,4,4,3,4,4,3,3
+RESP-1195,train,Annual Benchmark Wave 2027,Product & Engineering,2+ yr,On-site,4,4,4,4,4,2,5,4,4,1,2,6,5,4,3,4,5,3,3,5,4,4,4,4,4,5,4,4,5,5,5,5,3,3,2
+RESP-1196,train,Annual Benchmark Wave 2027,People & Operations,2+ yr,On-site,4,4,4,2,3,2,3,3,4,4,6,2,3,5,4,2,3,3,5,4,3,4,5,4,4,5,5,5,5,5,6,4,4,5,5
+RESP-1197,train,Annual Benchmark Wave 2027,Sales & Marketing,6-24 mo,Hybrid,4,4,2,2,3,3,3,5,4,6,6,1,3,2,2,5,5,4,4,5,5,5,5,6,5,5,5,4,4,5,6,5,5,4,4
+RESP-1198,test,Annual Benchmark Wave 2027,Product & Engineering,2+ yr,Remote,4,3,4,1,2,2,3,4,4,3,3,2,2,3,3,4,3,3,3,2,4,3,4,4,6,5,5,6,6,6,3,1,4,4,5
+RESP-1199,val,Annual Benchmark Wave 2027,Product & Engineering,2+ yr,Remote,3,2,2,3,4,4,4,3,3,4,3,3,3,5,6,5,5,2,3,2,3,3,5,4,3,4,5,4,4,4,4,4,4,6,4
+RESP-1200,val,Annual Benchmark Wave 2027,Legal & Compliance,<6 mo,Remote,5,5,5,2,2,2,1,6,6,6,6,3,3,3,2,5,4,3,4,5,5,6,5,6,5,4,4,6,6,6,4,5,6,6,6
