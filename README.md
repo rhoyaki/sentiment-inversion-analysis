@@ -34,7 +34,7 @@ All models are evaluated on a strictly disjoint holdout split (zero respondent o
 * **For Executive Scorecards & Automated Dashboards (`07_multimodal_late_fusion_stack`):** Delivers **88.6% precision**, **0.8572 PR-AUC**, **0.9138 ROC-AUC**, **0.0% false positives** across all 148 hard-negative comments, and reduces department positivity-rate error by **64%** (from 11.26 pp down to **4.05 pp**).
 * **For Human-Reviewed HR Triage (`05_multimodal_early_fusion_lr`):** Delivers the highest deployable **F1 (0.7523)** and stronger recall on backhanded praise under positive prompts (**65.6%**) and isolated-stressor sarcasm (**94.7%**).
 
-📄 **Full Technical Paper:** Read [docs/survey_sarcasm_paper.pdf](docs/survey_sarcasm_paper.pdf) for the psychometric schema, unsupervised construct aligner formulation, longitudinal v1.1 $\rightarrow$ v1.3 ablations, error analysis, and references.
+**Full Technical Paper:** Read [docs/survey_sarcasm_paper.pdf](docs/Resolving%20Pragmatic%20Sentiment%20Inversion%20in%20Employee%20Voice%20Surveys.pdf) for the psychometric schema, unsupervised construct aligner formulation, longitudinal v1.1 $\rightarrow$ v1.3 ablations, error analysis, and references.
 
 ---
 
@@ -55,7 +55,7 @@ All models are evaluated on a strictly disjoint holdout split (zero respondent o
 ├── results/                       # Precomputed leaderboards, predictions, and JSON metrics
 ├── figures/                       # Diagnostic charts (fig1–fig4)
 └── docs/
-    └── survey_sarcasm_paper.pdf   # Technical research report
+    └── full_paper.pdf   # Technical research report
 ```
 
 ---
